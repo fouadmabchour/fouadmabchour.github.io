@@ -13,6 +13,7 @@ const state = {
   deletes: new Set(),      // chemins relatifs à supprimer
   deletePrefixes: new Set(), // dossiers à supprimer (livre supprimé)
   bookId: null,            // livre ouvert (null = nouveau)
+  draftCoverLarge: null,   // sa version en grand (cover-large.webp)
   draftCover: null,        // Blob de couverture en attente
   chapter: null,           // { ref, isNew }
 };
@@ -40,21 +41,22 @@ async function toBase64(data) {
   return btoa(bin);
 }
 
-/** Redimensionne une image en WebP (qualité 0,75). cover=true → recadrage 2:3 en 360×540. */
+/** Redimensionne une image en WebP (qualité 0,75). cover=true → recadrage 2:3 en 360×540 ;
+ * cover='large' → recadrage 2:3, 1024 px de large au plus, jamais agrandi, qualité 0,78. */
 async function toWebp(file, { cover = false, maxWidth = 1080 } = {}) {
   const bmp = await createImageBitmap(file);
   let sx = 0, sy = 0, sw = bmp.width, sh = bmp.height, w, h;
   if (cover) {
     const r = 2 / 3;
     if (sw / sh > r) { sw = sh * r; sx = (bmp.width - sw) / 2; } else { sh = sw / r; sy = (bmp.height - sh) / 2; }
-    w = 360; h = 540;
+    w = cover === 'large' ? Math.min(1024, Math.round(sw)) : 360; h = Math.round(w * 1.5);
   } else {
     w = Math.min(maxWidth, sw); h = Math.round(sh * (w / sw));
   }
   const canvas = new OffscreenCanvas(w, h);
   canvas.getContext('2d').drawImage(bmp, sx, sy, sw, sh, 0, 0, w, h);
   bmp.close();
-  return canvas.convertToBlob({ type: 'image/webp', quality: 0.75 });
+  return canvas.convertToBlob({ type: 'image/webp', quality: cover === 'large' ? 0.78 : 0.75 });
 }
 
 // ───────────── API GitHub ─────────────
@@ -218,7 +220,7 @@ function renderCatChecks(selected = []) {
 }
 
 async function openBook(id) {
-  state.bookId = id; state.draftCover = null;
+  state.bookId = id; state.draftCover = null; state.draftCoverLarge = null;
   const form = $('#book-form');
   form.reset();
   $('#f-title-err').textContent = ''; $('#f-id-err').textContent = '';
@@ -294,7 +296,11 @@ function saveBook(ev) {
     tags: book.tags ?? [],
     status: f.elements.status.value,
   });
-  if (state.draftCover) { write(`books/${id}/cover.webp`, state.draftCover); state.draftCover = null; }
+  if (state.draftCover) {
+    write(`books/${id}/cover.webp`, state.draftCover);
+    write(`books/${id}/cover-large.webp`, state.draftCoverLarge);
+    state.draftCover = null; state.draftCoverLarge = null;
+  }
   let entry = state.catalog.books.find((b) => b.id === id);
   if (!entry) {
     entry = { id, publishedAt: now(), order: Math.max(-1, ...state.catalog.books.map((b) => b.order ?? 0)) + 1 };
@@ -635,7 +641,8 @@ $('#btn-delete-book').addEventListener('click', deleteBook);
 $('#f-title').addEventListener('input', () => { if (!state.bookId) $('#f-id').value = slug($('#f-title').value); });
 $('#cover-file').addEventListener('change', async (e) => {
   const f = e.target.files[0]; if (!f) return;
-  state.draftCover = await toWebp(f, { cover: true });
+  const [small, large] = await Promise.all([toWebp(f, { cover: true }), toWebp(f, { cover: 'large' })]);
+  state.draftCover = small; state.draftCoverLarge = large;
   setCoverPreview(URL.createObjectURL(state.draftCover));
   e.target.value = '';
 });
