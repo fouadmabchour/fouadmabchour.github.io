@@ -38,7 +38,8 @@
    "status": "completed",
    "updatedAt": "2026-11-25T19:59:07Z",
    "chapterCount": 32,
-   "featured": true
+   "featured": true,
+   "coverVersion": "bb0724e653"
   },
   {
    "id": "quatre-filles-et-un-accordeur",
@@ -56,7 +57,8 @@
    "status": "completed",
    "updatedAt": "2026-11-25T19:59:20Z",
    "chapterCount": 20,
-   "featured": false
+   "featured": false,
+   "coverVersion": "a177c93b9b"
   },
   {
    "id": "seconde-langue",
@@ -73,7 +75,8 @@
    "status": "completed",
    "updatedAt": "2026-11-25T19:59:28Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "0dcf1f85df"
   },
   {
    "id": "heritier-des-cendres",
@@ -90,7 +93,8 @@
    "status": "completed",
    "updatedAt": "2026-11-25T19:59:39Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "3665145564"
   },
   {
    "id": "la-fleur-interdite",
@@ -107,7 +111,8 @@
    "status": "completed",
    "updatedAt": "2026-11-25T20:23:09Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "20e0559707"
   },
   {
    "id": "apres-1000-ans",
@@ -124,7 +129,8 @@
    "status": "completed",
    "updatedAt": "2026-11-26T01:20:22Z",
    "chapterCount": 30,
-   "featured": true
+   "featured": true,
+   "coverVersion": "7b6f564ec1"
   },
   {
    "id": "le-monde-duplique",
@@ -142,7 +148,8 @@
    "status": "completed",
    "updatedAt": "2026-11-26T08:17:37Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "d3024772d5"
   },
   {
    "id": "la-chute-de-la-lune",
@@ -159,7 +166,8 @@
    "status": "completed",
    "updatedAt": "2026-11-26T11:28:46Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "66c80930da"
   },
   {
    "id": "la-promise-des-tenebres",
@@ -176,7 +184,8 @@
    "status": "completed",
    "updatedAt": "2026-11-26T22:46:28Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "27b13f68d2"
   },
   {
    "id": "le-systeme-de-recompense",
@@ -195,7 +204,8 @@
    "status": "completed",
    "updatedAt": "2026-11-26T22:46:16Z",
    "chapterCount": 30,
-   "featured": true
+   "featured": true,
+   "coverVersion": "7e38f38cee"
   },
   {
    "id": "les-voix-de-minuit",
@@ -213,7 +223,8 @@
    "status": "completed",
    "updatedAt": "2026-11-27T22:46:39Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "c379be0202"
   },
   {
    "id": "la-cite-des-oublies",
@@ -231,7 +242,8 @@
    "status": "completed",
    "updatedAt": "2026-11-28T00:40:59Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "6078763b4b"
   },
   {
    "id": "le-passager",
@@ -248,7 +260,8 @@
    "status": "completed",
    "updatedAt": "2026-11-28T02:50:55Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "3b54809e1b"
   },
   {
    "id": "before-sunrise",
@@ -266,7 +279,8 @@
    "status": "completed",
    "updatedAt": "2026-11-28T23:20:54Z",
    "chapterCount": 30,
-   "featured": false
+   "featured": false,
+   "coverVersion": "65812c77fb"
   },
   {
    "id": "la-capitaine-et-l-horloger",
@@ -285,7 +299,8 @@
    "status": "ongoing",
    "updatedAt": "2026-11-28T23:48:35Z",
    "chapterCount": 0,
-   "featured": false
+   "featured": false,
+   "coverVersion": "2bc64371d5"
   }
  ],
  "updatedAt": "2026-11-28T23:48:35Z"

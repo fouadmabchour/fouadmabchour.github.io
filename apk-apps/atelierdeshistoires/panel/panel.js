@@ -296,6 +296,7 @@ function saveBook(ev) {
     tags: book.tags ?? [],
     status: f.elements.status.value,
   });
+  const coverChanged = !!state.draftCover;
   if (state.draftCover) {
     write(`books/${id}/cover.webp`, state.draftCover);
     write(`books/${id}/cover-large.webp`, state.draftCoverLarge);
@@ -310,6 +311,7 @@ function saveBook(ev) {
     title: book.title, author: book.author, cover: book.cover, summary: book.summary,
     categories: book.categories, tags: book.tags, status: book.status, featured: $('#f-featured').checked,
   });
+  if (coverChanged) entry.coverVersion = Date.now().toString(36); // l'app retélécharge la couverture
   state.books.set(id, book);
   state.bookId = id;
   touchBook(book);
