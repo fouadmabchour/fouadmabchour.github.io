@@ -267,7 +267,26 @@
    "updatedAt": "2026-11-28T23:20:54Z",
    "chapterCount": 30,
    "featured": false
+  },
+  {
+   "id": "la-capitaine-et-l-horloger",
+   "publishedAt": "2026-11-28T23:48:35Z",
+   "order": 14,
+   "title": "La Capitaine et l'Horloger",
+   "author": "FouLaude",
+   "cover": "books/la-capitaine-et-l-horloger/cover.webp",
+   "summary": "Bornéo, 1926. Adèle Kermadec connaît tous les pièges du fleuve Sarapan, sauf un : les passagers comme Basile Montclar. Cet horloger parisien déteste l'eau, les insectes et les imprévus. Mais il paie d'avance, et le vieux bateau d'Adèle va être saisi. Basile cherche son grand-père, disparu il y a quarante ans. Il vient de recevoir une lettre de lui, datée de la semaine prochaine. Plus ils remontent le fleuve, plus le temps se dérègle. Les montres reculent. Le dîner disparaît avant d'être servi. Puis, dans la brume, ils croisent leur propre bateau, trois jours plus tard. À bord, ils se disputent. Et ils s'embrassent. Pour Adèle comme pour Basile, pas question que cela arrive ! Ils ont trois jours pour l'éviter, un homme d'affaires sans scrupules à leurs trousses et un fleuve qui adore les contrarier. Car à sa source, on peut changer un seul moment du passé. Mais à quel prix ?",
+   "categories": [
+    "comedie",
+    "romance",
+    "fantasy"
+   ],
+   "tags": [],
+   "status": "ongoing",
+   "updatedAt": "2026-11-28T23:48:35Z",
+   "chapterCount": 0,
+   "featured": false
   }
  ],
- "updatedAt": "2026-11-28T23:20:54Z"
+ "updatedAt": "2026-11-28T23:48:35Z"
 }
