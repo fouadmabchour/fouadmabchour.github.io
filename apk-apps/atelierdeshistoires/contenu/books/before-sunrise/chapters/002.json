@@ -1,0 +1,306 @@
+{
+ "number": 2,
+ "title": "Le village sous l'eau",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Le portrait mit longtemps à s'arrêter. Il battait doucement contre le mur, de plus en plus lentement, et chacun attendit qu'il se taise pour oser parler."
+  },
+  {
+   "type": "text",
+   "value": "— Une cloche au fond de l'eau, répéta Hugo. Béa, avec tout le respect que je vous dois, expliquez-vous."
+  },
+  {
+   "type": "text",
+   "value": "La gouvernante lissa sa robe noire. Ses mains tremblaient. Jade ne les avait jamais vues trembler, pas même en août, quand un orage avait soulevé la moitié des ardoises."
+  },
+  {
+   "type": "text",
+   "value": "— Vous savez qu'il y avait un village, avant le barrage."
+  },
+  {
+   "type": "text",
+   "value": "— Tout le monde le sait, dit Salomé en descendant les trois marches. Saint-Elme. Il y a une photo sur les cartes postales."
+  },
+  {
+   "type": "text",
+   "value": "— Une photo prise de loin, par beau temps, oui. Elle plaît beaucoup aux clients."
+  },
+  {
+   "type": "text",
+   "value": "Béa s'approcha de la porte vitrée qui donnait sur le perron. Dehors, la lampe n'éclairait qu'un mur blanc."
+  },
+  {
+   "type": "text",
+   "value": "— Il y avait trente maisons. Un lavoir, une école, une église avec un clocher carré. Le 12 novembre 1954, on a fermé les vannes. L'eau a monté pendant des jours. Elle est entrée dans les caves, puis dans les cuisines. À la fin, seul le clocher dépassait encore. Les anciens racontaient qu'un matin il n'était plus là."
+  },
+  {
+   "type": "text",
+   "value": "— Et la cloche ? demanda Jade."
+  },
+  {
+   "type": "text",
+   "value": "— On devait la descendre et la porter dans l'église neuve, de l'autre côté de la vallée. On a manqué de temps. Elle est restée là-haut. Enfin… là-bas."
+  },
+  {
+   "type": "text",
+   "value": "Salomé avait sorti un crayon de la poche de son gilet moutarde. Elle le tenait sans savoir sur quoi écrire."
+  },
+  {
+   "type": "text",
+   "value": "— Et les habitants ?"
+  },
+  {
+   "type": "text",
+   "value": "— Partis. Tous relogés. Les papiers de la commune le disent."
+  },
+  {
+   "type": "text",
+   "value": "Béa avait répondu très vite. Elle ajouta, plus bas :"
+  },
+  {
+   "type": "text",
+   "value": "— Quand j'étais enfant, on nous répétait de rentrer avant dix heures du soir. Si la cloche sonnait, il ne fallait pas aller au bord du lac. Il fallait fermer les portes et attendre le jour. Ma grand-mère disait : « Elle appelle ceux qu'on n'a pas comptés. » Je n'ai jamais entendu cette cloche. Je pensais qu'on nous racontait cela pour nous faire obéir."
+  },
+  {
+   "type": "text",
+   "value": "Karim se frotta les bras."
+  },
+  {
+   "type": "text",
+   "value": "— Charmante enfance. Chez nous, on nous menaçait juste de ne pas avoir de dessert."
+  },
+  {
+   "type": "text",
+   "value": "— C'est un phénomène physique, trancha Hugo. Un courant, un mouvement de vase. La cloche a heurté la charpente. Rien de plus."
+  },
+  {
+   "type": "text",
+   "value": "— À dix heures pile ? fit Salomé."
+  },
+  {
+   "type": "text",
+   "value": "Personne ne répondit. Jade consulta l'horloge. Six minutes avaient passé. Le balancier allait et venait, régulier, parfaitement ordinaire. Elle ouvrit le petit carnet qu'elle gardait dans sa poche arrière et nota : « 22 h. Un coup de cloche. Venu du lac. » Écrire la calmait. Elle ajouta, après une hésitation : « Aucun souvenir d'être venue dans le hall. »"
+  },
+  {
+   "type": "text",
+   "value": "— Dites… L'un de vous se rappelle avoir quitté la table ?"
+  },
+  {
+   "type": "text",
+   "value": "Ils s'interrogèrent du regard. Karim revoyait la tarte. Salomé demandait la recette. Hugo, lui, se rappelait avoir regardé sa montre : neuf heures dix. Entre ce moment-là et le coup de cloche, ils n'avaient rien à raconter, ni les uns ni les autres. Cinquante minutes avaient disparu."
+  },
+  {
+   "type": "text",
+   "value": "— Nous sommes fatigués, dit Hugo."
+  },
+  {
+   "type": "text",
+   "value": "— Tous au même instant ? demanda Jade."
+  },
+  {
+   "type": "text",
+   "value": "— J'appelle le gardien du barrage. Il confirmera qu'il y a eu une secousse, et chacun ira dormir."
+  },
+  {
+   "type": "text",
+   "value": "Il contourna le comptoir et décrocha le téléphone de la réception. Jade vit son visage changer. Elle prit le combiné à son tour. Il n'y avait pas de tonalité. Au fond de l'écouteur, elle perçut un clapotis, comme si la ligne avait été posée sur une rive. Elle raccrocha aussitôt."
+  },
+  {
+   "type": "text",
+   "value": "— Et les téléphones intérieurs ?"
+  },
+  {
+   "type": "text",
+   "value": "Salomé courut essayer l'appareil mural de l'office. Celui de la réception émit une sonnerie brève."
+  },
+  {
+   "type": "text",
+   "value": "— Je t'entends, dit Salomé dans le combiné. Le réseau de la maison fonctionne. Il n'y a que dehors qui est coupé."
+  },
+  {
+   "type": "text",
+   "value": "Ils sortirent leurs portables. Cinq écrans, cinq fois la même absence de réseau. Karim leva le sien à bout de bras, monta sur le fauteuil, puis sur l'accoudoir du fauteuil. Béa le pria d'en descendre à cause du tissu."
+  },
+  {
+   "type": "text",
+   "value": "— La fourgonnette, décida Hugo. Le barrage est à six kilomètres. À dix à l'heure, dans le brouillard, nous y serons avant onze heures."
+  },
+  {
+   "type": "text",
+   "value": "— Vous voulez tous nous faire monter là-dedans ? demanda Béa."
+  },
+  {
+   "type": "text",
+   "value": "— Je veux d'abord voir si la route est praticable. Karim, Jade, avec moi. Vous deux, restez dans le hall et laissez la porte fermée."
+  },
+  {
+   "type": "text",
+   "value": "Jade enfila son manteau. En traversant le hall, elle passa devant le haut miroir. Elle eut la conviction fugitive qu'il faudrait s'arrêter, vérifier quelque chose. Mais Hugo ouvrait déjà la porte, et le froid entra."
+  },
+  {
+   "type": "text",
+   "value": "Le brouillard avait une odeur de pierre mouillée. Dès la troisième marche, Jade cessa de voir ses bottines. Karim lui tendit un bout de la corde à linge qu'il avait emportée et attacha l'autre extrémité à la rampe du perron."
+  },
+  {
+   "type": "text",
+   "value": "— Si on se perd, on remonte la ficelle. Méthode éprouvée, je la tiens d'un rôti."
+  },
+  {
+   "type": "text",
+   "value": "— Tu plaisantes toujours quand tu as peur, lui glissa-t-elle."
+  },
+  {
+   "type": "text",
+   "value": "— Et toi, tu prends des notes. Chacun son parapluie."
+  },
+  {
+   "type": "text",
+   "value": "Il serra sa main dans la sienne, une seconde. Elle serra en retour."
+  },
+  {
+   "type": "text",
+   "value": "La fourgonnette refusa de démarrer. Hugo tourna la clé quatre fois. Les phares s'allumèrent pourtant, deux boules laiteuses qui n'allaient nulle part. Il frappa le volant du plat de la main, puis s'excusa, sans qu'on sût s'il s'adressait à eux ou au véhicule."
+  },
+  {
+   "type": "text",
+   "value": "— À pied, jusqu'au premier virage, dit-il. Juste pour voir."
+  },
+  {
+   "type": "text",
+   "value": "Ils avancèrent en file, les lampes pointées vers le sol. Le gravier devint goudron. La corde se déroula jusqu'au bout. Karim la noua à un piquet de clôture et ils continuèrent en suivant la ligne blanche. Jade comptait ses pas à mi-voix. Aucun oiseau, aucun souffle dans les sapins. Derrière eux, elle distinguait à peine la tache jaune du perron."
+  },
+  {
+   "type": "text",
+   "value": "À cent quatre-vingt-douze, son pied fit un bruit d'éclaboussure."
+  },
+  {
+   "type": "text",
+   "value": "— Arrêtez !"
+  },
+  {
+   "type": "text",
+   "value": "Hugo lui saisit le bras. Devant eux, la ligne blanche descendait sous une eau noire et immobile. Leurs lampes glissaient sur la surface sans rencontrer d'autre rive. À cet endroit, la route aurait dû monter vers le col, entre deux parois de roche."
+  },
+  {
+   "type": "text",
+   "value": "— C'est impossible, dit Hugo. Le lac est de l'autre côté. Nous lui tournons le dos depuis que nous sommes partis."
+  },
+  {
+   "type": "text",
+   "value": "Karim ramassa un caillou et le lança de toutes ses forces. Ils entendirent le plouf, loin. Trop loin."
+  },
+  {
+   "type": "text",
+   "value": "Puis un second plouf."
+  },
+  {
+   "type": "text",
+   "value": "Puis un troisième, plus près. Aucun d'eux n'avait rien lancé."
+  },
+  {
+   "type": "text",
+   "value": "Jade braqua sa lampe. Elle crut voir une ride courir vers eux, puis une autre à côté. Tout au fond, un reflet pâle descendit lentement et s'éteignit. L'eau toucha le bout de ses bottines. Elle était certaine d'avoir reculé d'un pas."
+  },
+  {
+   "type": "text",
+   "value": "— Elle avance, souffla-t-elle."
+  },
+  {
+   "type": "text",
+   "value": "— Demi-tour, ordonna Hugo."
+  },
+  {
+   "type": "text",
+   "value": "Cette fois, il ne discuta ni la cause ni la méthode. Ils marchèrent vite, puis coururent. La ligne blanche défilait dans le rond des lampes. Le piquet apparut. La corde y était toujours nouée, mais elle était trempée d'un bout à l'autre. De grosses gouttes s'en détachaient, une à une, sur le gravier."
+  },
+  {
+   "type": "text",
+   "value": "— Il ne pleut pas, dit Karim."
+  },
+  {
+   "type": "text",
+   "value": "Aucune plaisanterie ne suivit. Jade passa la main au-dessus de la corde sans la toucher, et ils la longèrent jusqu'à la maison."
+  },
+  {
+   "type": "text",
+   "value": "Le perron leur parut plus loin qu'à l'aller. Jade pensait à Salomé, à Béa, à la porte qu'elles devaient garder fermée. Elle pensa aussi, sans savoir pourquoi, qu'il fallait retrouver quelqu'un d'autre. Elle recompta en courant : Salomé, Béa, Hugo, Karim et elle. Cinq. Le compte était bon. Pourtant, elle ressentait la même panique que lorsqu'on oublie un enfant dans un magasin."
+  },
+  {
+   "type": "text",
+   "value": "Ils débouchèrent devant l'hôtel hors d'haleine. La porte d'entrée était grande ouverte."
+  },
+  {
+   "type": "text",
+   "value": "— Je leur avais dit de fermer, fit Hugo entre ses dents."
+  },
+  {
+   "type": "text",
+   "value": "— Salomé ! cria Jade."
+  },
+  {
+   "type": "text",
+   "value": "— Ici !"
+  },
+  {
+   "type": "text",
+   "value": "La voix venait du hall. Jade voulut s'élancer. Karim la retint par la manche."
+  },
+  {
+   "type": "text",
+   "value": "— Regarde où tu mets les pieds."
+  },
+  {
+   "type": "text",
+   "value": "Il baissa sa lampe vers l'allée."
+  },
+  {
+   "type": "text",
+   "value": "Entre l'hôtel et le lac s'étendait une pelouse que le jardinier avait tondue pour l'hiver. L'herbe argentée d'humidité portait une longue traînée sombre. Jade reconnut des marques régulières, côte à côte. Des pieds nus, d'autres chaussés de grosses semelles à clous. Elles sortaient du brouillard, là où se trouvait le ponton, et marchaient droit vers la maison. Sur la pierre du perron, elles devenaient des flaques bien nettes où brillait la lampe."
+  },
+  {
+   "type": "text",
+   "value": "— Des promeneurs qui se sont perdus ? tenta Karim, sans y croire."
+  },
+  {
+   "type": "text",
+   "value": "— Pieds nus, à cette saison ? dit Hugo."
+  },
+  {
+   "type": "text",
+   "value": "Jade se pencha. Dans une des empreintes flottait un brin d'algue, fin et vert. Elle compara le sens des talons et des orteils. Elle le fit deux fois, parce que le résultat ne lui plaisait pas."
+  },
+  {
+   "type": "text",
+   "value": "Salomé apparut dans l'encadrement, Béa derrière elle. Elles se tenaient par la main. Dans le regard de la jeune femme, derrière les lunettes embuées, Jade lut une terreur qu'elle ne lui avait jamais connue."
+  },
+  {
+   "type": "text",
+   "value": "— La porte s'est ouverte toute seule, dit Salomé. Nous étions dans l'office, pour les lampes de secours. Nous n'avons vu personne."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as entendu quelque chose ?"
+  },
+  {
+   "type": "text",
+   "value": "— De l'eau qui goutte. Partout à la fois."
+  },
+  {
+   "type": "text",
+   "value": "Elle s'écarta lentement pour les laisser voir. Les empreintes franchissaient le seuil. Elles couvraient le carrelage, montaient sur le tapis, contournaient le comptoir. Devant l'escalier, elles se séparaient. Les unes s'enfonçaient vers la salle à manger, d'autres vers la porte du sous-sol, d'autres encore grimpaient les marches."
+  },
+  {
+   "type": "text",
+   "value": "Hugo referma la porte derrière eux, tourna la clé, puis resta la main sur la serrure. Il venait de comprendre à son tour."
+  },
+  {
+   "type": "text",
+   "value": "— Elles entrent toutes, murmura Jade. Et aucune ne ressort."
+  },
+  {
+   "type": "text",
+   "value": "Au-dessus de leurs têtes, au premier étage, quelqu'un fit trois pas mouillés."
+  }
+ ]
+}

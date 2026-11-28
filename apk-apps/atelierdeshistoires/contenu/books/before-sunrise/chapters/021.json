@@ -1,0 +1,282 @@
+{
+ "number": 21,
+ "title": "La plume",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Il n'a pas pu descendre, dit la gouvernante. L'eau bloque tout, en bas."
+  },
+  {
+   "type": "text",
+   "value": "Jade ouvrit la porte de l'escalier de service et leva sa lanterne. Quelques marches plus bas, une nappe noire remuait doucement. Vers le haut, des traces de semelles mouillées montaient au troisième étage."
+  },
+  {
+   "type": "text",
+   "value": "Elle s'élança, une main sur la rampe. Les deux femmes la suivaient. La plus jeune essuyait ses lunettes rondes sans ralentir. La plus âgée tenait sa robe noire à pleines mains pour ne pas trébucher. Jade connaissait la voix de l'une et les colères de l'autre. Leurs prénoms étaient partis avec le livre, comme celui de l'homme qu'elles poursuivaient."
+  },
+  {
+   "type": "text",
+   "value": "— S'il raye Noé tout seul, demanda la jeune femme, est-ce que ça change quelque chose ?"
+  },
+  {
+   "type": "text",
+   "value": "— Le papier parle de toutes nos mains. Mais il peut se tromper."
+  },
+  {
+   "type": "text",
+   "value": "Et si le premier trait suffisait à effacer un peu plus Noé ? Elle continuerait peut-être de monter, puis s'arrêterait au milieu d'une marche en se demandant ce qu'elle faisait là."
+  },
+  {
+   "type": "text",
+   "value": "Au troisième étage, les empreintes filaient sur le tapis. Elles hésitaient devant l'échelle du grenier, revenaient en arrière et s'arrêtaient devant la chambre 17. Un trait de lumière soulignait le bas de la porte."
+  },
+  {
+   "type": "text",
+   "value": "— Le grenier n'a pas de verrou, souffla la gouvernante. Cette chambre, si."
+  },
+  {
+   "type": "text",
+   "value": "Jade abaissa la poignée. Fermé à clé. Elle frappa du plat de la main."
+  },
+  {
+   "type": "text",
+   "value": "— Ouvre-moi !"
+  },
+  {
+   "type": "text",
+   "value": "— N'entre pas, Jade."
+  },
+  {
+   "type": "text",
+   "value": "La voix était essoufflée. Elle avait gardé ce ton qui ne demandait jamais rien et distribuait les tâches. Cette fois, pourtant, les derniers mots tremblaient."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as la plume ? demanda-t-elle."
+  },
+  {
+   "type": "text",
+   "value": "— Et l'encre. Elles étaient dans la sacoche. J'ai la page ouverte devant moi. Une fois le premier trait tiré, vous comprendrez que c'est la seule solution. Vous ferez comme moi et on sortira d'ici."
+  },
+  {
+   "type": "text",
+   "value": "— Pas Noé. Pas Karim."
+  },
+  {
+   "type": "text",
+   "value": "— Mais vous trois, oui ! Et moi aussi !"
+  },
+  {
+   "type": "text",
+   "value": "Un choc sourd monta des étages inondés. Le plancher vibra sous leurs pieds. La jeune femme aux tresses alla jusqu'à l'escalier, se pencha au-dessus de la rampe et revint aussitôt."
+  },
+  {
+   "type": "text",
+   "value": "— L'eau a recouvert le deuxième étage, dit-elle. Il y a quelques minutes, elle n'avait pas atteint le premier. Maintenant, je la vois avancer."
+  },
+  {
+   "type": "text",
+   "value": "— Depuis qu'il a pris le livre, elle se presse, murmura la gouvernante. On dirait qu'elle attend le trait."
+  },
+  {
+   "type": "text",
+   "value": "— Surveillez-la depuis le palier, et criez dès qu'elle touche la dernière marche. On montera tous ensemble au grenier."
+  },
+  {
+   "type": "text",
+   "value": "Elles s'éloignèrent à contrecœur. Jade colla son front au bois de la porte. De l'autre côté, elle entendait une respiration courte et le petit tintement d'une plume contre le verre de l'encrier. Il la trempait, la ressortait, la trempait encore."
+  },
+  {
+   "type": "text",
+   "value": "Il n'avait donc rien fait."
+  },
+  {
+   "type": "text",
+   "value": "— Parle-moi, dit-elle. Tu peux bien attendre une minute."
+  },
+  {
+   "type": "text",
+   "value": "— Pour que tu me fasses changer d'avis ?"
+  },
+  {
+   "type": "text",
+   "value": "— Oui."
+  },
+  {
+   "type": "text",
+   "value": "Il eut un rire bref, presque surpris."
+  },
+  {
+   "type": "text",
+   "value": "— Au moins, tu es honnête. Quel est mon prénom, Jade ?"
+  },
+  {
+   "type": "text",
+   "value": "Elle ferma les yeux. Elle chercha de toutes ses forces, dans les matins de service, dans les listes accrochées au tableau, dans les consignes lancées d'un bout à l'autre du hall. Le visage était là, les cheveux blonds, le gilet gris boutonné jusqu'en haut même en plein mois d'août. Le prénom manquait partout, comme une étiquette décollée."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne l'ai toujours pas, avoua-t-elle."
+  },
+  {
+   "type": "text",
+   "value": "— Tu l'as pourtant lu cette nuit. Tu imagines ce que ça fait ? Dix ans que je travaille pour que les gens sachent qui je suis. Dix ans à arriver le premier et à partir le dernier. Il a suffi d'un coup de cloche. Encore une fois, et vous me demanderez ce que je fais ici. Après la suivante, quelqu'un d'autre aura fermé cet hôtel."
+  },
+  {
+   "type": "text",
+   "value": "— J'en ai peur, moi aussi."
+  },
+  {
+   "type": "text",
+   "value": "— Toi, personne ne t'a oubliée !"
+  },
+  {
+   "type": "text",
+   "value": "— Non. Moi, j'ai oublié. Il y a dans ce livre un homme que j'aimais. Je le sais parce qu'une photo le montre et qu'il me l'a raconté à travers une vitre. Quand il parle, ma gorge se serre et je ne retrouve rien derrière. Je dois le croire sur parole, à propos de ma propre vie. Je ne souhaite ça à personne. Pas même à toi, et pourtant tu viens de me voler ce livre."
+  },
+  {
+   "type": "text",
+   "value": "La plume ne tintait plus."
+  },
+  {
+   "type": "text",
+   "value": "— Il y a aussi Karim Benali, reprit-elle plus bas. Son nom est resté, et il n'y a plus personne derrière. Je ne revois aucun de ses gestes, alors que j'ai écrit qu'il était mon ami. Tu as plus peur de disparaître que n'importe lequel d'entre nous. Tu sais donc exactement ce que tu vas faire à Noé."
+  },
+  {
+   "type": "text",
+   "value": "Elle attendit. Dans la cage d'escalier, l'eau avait changé de bruit. Elle glissait maintenant sur les marches avec un long froissement d'étoffe."
+  },
+  {
+   "type": "text",
+   "value": "Derrière la porte, une lame de parquet craqua."
+  },
+  {
+   "type": "text",
+   "value": "— La photo est là, entre les pages, dit l'homme. Je ne l'avais jamais bien regardée. Vous êtes sur le ponton, et au fond on voit les volets nord. Ils sont déjà réparés. Au dîner, dans ma liste, j'ai écrit « entreprise » à côté de ces volets. Noé nous a dit que c'était lui, et je n'ai jamais mis son nom."
+  },
+  {
+   "type": "text",
+   "value": "— Il te l'avait demandé, pourtant."
+  },
+  {
+   "type": "text",
+   "value": "— Oui. « Signe ta liste. »"
+  },
+  {
+   "type": "text",
+   "value": "Il se tut un moment. Puis la plume heurta le parquet et roula jusqu'au mur."
+  },
+  {
+   "type": "text",
+   "value": "— Je n'y arrive pas, dit-il d'une voix méconnaissable. J'ai posé la pointe sur le papier, juste devant la première lettre. Elle a fait une tache. Et je n'ai pas pu tirer le trait."
+  },
+  {
+   "type": "text",
+   "value": "Jade sentit ses jambes mollir. Elle appuya sa paume contre la porte."
+  },
+  {
+   "type": "text",
+   "value": "— Merci."
+  },
+  {
+   "type": "text",
+   "value": "— Ne me remercie pas. J'ai bien failli le faire."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as reposé la plume. Viens, maintenant. On garde le livre au sec, on fouille les dossiers et on trouve une autre sortie. Tous ensemble."
+  },
+  {
+   "type": "text",
+   "value": "— Jade ! hurla une voix depuis le palier. L'eau est là !"
+  },
+  {
+   "type": "text",
+   "value": "Une nappe noire déborda de la dernière marche et s'étala sur le tapis. Elle avançait sans éclaboussures, d'un mur à l'autre. En quelques secondes, elle entoura les bottines de Jade. Le froid lui coupa le souffle."
+  },
+  {
+   "type": "text",
+   "value": "— Ouvre, vite !"
+  },
+  {
+   "type": "text",
+   "value": "La clé tourna. La poignée s'abaissa, mais la porte resta close. L'homme donna un coup d'épaule, et le bois gémit sans bouger. La porte s'ouvrait vers le couloir. Le courant venait de renverser la grosse commode du palier et de la coincer contre le battant. Jade poussa des deux mains. Le meuble, gorgé d'eau, ne recula que de la largeur d'un doigt."
+  },
+  {
+   "type": "text",
+   "value": "Les deux femmes accoururent, de l'eau jusqu'aux genoux. Elles poussèrent avec elle en comptant jusqu'à trois. La commode glissa un peu, puis un nouveau flot la ramena contre la porte."
+  },
+  {
+   "type": "text",
+   "value": "— Ça ne cédera pas ! cria Jade. Tu as une fenêtre ?"
+  },
+  {
+   "type": "text",
+   "value": "— Elle donne sur la terrasse du toit, et l'échelle des couvreurs monte jusqu'à la lucarne du grenier. Je l'ai fait vérifier en juin, elle tiendra."
+  },
+  {
+   "type": "text",
+   "value": "Des battants grincèrent. Le vent siffla sous la porte."
+  },
+  {
+   "type": "text",
+   "value": "— Je vois l'échelle d'ici, reprit-il. La terrasse est encore à sec. Je garde le registre sous mon gilet et je vous retrouve là-haut. Ne m'attendez pas !"
+  },
+  {
+   "type": "text",
+   "value": "— Tu promets de nous rejoindre ?"
+  },
+  {
+   "type": "text",
+   "value": "— J'ai la ferme intention de voir ce lever de soleil. Monte, Jade ! Et quand j'arriverai, tu me liras mon prénom. À voix haute."
+  },
+  {
+   "type": "text",
+   "value": "— Autant de fois que tu voudras."
+  },
+  {
+   "type": "text",
+   "value": "La gouvernante la tira par la manche. Elles avancèrent le long du mur, accrochées les unes aux autres, jusqu'à l'échelle du grenier. L'eau leur arrivait à la taille quand elles saisirent les premiers barreaux. Elles se hissèrent sous le toit, trempées, hors d'haleine, et coururent entre les malles. Jade repoussa le battant de la lucarne. Le brouillard s'engouffra sous les poutres."
+  },
+  {
+   "type": "text",
+   "value": "— Nous sommes là ! appela Jade. Par ici !"
+  },
+  {
+   "type": "text",
+   "value": "— Je vous entends ! répondit la voix, quelques mètres plus bas. Je tiens l'échelle ! J'arrive, il ne me reste que..."
+  },
+  {
+   "type": "text",
+   "value": "Un grondement couvrit la suite. Les lanternes s'éteignirent en même temps. Jade tendit la main par la lucarne, aussi loin qu'elle put, pour qu'il la trouve dans l'obscurité."
+  },
+  {
+   "type": "text",
+   "value": "Aucune main ne vint."
+  },
+  {
+   "type": "text",
+   "value": "Alors le noir se referma sur elle, sur les murs, sur le bruit de l'eau. La cloche sonna au fond du lac."
+  },
+  {
+   "type": "text",
+   "value": "Jade rouvrit les yeux derrière le comptoir, les mains à plat sur le bois. Ses vêtements étaient secs. La grande horloge marquait 22 heures, le carrelage brillait sous le lustre, et le portrait d'Auguste Vautrin avait repris sa place au mur. Au-dessous, la gouvernante reprenait son souffle. Sur la troisième marche de l'escalier, la jeune femme aux tresses touchait ses manches et commençait à compter."
+  },
+  {
+   "type": "text",
+   "value": "Jade avait couru, elle en était sûre. Elle avait poussé une commode, parlé longtemps à une porte et tendu le bras dans le brouillard. Vers qui ? Elle chercha un visage et ne trouva qu'un trou dans la nuit. Quelqu'un avait emporté le registre, voilà ce qu'elle savait encore. Quelqu'un avait voulu rayer Noé."
+  },
+  {
+   "type": "text",
+   "value": "Elle baissa les yeux vers le registre, fermé devant elle comme à chaque retour. Elle n'osait pas l'ouvrir."
+  },
+  {
+   "type": "text",
+   "value": "Un porte-document tomba près de l'horloge. Un homme traversa le hall et s'arrêta de l'autre côté du comptoir. Il était grand et blond, avec un gilet gris sur une chemise blanche. Elle ne l'avait jamais vu. Il regarda Jade, puis les deux femmes, dans l'attente d'un signe qui ne vint pas. Alors il ouvrit le grand livre vert, vérifia une page, puis le souleva et le lui tendit à deux mains."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne l'ai pas rayé, dit l'inconnu."
+  }
+ ]
+}

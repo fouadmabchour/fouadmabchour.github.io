@@ -9,7 +9,188 @@
   "romance"
  ],
  "tags": [],
- "status": "ongoing",
- "updatedAt": "2026-11-28T23:03:32Z",
- "chapters": []
+ "status": "completed",
+ "updatedAt": "2026-11-28T23:20:54Z",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La fermeture",
+   "file": "chapters/001.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 2,
+   "title": "Le village sous l'eau",
+   "file": "chapters/002.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 3,
+   "title": "Ceux qui montent",
+   "file": "chapters/003.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 4,
+   "title": "La première mort",
+   "file": "chapters/004.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 5,
+   "title": "Le registre",
+   "file": "chapters/005.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 6,
+   "title": "Noé",
+   "file": "chapters/006.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 7,
+   "title": "Les miroirs",
+   "file": "chapters/007.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 8,
+   "title": "Chambre 6",
+   "file": "chapters/008.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 9,
+   "title": "L'homme dans la glace",
+   "file": "chapters/009.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 10,
+   "title": "Deuxième fois",
+   "file": "chapters/010.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 11,
+   "title": "L'inconnu",
+   "file": "chapters/011.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 12,
+   "title": "Un de trop",
+   "file": "chapters/012.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 13,
+   "title": "Le secret de Béa",
+   "file": "chapters/013.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 14,
+   "title": "L'été",
+   "file": "chapters/014.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 15,
+   "title": "La question",
+   "file": "chapters/015.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 16,
+   "title": "Troisième fois",
+   "file": "chapters/016.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 17,
+   "title": "Quatre",
+   "file": "chapters/017.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 18,
+   "title": "Les archives",
+   "file": "chapters/018.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 19,
+   "title": "La faute d'Auguste",
+   "file": "chapters/019.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 20,
+   "title": "Le vote",
+   "file": "chapters/020.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 21,
+   "title": "La plume",
+   "file": "chapters/021.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 22,
+   "title": "La lanterne verte",
+   "file": "chapters/022.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 23,
+   "title": "Derrière la glace",
+   "file": "chapters/023.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 24,
+   "title": "La mort de Jade",
+   "file": "chapters/024.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 25,
+   "title": "Dis mon nom",
+   "file": "chapters/025.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 26,
+   "title": "Six noms",
+   "file": "chapters/026.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 27,
+   "title": "La barque",
+   "file": "chapters/027.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 28,
+   "title": "Joseph Perret",
+   "file": "chapters/028.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 29,
+   "title": "Before Sunrise",
+   "file": "chapters/029.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  },
+  {
+   "number": 30,
+   "title": "Ton prénom",
+   "file": "chapters/030.json",
+   "updatedAt": "2026-11-28T23:20:54Z"
+  }
+ ]
 }
