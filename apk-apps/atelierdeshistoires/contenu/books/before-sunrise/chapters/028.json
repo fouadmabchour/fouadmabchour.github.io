@@ -23,6 +23,11 @@
    "value": "Le Passeur fit un pas. L'eau de son manteau s'étala sur les dalles. Dans l'escalier, d'autres pas mouillés montaient à leur suite."
   },
   {
+   "type": "image",
+   "src": "images/ch28-1.webp",
+   "caption": "Dans le clocher"
+  },
+  {
    "type": "text",
    "value": "— Lis les noms, dit Jade. Vite."
   },
@@ -53,6 +58,11 @@
   {
    "type": "text",
    "value": "Au sommet de l'escalier, deux silhouettes s'arrêtèrent côte à côte. Jade se retint de reculer. Sur les visages pâles, l'ombre se dissipait. Des yeux apparurent, des rides, une bouche qui avait beaucoup ri. Une vieille dame coiffée d'un fichu tenait la main d'un vieil homme. Elle regardait autour d'elle comme au réveil d'une longue sieste."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-2.webp",
+   "caption": "Deux visages reviennent"
   },
   {
    "type": "text",
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "Puis il revint vers la gouvernante et lui tendit la lanterne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-3.webp",
+   "caption": "La lanterne rendue"
   },
   {
    "type": "text",

@@ -43,6 +43,11 @@
    "value": "Elle s'attendait à du verre. Elle trouva une eau glaciale, puis des doigts qui se refermèrent sur les siens."
   },
   {
+   "type": "image",
+   "src": "images/ch23-1.webp",
+   "caption": "À travers la glace"
+  },
+  {
    "type": "text",
    "value": "Ils étaient chauds."
   },
@@ -77,6 +82,11 @@
   {
    "type": "text",
    "value": "Aucune vitre ne les séparait. Elle n'avait jamais pu le voir d'aussi près. Les glaces lui avaient caché mille détails : une boucle plus courte que les autres, une couture refaite à l'épaule de sa veste, une tache claire dans le bleu-gris de son œil gauche. Il la regardait sans oser bouger."
+  },
+  {
+   "type": "image",
+   "src": "images/ch23-2.webp",
+   "caption": "Face à face"
   },
   {
    "type": "text",
@@ -149,6 +159,11 @@
   {
    "type": "text",
    "value": "Il s'assit d'un coup sur la marche. Il eut un rire mouillé et s'essuya les yeux du revers de la manche."
+  },
+  {
+   "type": "image",
+   "src": "images/ch23-3.webp",
+   "caption": "L'homme à la poêle"
   },
   {
    "type": "text",

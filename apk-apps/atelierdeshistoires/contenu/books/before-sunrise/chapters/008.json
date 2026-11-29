@@ -87,6 +87,11 @@
    "value": "Elles vidèrent l'armoire de ses draps les plus lourds, puis s'arc-boutèrent contre son flanc. Les pieds raclèrent le parquet. Un chambranle de bois clair apparut, puis une porte étroite. Le cuivre terni de la plaque ne reflétait plus rien, mais on lisait encore le chiffre 6."
   },
   {
+   "type": "image",
+   "src": "images/ch08-1.webp",
+   "caption": "Derrière l'armoire"
+  },
+  {
    "type": "text",
    "value": "— Six mois, murmura Salomé. Je passe devant tous les matins depuis six mois."
   },
@@ -121,6 +126,11 @@
   {
    "type": "text",
    "value": "Elle glissa la main dans une manche. Le chagrin la prit par surprise. Il n'avait pas d'image, mais il connaissait le chemin. Elle posa son front contre la laine et respira à fond. Elle aurait voulu rester là."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-2.webp",
+   "caption": "La veste bleue"
   },
   {
    "type": "text",
@@ -289,6 +299,11 @@
   {
    "type": "text",
    "value": "La photo montrait le ponton de l'hôtel, un soir d'été. Le lac avait la couleur du cuivre. Au premier plan, une jeune femme riait, éblouie par le soleil bas. Une veste bleu nuit, beaucoup trop grande, couvrait ses épaules. Une hirondelle d'argent brillait à son cou."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-3.webp",
+   "caption": "Un soir d'été"
   },
   {
    "type": "text",

@@ -79,6 +79,11 @@
    "value": "Au dîner, elle aurait juré que le couvert était resté propre. Elle approcha la lampe. Il y avait un fond d'eau dans le verre bleu. La fourchette reposait en travers de l'assiette, et quelques miettes dorées collaient à la faïence. Elle en prit une entre deux doigts. Elle sentait la cannelle."
   },
   {
+   "type": "image",
+   "src": "images/ch05-1.webp",
+   "caption": "Quelques miettes"
+  },
+  {
    "type": "text",
    "value": "— Quelqu'un a mangé ici, dit-elle."
   },
@@ -137,6 +142,11 @@
   {
    "type": "text",
    "value": "Hugo eut un rire bref, étonné. Pendant une seconde, il eut l'air d'avoir vingt ans."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-2.webp",
+   "caption": "Le siège de la chambre 17"
   },
   {
    "type": "text",
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Le cuir craqua. Elle tourna les pages, saison après saison, jusqu'à la dernière. L'odeur de l'encre monta vers elle. Les autres s'étaient rapprochés. Elle suivit les noms de l'index, l'un sous l'autre, et les lut à voix haute."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-3.webp",
+   "caption": "Le grand livre vert"
   },
   {
    "type": "text",

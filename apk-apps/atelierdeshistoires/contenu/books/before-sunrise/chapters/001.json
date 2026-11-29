@@ -39,6 +39,11 @@
    "value": "Elle tendit la main vers l'assiette de trop. Ses doigts s'arrêtèrent au bord de la faïence. Une gêne absurde lui serra la gorge, comme si elle s'apprêtait à fermer une porte au nez de quelqu'un."
   },
   {
+   "type": "image",
+   "src": "images/ch01-1.webp",
+   "caption": "Le sixième couvert"
+  },
+  {
    "type": "text",
    "value": "— Laisse-la, dit Karim. On dira que c'est pour le fantôme de l'hôtel. Avec un peu de chance, il fera la vaisselle."
   },
@@ -49,6 +54,11 @@
   {
    "type": "text",
    "value": "Derrière les vitres de la salle à manger, le lac de Saint-Elme avait disparu. Depuis quatre heures de l'après-midi, le brouillard montait de l'eau en nappes épaisses. Il avait pris le ponton d'abord, puis le hangar à bateaux, puis les sapins. On ne distinguait plus que la première marche du perron, sous la lampe. L'Hôtel des Cimes, ses trois étages et ses dix-huit chambres semblaient posés au milieu de rien."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-2.webp",
+   "caption": "L'hôtel dans le brouillard"
   },
   {
    "type": "text",
@@ -277,6 +287,11 @@
   {
    "type": "text",
    "value": "Jade se tourna vers l'horloge. L'aiguille des minutes frémit et se plaça à la verticale. Elle attendit les dix coups grêles qu'elle entendait chaque soir."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-3.webp",
+   "caption": "Dix heures"
   },
   {
    "type": "text",

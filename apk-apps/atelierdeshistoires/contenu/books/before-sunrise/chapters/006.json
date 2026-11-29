@@ -91,6 +91,11 @@
    "value": "Elle prit la plume, la trempa dans l'encrier et recopia les quatre mots sur une feuille à en-tête. Elle posa la copie près de l'original. Le même « N » trop haut. Les mêmes « o » ouverts. Même le point, qu'elle écrasait quand elle était émue, formait une petite tache ovale."
   },
   {
+   "type": "image",
+   "src": "images/ch06-1.webp",
+   "caption": "La même écriture"
+  },
+  {
    "type": "text",
    "value": "Personne ne parla pendant un moment."
   },
@@ -223,6 +228,11 @@
    "value": "Dans l'eau, une seconde fenêtre était éclairée. Elle se trouvait au premier étage."
   },
   {
+   "type": "image",
+   "src": "images/ch06-2.webp",
+   "caption": "Une fenêtre dans l'eau"
+  },
+  {
    "type": "text",
    "value": "Jade descendit une marche et leva les yeux vers la façade. Tous les carreaux du premier étage étaient sombres. Quand elle regarda de nouveau le lac, la lumière venait de s'éteindre."
   },
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Elle cligna des yeux. Quand elle les rouvrit, son reflet la regardait toujours, les yeux grands ouverts. Le balancier battit encore une fois."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-3.webp",
+   "caption": "Une seconde de retard"
   },
   {
    "type": "text",

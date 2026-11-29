@@ -55,6 +55,11 @@
    "value": "Un filet d'eau passait sous le buffet. Il s'allongea sur le parquet, se divisa, reprit son chemin vers eux. Ensuite, la lumière faiblit. Le lustre vira à l'orange, puis au brun. Les ampoules s'éteignirent l'une après l'autre."
   },
   {
+   "type": "image",
+   "src": "images/ch03-1.webp",
+   "caption": "L'eau sous la porte"
+  },
+  {
    "type": "text",
    "value": "Il restait deux bougies et les braises."
   },
@@ -89,6 +94,11 @@
   {
    "type": "text",
    "value": "Elles étaient plusieurs, serrées les unes contre les autres. Des hommes en casquette, une femme coiffée d'un fichu, en vêtements d'un autre temps qui ruisselaient sans jamais sécher. Leurs visages restaient dans l'ombre. L'une d'elles leva un bras et tendit la main vers le groupe, paume ouverte. Elle paraissait attendre qu'on y dépose quelque chose."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-2.webp",
+   "caption": "La main tendue"
   },
   {
    "type": "text",
@@ -245,6 +255,11 @@
   {
    "type": "text",
    "value": "Elle rit malgré tout. Sa vue se brouillait. Elle serra le combiné à deux mains."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-3.webp",
+   "caption": "La voix de Karim"
   },
   {
    "type": "text",

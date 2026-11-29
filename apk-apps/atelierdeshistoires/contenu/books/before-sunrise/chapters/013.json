@@ -59,6 +59,11 @@
    "value": "— Ce nom n'est pas une coïncidence. Auguste Vautrin était mon grand-père."
   },
   {
+   "type": "image",
+   "src": "images/ch13-1.webp",
+   "caption": "Sous le portrait"
+  },
+  {
    "type": "text",
    "value": "Salomé ôta ses lunettes, les essuya, les remit. Hugo resta bouche bée."
   },
@@ -191,6 +196,11 @@
    "value": "Jade frappa des deux poings. Hugo criait qu'il cherchait les clés. Salomé appelait Béa de plus en plus fort, pour couvrir l'imposture. Pendant quelques secondes, les pas de la gouvernante semblèrent revenir vers eux. La poignée bougea sous la paume de Jade."
   },
   {
+   "type": "image",
+   "src": "images/ch13-2.webp",
+   "caption": "La porte fermée"
+  },
+  {
    "type": "text",
    "value": "Puis il n'y eut plus ni porte, ni voix, ni sol. Tout devint noir."
   },
@@ -281,6 +291,11 @@
   {
    "type": "text",
    "value": "Un crissement léger la fit se retourner. Sur le grand miroir doré, la buée s'étalait en un cercle blanc. Un doigt invisible y traçait des lettres, trop vite, de travers."
+  },
+  {
+   "type": "image",
+   "src": "images/ch13-3.webp",
+   "caption": "La buée s'éveille"
   },
   {
    "type": "text",

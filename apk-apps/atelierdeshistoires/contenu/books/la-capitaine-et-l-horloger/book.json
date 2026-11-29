@@ -10,7 +10,188 @@
   "fantasy"
  ],
  "tags": [],
- "status": "ongoing",
- "updatedAt": "2026-11-28T23:48:35Z",
- "chapters": []
+ "status": "completed",
+ "updatedAt": "2026-11-29T00:11:22Z",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Le passager de 8 h 02",
+   "file": "chapters/001.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 2,
+   "title": "Sept montres et une chèvre",
+   "file": "chapters/002.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 3,
+   "title": "Monsieur Vane",
+   "file": "chapters/003.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 4,
+   "title": "Le crocodile ponctuel",
+   "file": "chapters/004.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 5,
+   "title": "Lian",
+   "file": "chapters/005.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 6,
+   "title": "La Porte",
+   "file": "chapters/006.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 7,
+   "title": "Le dîner d'hier",
+   "file": "chapters/007.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 8,
+   "title": "Dans trois jours",
+   "file": "chapters/008.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 9,
+   "title": "Le traité de non-embrassade",
+   "file": "chapters/009.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 10,
+   "title": "Article 4",
+   "file": "chapters/010.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 11,
+   "title": "Long Tirai",
+   "file": "chapters/011.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 12,
+   "title": "La fausse signature",
+   "file": "chapters/012.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 13,
+   "title": "Quatorze minutes",
+   "file": "chapters/013.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 14,
+   "title": "Le pont qui hésite",
+   "file": "chapters/014.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 15,
+   "title": "Plus que l'orage",
+   "file": "chapters/015.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 16,
+   "title": "Article 23",
+   "file": "chapters/016.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 17,
+   "title": "Rien n'a changé",
+   "file": "chapters/017.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 18,
+   "title": "L'horloger de 1886",
+   "file": "chapters/018.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 19,
+   "title": "Ce que Vane veut",
+   "file": "chapters/019.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 20,
+   "title": "Panne sèche",
+   "file": "chapters/020.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 21,
+   "title": "Démission au kilomètre douze",
+   "file": "chapters/021.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 22,
+   "title": "La mauvaise carte",
+   "file": "chapters/022.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 23,
+   "title": "Neuf jours",
+   "file": "chapters/023.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 24,
+   "title": "Mon grand-père a trente-sept ans",
+   "file": "chapters/024.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 25,
+   "title": "Quarante ans",
+   "file": "chapters/025.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 26,
+   "title": "La lettre mangée",
+   "file": "chapters/026.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 27,
+   "title": "Le futur de Monsieur Vane",
+   "file": "chapters/027.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 28,
+   "title": "Un seul moment",
+   "file": "chapters/028.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 29,
+   "title": "À l'heure",
+   "file": "chapters/029.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  },
+  {
+   "number": 30,
+   "title": "En retard",
+   "file": "chapters/030.json",
+   "updatedAt": "2026-11-29T00:11:22Z"
+  }
+ ]
 }

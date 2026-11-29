@@ -35,6 +35,11 @@
    "value": "— Il y avait trente maisons. Un lavoir, une école, une église avec un clocher carré. Le 12 novembre 1954, on a fermé les vannes. L'eau a monté pendant des jours. Elle est entrée dans les caves, puis dans les cuisines. À la fin, seul le clocher dépassait encore. Les anciens racontaient qu'un matin il n'était plus là."
   },
   {
+   "type": "image",
+   "src": "images/ch02-1.webp",
+   "caption": "Le village d'autrefois"
+  },
+  {
    "type": "text",
    "value": "— Et la cloche ? demanda Jade."
   },
@@ -183,6 +188,11 @@
    "value": "Hugo lui saisit le bras. Devant eux, la ligne blanche descendait sous une eau noire et immobile. Leurs lampes glissaient sur la surface sans rencontrer d'autre rive. À cet endroit, la route aurait dû monter vers le col, entre deux parois de roche."
   },
   {
+   "type": "image",
+   "src": "images/ch02-2.webp",
+   "caption": "La route engloutie"
+  },
+  {
    "type": "text",
    "value": "— C'est impossible, dit Hugo. Le lac est de l'autre côté. Nous lui tournons le dos depuis que nous sommes partis."
   },
@@ -289,6 +299,11 @@
   {
    "type": "text",
    "value": "Elle s'écarta lentement pour les laisser voir. Les empreintes franchissaient le seuil. Elles couvraient le carrelage, montaient sur le tapis, contournaient le comptoir. Devant l'escalier, elles se séparaient. Les unes s'enfonçaient vers la salle à manger, d'autres vers la porte du sous-sol, d'autres encore grimpaient les marches."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-3.webp",
+   "caption": "Les empreintes"
   },
   {
    "type": "text",

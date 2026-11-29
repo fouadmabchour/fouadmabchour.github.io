@@ -43,6 +43,11 @@
    "value": "Le reflet de Jade avait collé son visage au verre. Il posa une paume à plat. Des cercles s'élargirent jusqu'au cadre doré, pareils à ceux d'un caillou jeté dans l'eau. Au centre, cinq bouts de doigts pâles passèrent de ce côté-ci."
   },
   {
+   "type": "image",
+   "src": "images/ch07-1.webp",
+   "caption": "Des cercles dans la glace"
+  },
+  {
    "type": "text",
    "value": "Salomé cria. Le cuisinier disparut dans la salle à manger et revint avec la grande nappe de la desserte. Il la jeta sur le cadre, les yeux fermés. Une forme de main se dessina sous le tissu, hésita, puis s'effaça. Le bas de la nappe se balança encore un peu avant de s'immobiliser."
   },
@@ -89,6 +94,11 @@
   {
    "type": "text",
    "value": "Elle lâcha tout et grimpa au deuxième étage. Dans la première chambre ouverte, Salomé tirait l'homme blond en arrière par son gilet. À leurs pieds, le miroir d'une coiffeuse était brisé en dizaines de morceaux. Il tenait encore le bougeoir de cuivre dont il s'était servi."
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-2.webp",
+   "caption": "Le miroir brisé"
   },
   {
    "type": "text",
@@ -253,6 +263,11 @@
   {
    "type": "text",
    "value": "Au milieu du carreau, une ligne claire venait d'apparaître dans la buée. Aucun doigt ne touchait le verre. Le trait remonta en une courbe légère et s'affina. C'était une aile. Une autre suivit, sûre et rapide, puis un petit bec et une queue fourchue."
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-3.webp",
+   "caption": "Un dessin dans la buée"
   },
   {
    "type": "text",

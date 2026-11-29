@@ -11,6 +11,11 @@
    "value": "Le message du miroir s'était effacé, mais tous l'avaient lu. Depuis, ils occupaient la salle à manger, portes ouvertes, chacun à une table différente. On aurait dit des invités fâchés à la fin d'un mariage."
   },
   {
+   "type": "image",
+   "src": "images/ch14-1.webp",
+   "caption": "Chacun à sa table"
+  },
+  {
    "type": "text",
    "value": "La gouvernante gardait les mains croisées sur ses genoux. Elle n'avait pas secoué la poussière de ses manches. Après la cloche, elle avait disparu presque une demi-heure, et elle refusait toujours de dire où elle était allée. La jeune femme aux tresses avait roulé le bas mouillé de son jean. Deux fois, on lui avait demandé d'où venait l'eau. Deux fois, elle avait parlé d'une fuite à l'étage, et baissé les yeux. L'homme en veste blanche n'essayait plus de plaire à personne. Il connaissait les petites habitudes de chacun, et cela ne jouait pas en sa faveur."
   },
@@ -155,6 +160,11 @@
    "value": "— À cause d'un oiseau. En juin, une hirondelle s'est trompée de fenêtre. Elle tournait ici, sous le lustre. Les clients criaient. Toi, tu as éteint toutes les lampes, tu as ouvert la porte en grand, et tu as dit : « Personne ne bouge, elle va trouver le chemin. » Elle est sortie. Moi, j'étais en haut d'un escabeau, avec un filet ridicule. J'y suis resté un bon moment."
   },
   {
+   "type": "image",
+   "src": "images/ch14-2.webp",
+   "caption": "L'hirondelle de juin"
+  },
+  {
    "type": "text",
    "value": "— Pourquoi ?"
   },
@@ -213,6 +223,11 @@
   {
    "type": "text",
    "value": "Elle posa son front contre le verre. De l'autre côté, il fit de même. Elle sentit le froid de la glace et ne recula pas."
+  },
+  {
+   "type": "image",
+   "src": "images/ch14-3.webp",
+   "caption": "Front contre front"
   },
   {
    "type": "text",

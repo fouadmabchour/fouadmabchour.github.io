@@ -23,6 +23,11 @@
    "value": "La même robe noire, le même chignon roux et gris, la même mèche échappée sur la tempe. Elle avait une main sur la gorge."
   },
   {
+   "type": "image",
+   "src": "images/ch12-1.webp",
+   "caption": "Deux Béa"
+  },
+  {
    "type": "text",
    "value": "L'allumette brûla les doigts de Jade et tomba. Dans le noir, deux voix identiques dirent :"
   },
@@ -173,6 +178,11 @@
   {
    "type": "text",
    "value": "La femme regarda la plume. Ses doigts s'étaient repliés contre sa robe."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-2.webp",
+   "caption": "La plume tendue"
   },
   {
    "type": "text",
@@ -337,6 +347,11 @@
   {
    "type": "text",
    "value": "Les bras de la gouvernante se décroisèrent. Toute sa sévérité la quitta d'un coup. Elle porta une main à son col et défit un bouton, comme si elle manquait d'air. Puis, lentement, elle regarda à son tour le portrait, au-delà de la vitre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-3.webp",
+   "caption": "La même question"
   },
   {
    "type": "text",

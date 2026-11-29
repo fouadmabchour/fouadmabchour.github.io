@@ -23,6 +23,11 @@
    "value": "Elle prit le registre et le posa sur le comptoir, ouvert aux signatures. La dernière ligne lui sauta aux yeux. *Noé Lambert.* Aucun trait ne la barrait. Juste devant le N, une goutte d'encre ronde avait séché, là où une plume s'était posée sans aller plus loin. À côté, les quatre mots de sa propre écriture étaient intacts."
   },
   {
+   "type": "image",
+   "src": "images/ch22-1.webp",
+   "caption": "La goutte d'encre"
+  },
+  {
    "type": "text",
    "value": "Elle respira enfin. Depuis le coup de cloche, elle n'avait pas osé ouvrir ce livre, de peur d'y trouver un trait noir."
   },
@@ -187,6 +192,11 @@
    "value": "La silhouette dut se courber pour entrer. Elle portait un long manteau noir, si trempé que l'eau en coulait sans arrêt et disparaissait avant d'atteindre le sol. Une large main tenait une lanterne de fer. Derrière les carreaux, la flamme verte brûlait droit, sans trembler dans le courant d'air."
   },
   {
+   "type": "image",
+   "src": "images/ch22-2.webp",
+   "caption": "La silhouette à la lanterne"
+  },
+  {
    "type": "text",
    "value": "L'arrivant leva sa lumière et Jade chercha son visage."
   },
@@ -233,6 +243,11 @@
   {
    "type": "text",
    "value": "Le Passeur s'était détourné du portrait. Il fit face au grand miroir et en approcha sa lanterne. Dans la lueur verte, le verre perdit sa dureté. Une ride apparut au milieu, s'élargit en cercle et vint mourir contre le cadre doré, comme si l'on avait lancé un caillou dans une eau calme."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-3.webp",
+   "caption": "La lanterne devant le miroir"
   },
   {
    "type": "text",

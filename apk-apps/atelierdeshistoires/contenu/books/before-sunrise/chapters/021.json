@@ -31,6 +31,11 @@
    "value": "Au troisième étage, les empreintes filaient sur le tapis. Elles hésitaient devant l'échelle du grenier, revenaient en arrière et s'arrêtaient devant la chambre 17. Un trait de lumière soulignait le bas de la porte."
   },
   {
+   "type": "image",
+   "src": "images/ch21-1.webp",
+   "caption": "Les traces du troisième étage"
+  },
+  {
    "type": "text",
    "value": "— Le grenier n'a pas de verrou, souffla la gouvernante. Cette chambre, si."
   },
@@ -167,6 +172,11 @@
    "value": "Il se tut un moment. Puis la plume heurta le parquet et roula jusqu'au mur."
   },
   {
+   "type": "image",
+   "src": "images/ch21-2.webp",
+   "caption": "La plume abandonnée"
+  },
+  {
    "type": "text",
    "value": "— Je n'y arrive pas, dit-il d'une voix méconnaissable. J'ai posé la pointe sur le papier, juste devant la première lettre. Elle a fait une tache. Et je n'ai pas pu tirer le trait."
   },
@@ -249,6 +259,11 @@
   {
    "type": "text",
    "value": "Un grondement couvrit la suite. Les lanternes s'éteignirent en même temps. Jade tendit la main par la lucarne, aussi loin qu'elle put, pour qu'il la trouve dans l'obscurité."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-3.webp",
+   "caption": "La main tendue"
   },
   {
    "type": "text",

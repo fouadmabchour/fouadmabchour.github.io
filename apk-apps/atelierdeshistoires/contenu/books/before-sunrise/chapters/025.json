@@ -11,6 +11,11 @@
    "value": "Noé avait posé ses deux paumes contre le verre. Ses boucles lui collaient au front et il cherchait son souffle. Derrière lui, l'homme à la veste blanche, plié en deux, leva un pouce pour dire que tout allait bien."
   },
   {
+   "type": "image",
+   "src": "images/ch25-1.webp",
+   "caption": "La voix dans le miroir"
+  },
+  {
    "type": "text",
    "value": "— Jade, répéta Noé. Jade Armand."
   },
@@ -171,6 +176,11 @@
    "value": "— Le lac était si calme qu'on voyait la montagne dedans. Tu m'as demandé..."
   },
   {
+   "type": "image",
+   "src": "images/ch25-2.webp",
+   "caption": "Le soir d'août"
+  },
+  {
    "type": "text",
    "value": "— Attends. Ne dis rien."
   },
@@ -321,6 +331,11 @@
   {
    "type": "text",
    "value": "Noé leva la main. Sous l'hirondelle, il traça dans la buée plusieurs traits, les uns au-dessous des autres, comme les lignes d'une liste."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-3.webp",
+   "caption": "Les lignes dans la buée"
   },
   {
    "type": "text",
