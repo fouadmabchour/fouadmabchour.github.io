@@ -83,6 +83,11 @@
    "value": "— De lin ! dis-je."
   },
   {
+   "type": "image",
+   "src": "images/ch12-1.webp",
+   "caption": "De lin !"
+  },
+  {
    "type": "text",
    "value": "Un silence tombe sur la table. Beñat arrête de beurrer."
   },
@@ -167,6 +172,11 @@
    "value": "Côme se tourne vers moi. Il ne le savait pas. Moi, je ne savais pas que je le dirais. Je pique une tomate avec énergie. Elle traverse la table jusqu'à l'assiette de Beñat, qui la mange sans poser de question. Voilà ce que cinquante-deux ans de mariage apprennent à un homme."
   },
   {
+   "type": "image",
+   "src": "images/ch12-2.webp",
+   "caption": "La tomate voyageuse"
+  },
+  {
    "type": "text",
    "value": "— Et quand avez-vous compris qu'il n'était pas comme les autres ? reprend Lucette."
   },
@@ -233,6 +243,11 @@
   {
    "type": "text",
    "value": "Côme renverse la salière. Il lui présente ses excuses, la redresse, la renverse de nouveau avec sa manche et s'excuse une deuxième fois. Je ramasse le sel pour lui laisser un peu de temps. Nos doigts se frôlent au-dessus de la nappe, et nous retirons nos mains avec une politesse affolée."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-3.webp",
+   "caption": "Ils rougissent encore"
   },
   {
    "type": "text",

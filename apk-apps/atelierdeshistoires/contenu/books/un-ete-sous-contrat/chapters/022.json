@@ -71,6 +71,11 @@
    "value": "Le classeur bleu est ouvert à ma gauche. À droite, la machine à écrire. Entre les deux, une pile de deux cent treize pages dactylographiées. Il n'en existe pas d'autre copie. En haut de la première, le titre : *Nora ne plie jamais rien*."
   },
   {
+   "type": "image",
+   "src": "images/ch22-1.webp",
+   "caption": "Une seule copie"
+  },
+  {
    "type": "text",
    "value": "Je l'ai relu pendant la nuit, comme si Nina se tenait derrière mon épaule. Cette lecture a été très désagréable, et très utile."
   },
@@ -187,6 +192,11 @@
    "value": "Elle raccroche. Je regarde la pendule. Neuf heures treize. Elle a raison et je me lève. Je veux d'abord me raser, changer de chemise, boire un verre d'eau. Je laisse le manuscrit ouvert sur le bureau, à la page 171, et la fiche posée à côté. Je laisse aussi la fenêtre ouverte : la pièce a besoin d'air et moi également. Je n'ai pas fermé la porte. Personne ne monte jamais dans ce bureau. Même ma grand-mère frappe, d'ordinaire avec une cuillère."
   },
   {
+   "type": "image",
+   "src": "images/ch22-2.webp",
+   "caption": "Il fait très beau, vas-y"
+  },
+  {
    "type": "text",
    "value": "Je finis de boutonner ma chemise quand on sonne en bas."
   },
@@ -253,6 +263,11 @@
   {
    "type": "text",
    "value": "La cafetière est vieille et bruyante. Elle tousse, crache et siffle comme un train en gare, ce qui m'empêche d'entendre les pas dans l'escalier. Je prépare deux tasses. J'en ajoute une troisième, la jaune, celle que Nina préfère, pour dix heures. Je la pose un peu à l'écart et je tourne l'anse du côté où elle la prend toujours. Il est neuf heures trente-huit. Dans vingt-deux minutes, je n'aurai plus rien à cacher."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-3.webp",
+   "caption": "La tasse jaune"
   },
   {
    "type": "text",

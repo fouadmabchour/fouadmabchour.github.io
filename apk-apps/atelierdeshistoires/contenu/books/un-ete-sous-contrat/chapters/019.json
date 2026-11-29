@@ -67,6 +67,11 @@
    "value": "L'oiseau inspecte les abricots et détourne la tête avec mépris. Nina referme le sac et le met hors d'atteinte. Nous n'avons pas apporté de sandwich. Il nous trouve visiblement sans intérêt et va étudier les pieds du photographe."
   },
   {
+   "type": "image",
+   "src": "images/ch19-1.webp",
+   "caption": "Les abricots ne l'intéressent pas"
+  },
+  {
    "type": "text",
    "value": "— C'est la première fois qu'il me quitte sans rien me voler, dit-elle. Je me sens rejetée."
   },
@@ -167,6 +172,11 @@
    "value": "Je m'approche. Elle fait le dernier pas, lève le visage et pose sa main sur mon bras. Je l'embrasse. Ses lèvres sont douces et ont un goût d'abricot. C'est bref. Je ne pense à aucune phrase, ce qui ne m'était pas arrivé depuis que je sais écrire."
   },
   {
+   "type": "image",
+   "src": "images/ch19-2.webp",
+   "caption": "Un goût d'abricot"
+  },
+  {
    "type": "text",
    "value": "Puis nous nous écartons. Sa main reste un instant sur ma manche. Elle a toujours le sourire et le bout du nez tout rose."
   },
@@ -217,6 +227,11 @@
   {
    "type": "text",
    "value": "Les gens se retournent. Je reste immobile, les abricots contre ma chemise."
+  },
+  {
+   "type": "image",
+   "src": "images/ch19-3.webp",
+   "caption": "Article 8 !"
   },
   {
    "type": "text",

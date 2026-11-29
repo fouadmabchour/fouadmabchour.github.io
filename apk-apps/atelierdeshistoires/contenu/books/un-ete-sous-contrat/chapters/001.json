@@ -83,6 +83,11 @@
    "value": "Elle y pense. Elle entre d'un pas de propriétaire, saisit la pince dans son bec et me regarde, pour que je sache bien que c'est personnel."
   },
   {
+   "type": "image",
+   "src": "images/ch01-1.webp",
+   "caption": "C'est personnel"
+  },
+  {
    "type": "text",
    "value": "— La pince de ma mère ! s'étrangle M. Lartigue, à l'autre bout de la salle."
   },
@@ -153,6 +158,11 @@
   {
    "type": "text",
    "value": "Je connais ce genre de silence. Quelqu'un doit se dévouer. J'attrape une serpillière, je la plante au bord de la flaque comme un drapeau et je mets ma main en visière. Voilà. Maintenant, c'est moi qu'on regarde."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-2.webp",
+   "caption": "Une île, un ficus, deux parts de beurre"
   },
   {
    "type": "text",
@@ -269,6 +279,11 @@
   {
    "type": "text",
    "value": "Tailleur blanc, lunettes rouges. Elle a attendu cinq heures. Son tailleur n'a pas pris un pli, ce que je trouve presque vexant."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-3.webp",
+   "caption": "Pas un pli"
   },
   {
    "type": "text",

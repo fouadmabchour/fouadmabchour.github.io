@@ -23,6 +23,11 @@
    "value": "Côme tourne la clé. Micheline émet un bruit de vieille tante contrariée, puis se tait."
   },
   {
+   "type": "image",
+   "src": "images/ch05-1.webp",
+   "caption": "Il faut que ce soit sincère"
+  },
+  {
    "type": "text",
    "value": "— Il faut que ce soit sincère, précise-t-il. Elle a horreur de la flatterie."
   },
@@ -141,6 +146,11 @@
   {
    "type": "text",
    "value": "Les deux sœurs prennent mentalement des notes. Maialen serre les lèvres si fort qu'elles disparaissent. Elle attrape une planche en mousse, la plus large de toutes, une sorte de porte de grange jaune, et me la met dans les bras."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-2.webp",
+   "caption": "Une porte de grange jaune"
   },
   {
    "type": "text",
@@ -297,6 +307,11 @@
   {
    "type": "text",
    "value": "Côme est debout."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-3.webp",
+   "caption": "Debout"
   }
  ]
 }

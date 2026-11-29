@@ -31,6 +31,11 @@
    "value": "En vingt minutes, sa tente est debout, tendue comme un tambour. Il a même remercié le dernier piquet. La mienne a l'air d'avoir reçu une mauvaise nouvelle."
   },
   {
+   "type": "image",
+   "src": "images/ch14-1.webp",
+   "caption": "Comme un tambour, ou presque"
+  },
+  {
    "type": "text",
    "value": "— Veux-tu de l'aide ? demande Côme."
   },
@@ -141,6 +146,11 @@
   {
    "type": "text",
    "value": "Je perds quatre fois de suite. Quand j'annonce un roi, ma voix monte d'une octave et je précise qu'il est très gentil. Côme, lui, pose ses cartes avec un calme de notaire. Même Firmin soulève sa capuche pour mieux le scruter. Rien. Il gagne toutes les parties."
+  },
+  {
+   "type": "image",
+   "src": "images/ch14-2.webp",
+   "caption": "Un roi très gentil"
   },
   {
    "type": "text",
@@ -305,6 +315,11 @@
   {
    "type": "text",
    "value": "— Tu n'es pas virée."
+  },
+  {
+   "type": "image",
+   "src": "images/ch14-3.webp",
+   "caption": "Quatre mots"
   },
   {
    "type": "text",

@@ -75,6 +75,11 @@
    "value": "Il pose quand même le stylo à côté de ma main."
   },
   {
+   "type": "image",
+   "src": "images/ch26-1.webp",
+   "caption": "Je vais à peine lire"
+  },
+  {
    "type": "text",
    "value": "— Tu peux aussi ne pas ouvrir ce manuscrit, Nina. Ni ce soir, ni jamais."
   },
@@ -247,6 +252,11 @@
    "value": "— La page soixante et une en a onze. Elle l'a cherché."
   },
   {
+   "type": "image",
+   "src": "images/ch26-2.webp",
+   "caption": "Plus de remarques que de pages"
+  },
+  {
    "type": "text",
    "value": "Il attache son tablier, verse la farine et me laisse l'autre bout de la table. Pendant un moment, on n'entend que le pétrin. C'est le bruit que je préfère au monde quand j'ai quelque chose de difficile à dire. Il me laisse croire qu'on ne m'entendra pas."
   },
@@ -353,6 +363,11 @@
   {
    "type": "text",
    "value": "Je fixe le mot. Le mot me fixe. Je rajoute, beaucoup trop vite :"
+  },
+  {
+   "type": "image",
+   "src": "images/ch26-3.webp",
+   "caption": "Le mot la fixe"
   },
   {
    "type": "text",

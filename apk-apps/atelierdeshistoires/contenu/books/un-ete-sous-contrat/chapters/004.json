@@ -111,6 +111,11 @@
    "value": "Il se lève, contourne la poubelle, lui demande pardon et s'approche du monsieur. Je me poste derrière un présentoir de cartes postales. Je choisis un poulpe en béret et je le tiens devant mon visage. C'est exactement le genre de discrétion qui fait venir la police."
   },
   {
+   "type": "image",
+   "src": "images/ch04-1.webp",
+   "caption": "La discrétion même"
+  },
+  {
    "type": "text",
    "value": "— Bonjour, monsieur, commence Côme. Pardon de vous déranger. Pourriez-vous m'indiquer le chemin de la villa Etxe Urdina, s'il vous plaît ?"
   },
@@ -169,6 +174,11 @@
   {
    "type": "text",
    "value": "Côme pose alors sur ce mur le regard que d'autres réservent aux cathédrales. Au début, il ne répondait que par « oui » et « ah ». Maintenant, il demande combien pesait la sacoche, et quelle était la lettre la plus étrange. M. Harispe s'arrête, enchanté. C'était une enveloppe sans adresse. On y avait seulement écrit : « À celle qui rit fort, près du port. »"
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-2.webp",
+   "caption": "L'ombre des facteurs"
   },
   {
    "type": "text",
@@ -249,6 +259,11 @@
   {
    "type": "text",
    "value": "— Elles viennent toujours du même arbre, dit-il."
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-3.webp",
+   "caption": "Le même arbre"
   },
   {
    "type": "text",

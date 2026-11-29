@@ -47,6 +47,11 @@
    "value": "Il s'installe. Une femme lit sa phrase sur une fiche, son voisin montre la carte du doigt, et la serveuse les sert avec le même sourire. À onze heures, Henri se lève et va jusqu'au comptoir. Il ne commande rien. Il parle dix minutes du bois avec la serveuse, puis revient, rayonnant. Je lui demande s'il veut un petit soleil dans mon carnet. Il en veut deux. Le deuxième est pour le comptoir."
   },
   {
+   "type": "image",
+   "src": "images/ch30-1.webp",
+   "caption": "Une première fois au comptoir"
+  },
+  {
    "type": "text",
    "value": "À midi, je rejoins la boulangerie. Le livre est sorti en avril, et Bixente fête l'anniversaire de mon onzième licenciement par une séance de dédicaces. Il m'emmène d'abord devant le mur du fournil."
   },
@@ -161,6 +166,11 @@
   {
    "type": "text",
    "value": "Côme déplie la dernière chaise, qui lui échappe et tombe sur les pavés."
+  },
+  {
+   "type": "image",
+   "src": "images/ch30-2.webp",
+   "caption": "La chaise en fuite"
   },
   {
    "type": "text",
@@ -313,6 +323,11 @@
   {
    "type": "text",
    "value": "Je sors de ma sacoche le vieux stylo rouge. Julien y a mis une recharge neuve et a renoncé à le récupérer. Je cherche en moi l'envie de partir avant la fin. J'ai regardé des deux côtés de la feuille, et je n'ai pas trouvé de fin. Côme signe à gauche, en tout petit. Je signe à droite, en prenant toute la place que je veux. Un peu de rouge finit sur Micheline."
+  },
+  {
+   "type": "image",
+   "src": "images/ch30-3.webp",
+   "caption": "Un peu de rouge sur le vert"
   },
   {
    "type": "text",

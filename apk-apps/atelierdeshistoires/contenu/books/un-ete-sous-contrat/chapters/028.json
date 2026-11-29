@@ -43,6 +43,11 @@
    "value": "La bibliothécaire nous accueille dans le patio de la médiathèque, sous un grand arbre. Elle y a installé quarante chaises. Je les compte deux fois. La première, près de l'allée, est légèrement de travers. Je la redresse et lui demande pardon du dérangement, à voix basse."
   },
   {
+   "type": "image",
+   "src": "images/ch28-1.webp",
+   "caption": "Quarante chaises, dont une de travers"
+  },
+  {
    "type": "text",
    "value": "— Vous pouvez arrêter à tout moment, me rappelle la bibliothécaire. Je dis bonsoir, les gens boivent une citronnade et ils rentrent chez eux. J'ai prévu des biscuits dans les deux cas."
   },
@@ -141,6 +146,11 @@
   {
    "type": "text",
    "value": "La bibliothécaire lève fièrement le plateau. Je passe à la fiche numéro deux."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-2.webp",
+   "caption": "Timide, avant et après ce soir"
   },
   {
    "type": "text",
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "Dans tout le patio, des mains se referment sur les petits pains. Je recule d'un pas pour lui laisser le passage. Gérard dédaigne les biscuits, prend ma fiche numéro sept dans son bec et s'envole par-dessus le toit de la médiathèque. Nous le suivons tous du regard. Ma conclusion part vers l'océan."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-3.webp",
+   "caption": "La conclusion s'envole"
   },
   {
    "type": "text",

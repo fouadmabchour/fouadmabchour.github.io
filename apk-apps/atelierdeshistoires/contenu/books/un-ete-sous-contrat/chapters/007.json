@@ -31,6 +31,11 @@
    "value": "Je m'assois et la lampe m'éblouit. En face, Odette chausse ses lunettes et ouvre un carnet à spirale. J'ai passé onze entretiens d'embauche cette année, sans compter ceux que j'ai ratés. C'est la première fois que je transpire avant la première question."
   },
   {
+   "type": "image",
+   "src": "images/ch07-1.webp",
+   "caption": "C'est pour mieux voir la pâte"
+  },
+  {
    "type": "text",
    "value": "— Nom ?"
   },
@@ -227,6 +232,11 @@
    "value": "Je ris tellement que la confiture prend le mauvais chemin. Odette me tape dans le dos, avec une vigueur surprenante pour ses quatre-vingt-deux ans. Côme m'apporte un verre d'eau, le pose devant moi et recule d'un pas, comme s'il venait de nourrir un animal imprévisible."
   },
   {
+   "type": "image",
+   "src": "images/ch07-2.webp",
+   "caption": "Un animal imprévisible"
+  },
+  {
    "type": "text",
    "value": "— Ça va ?"
   },
@@ -325,6 +335,11 @@
   {
    "type": "text",
    "value": "De petits papiers dépassent des pages. Sur le plus long, l'écriture rouge demande : « Pourquoi s'embrasser sur un escabeau ? »"
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-3.webp",
+   "caption": "Onze romans d'amour"
   },
   {
    "type": "text",

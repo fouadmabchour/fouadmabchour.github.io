@@ -59,6 +59,11 @@
    "value": "Je tourne. Tout le monde tourne aussi, mais dans l'autre sens, et je me retrouve nez à nez avec Côme. Nous nous arrêtons à dix centimètres l'un de l'autre. Dans cette danse, personne ne se touche. Ça devrait m'arranger."
   },
   {
+   "type": "image",
+   "src": "images/ch15-1.webp",
+   "caption": "Nez à nez"
+  },
+  {
    "type": "text",
    "value": "— Bonjour, dit-il."
   },
@@ -211,6 +216,11 @@
    "value": "Et elle le fait. Elle s'avance et enchaîne les pas, droite comme un i, sans un geste de trop. Plus personne ne plaisante."
   },
   {
+   "type": "image",
+   "src": "images/ch15-2.webp",
+   "caption": "Le milieu de la piste"
+  },
+  {
    "type": "text",
    "value": "— Je viens ici depuis l'âge de six ans, me glisse-t-elle. Les trois premières années, je partais à droite."
   },
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Sous la lanterne du portail, une silhouette se tient toute droite. Tailleur blanc, carré argenté, lunettes rouges. Je ne sais pas depuis combien de temps elle nous regarde arriver. Assez longtemps, à voir son visage."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-3.webp",
+   "caption": "De la visite"
   },
   {
    "type": "text",

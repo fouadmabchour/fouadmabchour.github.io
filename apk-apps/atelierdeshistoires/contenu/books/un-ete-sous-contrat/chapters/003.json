@@ -51,6 +51,11 @@
    "value": "Mentir à Julien, c'est comme se cacher derrière un verre d'eau. Il me regarde une seconde de plus que nécessaire, puis il colle une gommette dorée sur ma robe jaune."
   },
   {
+   "type": "image",
+   "src": "images/ch03-1.webp",
+   "caption": "Une gommette imméritée"
+  },
+  {
    "type": "text",
    "value": "— Pourquoi ? je demande."
   },
@@ -105,6 +110,11 @@
   {
    "type": "text",
    "value": "— Pardon, dit-il à la chaise. Je ne vous avais pas vue. Je ne vous ai pas fait mal ?"
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-2.webp",
+   "caption": "Je ne vous ai pas fait mal ?"
   },
   {
    "type": "text",
@@ -189,6 +199,11 @@
   {
    "type": "text",
    "value": "Gérard regarde mon sac. Je le pose sur la marche, à côté du petit drapeau, le temps d'ouvrir la porte. Elle grince. En si bémol, je suppose. Quand je me retourne, un morceau de papier traîne dans l'allée et mon déjeuner passe au-dessus des hortensias."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-3.webp",
+   "caption": "Mon omelette !"
   },
   {
    "type": "text",

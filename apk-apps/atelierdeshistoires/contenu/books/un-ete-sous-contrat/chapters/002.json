@@ -31,6 +31,11 @@
    "value": "Elle choisit la buvette au bout de la promenade. Je commande une citronnade. Elle demande une eau plate, encore, et pousse vers moi un bol d'olives avec l'autorité d'un chirurgien."
   },
   {
+   "type": "image",
+   "src": "images/ch02-1.webp",
+   "caption": "On négocie mieux hydratée"
+  },
+  {
    "type": "text",
    "value": "— Je publie un auteur important, commence-t-elle. Il n'a pas écrit une ligne depuis quatorze mois."
   },
@@ -145,6 +150,11 @@
   {
    "type": "text",
    "value": "Elle me tend son téléphone. Je lis : « Vingt-huit mètres carrés. Le robinet de gauche donne de l'eau froide. Celui de droite aussi, puis il change d'avis. La porte grince en si bémol. Propriétaire silencieux. Vue sur la mer en se penchant, ce que je déconseille. »"
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-2.webp",
+   "caption": "Vue sur la mer en se penchant"
   },
   {
    "type": "text",
@@ -309,6 +319,11 @@
   {
    "type": "text",
    "value": "Devant des volets bleus, un homme très grand, aux cheveux bruns ondulés, se tient un peu de travers, comme s'il craignait de gêner le cadre. Chemise en lin bleu clair boutonnée jusqu'en haut, barbe de trois jours, yeux verts. Il ne regarde pas l'objectif. Quelque chose, hors de l'image, le fait sourire presque malgré lui, et je donnerais bien deux olives pour savoir quoi."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-3.webp",
+   "caption": "Ni barbe blanche, ni gilet"
   },
   {
    "type": "text",

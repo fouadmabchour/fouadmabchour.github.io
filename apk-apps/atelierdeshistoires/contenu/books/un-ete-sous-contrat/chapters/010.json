@@ -67,6 +67,11 @@
    "value": "Maialen ouvre la soirée. Elle porte une veste rouge et chante, presque sans bouger, une chanson lente sur un bateau qui rentre. Les conversations s'arrêtent. À la fin, je m'aperçois que je tiens mon verre penché depuis deux couplets. La limonade a gagné la table. Je m'excuse auprès de la table."
   },
   {
+   "type": "image",
+   "src": "images/ch10-1.webp",
+   "caption": "Pardon à la table"
+  },
+  {
    "type": "text",
    "value": "— C'est beau, dis-je à Maialen quand elle passe près de nous. J'ai… inondé votre mobilier."
   },
@@ -121,6 +126,11 @@
   {
    "type": "text",
    "value": "La salle rit avec elle, et elle rit la première. Puis elle termine, rouge et décoiffée, les deux bras en l'air. Je l'applaudis jusqu'à en avoir mal aux mains."
+  },
+  {
+   "type": "image",
+   "src": "images/ch10-2.webp",
+   "caption": "Trois minutes sans jamais se rencontrer"
   },
   {
    "type": "text",
@@ -237,6 +247,11 @@
   {
    "type": "text",
    "value": "Au refrain, il faut attendre le « ding » avant de reprendre. La machine le donne en retard. Je me tais donc, le micro à la main, et j'attends ma tartine devant quarante et une personnes. Il ne se passe rien. Je regarde l'appareil avec une inquiétude qui n'est pas feinte."
+  },
+  {
+   "type": "image",
+   "src": "images/ch10-3.webp",
+   "caption": "Il attend sa tartine"
   },
   {
    "type": "text",

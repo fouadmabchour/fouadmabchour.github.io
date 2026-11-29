@@ -43,6 +43,11 @@
    "value": "Il a installé deux chaises sous le tamaris, avec la table au milieu et une carafe de citronnade. La mienne est la plus proche du portail. Il m'a laissé le côté de la sortie."
   },
   {
+   "type": "image",
+   "src": "images/ch27-1.webp",
+   "caption": "Le côté de la sortie"
+  },
+  {
    "type": "text",
    "value": "Je pose le tout sur la table. Il voit dépasser le rouge dans les marges et avale sa salive."
   },
@@ -183,6 +188,11 @@
    "value": "Il cherche, lit, regarde la chaise et devient très sérieux."
   },
   {
+   "type": "image",
+   "src": "images/ch27-2.webp",
+   "caption": "Des excuses à une chaise"
+  },
+  {
    "type": "text",
    "value": "— C'est exact. J'ai donné le rôle à un tabouret."
   },
@@ -297,6 +307,11 @@
   {
    "type": "text",
    "value": "Je me lève avant de pleurer dans la citronnade. Il m'accompagne jusqu'au portail en gardant ses distances. Un cri rauque éclate. Gérard est perché sur le toit de Micheline et surveille le jardin comme un propriétaire."
+  },
+  {
+   "type": "image",
+   "src": "images/ch27-3.webp",
+   "caption": "Le propriétaire surveille"
   },
   {
    "type": "text",

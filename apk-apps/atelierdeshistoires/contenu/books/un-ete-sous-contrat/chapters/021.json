@@ -55,6 +55,11 @@
    "value": "La salle sent le bois ciré et le café. Une petite estrade, deux fauteuils, une carafe, une soixantaine de personnes. Mme Duclos a réservé trois chaises près de la porte, « pour qui voudrait filer ». Les deux premiers habitants ont déjà parlé de leur livre. Côme passera en dernier, avec l'annuaire des marées de son grand-père, couvert de petites notes. Maialen est au troisième rang, dans sa veste rouge. Elle me montre la sortie de secours avec l'autorité de quelqu'un qui repère les courants, puis adresse à Côme un petit signe de tête."
   },
   {
+   "type": "image",
+   "src": "images/ch21-1.webp",
+   "caption": "La sortie est repérée"
+  },
+  {
    "type": "text",
    "value": "Mon téléphone vibre. C'est Odette."
   },
@@ -155,6 +160,11 @@
    "value": "Il pose la fiche bleue sur la table. Il la place bien droite, puis se lève et descend de l'estrade."
   },
   {
+   "type": "image",
+   "src": "images/ch21-2.webp",
+   "caption": "La fiche bleue"
+  },
+  {
    "type": "text",
    "value": "— M. Delorge s'arrête là, dis-je au public. C'était prévu que ce soit possible. Merci de l'avoir écouté."
   },
@@ -197,6 +207,11 @@
   {
    "type": "text",
    "value": "Je m'assieds à l'autre bout du banc, une place vide entre nous."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-3.webp",
+   "caption": "Reste, sans parler"
   },
   {
    "type": "text",

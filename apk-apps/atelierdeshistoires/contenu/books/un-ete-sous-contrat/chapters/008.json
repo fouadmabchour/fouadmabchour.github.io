@@ -55,6 +55,11 @@
    "value": "Nous arrivons à six heures moins vingt. Côme se gare au bout du parking, à une trentaine de mètres d'une porte verte marquée d'un 2 blanc. Le nez de Micheline disparaît derrière un gros camion de glace. De la porte, on ne voit plus que son derrière vert pomme. Au-dessus de la porte, une grande horloge avance par petits sauts. De l'autre côté, le quai file tout droit vers la jetée. Je repère toujours les lieux en arrivant : avec moi, les départs sont souvent précipités."
   },
   {
+   "type": "image",
+   "src": "images/ch08-1.webp",
+   "caption": "Un derrière vert pomme"
+  },
+  {
    "type": "text",
    "value": "Dans la halle, tout brille : le sol, la glace, les poissons, les cirés. La visite dure vingt minutes. Devant les turbots, je répète à Côme qu'il peut s'arrêter quand il veut. Un turbot paraît approuver. Un peu après six heures, une femme aux bras solides monte sur une estrade. Son badge annonce « Pantxika ». Elle vend les lots réservés aux visiteurs."
   },
@@ -81,6 +86,11 @@
   {
    "type": "text",
    "value": "C'est plus fort que lui, plus fort que Pantxika et toute la halle réunies. Il sort une main de sa poche et lève le doigt."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-2.webp",
+   "caption": "Un goéland"
   },
   {
    "type": "text",
@@ -205,6 +215,11 @@
   {
    "type": "text",
    "value": "Avant la jetée, la feuille se plaque contre la barrière fermée. Je l'attrape à deux mains et je la retourne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-3.webp",
+   "caption": "Course-poursuite sur le quai"
   },
   {
    "type": "text",

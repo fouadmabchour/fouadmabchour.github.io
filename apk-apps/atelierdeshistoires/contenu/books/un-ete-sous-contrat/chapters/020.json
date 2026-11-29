@@ -63,6 +63,11 @@
    "value": "J'avais laissé mon déjeuner sur la table et la porte grande ouverte. Gérard est debout au milieu de ma cuisine, mon sandwich dans le bec. Il a traversé mon linge, et mon bandeau à cheveux jaune à pois lui est resté sur le dos."
   },
   {
+   "type": "image",
+   "src": "images/ch20-1.webp",
+   "caption": "Gérard visite la cuisine"
+  },
+  {
    "type": "text",
    "value": "— La mouette a mis mon bandeau !"
   },
@@ -143,6 +148,11 @@
    "value": "Nous sommes seuls. Il n'y a plus d'écran, et Gérard est dehors. Derrière Côme, les onze romans de Victoria Desmoulins sont alignés sur leur étagère, bien droits, comme un jury. Il suffirait d'une phrase : « Solange me paie. » Trois mots, même pas difficiles à épeler."
   },
   {
+   "type": "image",
+   "src": "images/ch20-2.webp",
+   "caption": "Devant le jury des romans"
+  },
+  {
    "type": "text",
    "value": "J'ouvre la bouche. Il attend avec douceur, et j'ai l'impression qu'il a presque aussi peur que moi. Je me dis qu'il regrette le baiser. Je me dis que demain, il aura meilleure mine. Je me dis surtout que demain, il me parlera encore."
   },
@@ -209,6 +219,11 @@
   {
    "type": "text",
    "value": "Micheline monte sur le plateau et s'en va, très digne, comme une reine en visite officielle. Nous rentrons à pied, par le sentier à l'ombre, une gourde chacun, avec trois quarts d'heure de marche devant nous. Trois quarts d'heure, sans oiseau, sans écran, sans capot. Je peux enfin parler."
+  },
+  {
+   "type": "image",
+   "src": "images/ch20-3.webp",
+   "caption": "Une reine en visite officielle"
   },
   {
    "type": "text",

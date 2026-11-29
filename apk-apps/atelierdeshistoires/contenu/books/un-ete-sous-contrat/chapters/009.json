@@ -11,6 +11,11 @@
    "value": "Gérard atterrit aussitôt à deux mètres. Il fixe mon pied, la plume de travers, avec l'air d'un client dont le plat est arrivé. Je fourre le contrat au fond du sac, je jette la sardine et j'étends les bras au-dessus des caisses. Quand Côme revient avec trois glacières, je monte la garde comme un épouvantail."
   },
   {
+   "type": "image",
+   "src": "images/ch09-1.webp",
+   "caption": "L'épouvantail"
+  },
+  {
    "type": "text",
    "value": "— La mouette voulait se servir !"
   },
@@ -191,6 +196,11 @@
    "value": "Je m'assois à l'autre bout du muret. Je ne compte pas les minutes et je ne propose rien. Je regarde une fourmi transporter une miette trois fois plus grosse qu'elle, et je garde même pour moi le prénom que je lui ai donné. Côme respire. La rue sent le pain et le citron. Au bout d'un moment, il penche la tête vers la fourmi."
   },
   {
+   "type": "image",
+   "src": "images/ch09-2.webp",
+   "caption": "Ne rien faire, à deux"
+  },
+  {
    "type": "text",
    "value": "— Elle a vu trop grand, elle aussi."
   },
@@ -353,6 +363,11 @@
   {
    "type": "text",
    "value": "Au premier étage de la villa, la fenêtre du bureau est allumée. Côme devait dormir deux jours, il n'a même pas commencé. Son ombre va et vient derrière le rideau. Elle s'arrête, se penche et ne bouge presque plus."
+  },
+  {
+   "type": "image",
+   "src": "images/ch09-3.webp",
+   "caption": "Une fenêtre allumée"
   },
   {
    "type": "text",

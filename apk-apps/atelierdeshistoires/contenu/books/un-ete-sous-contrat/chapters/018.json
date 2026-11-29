@@ -27,6 +27,11 @@
    "value": "Côme rouvre la porte du réfrigérateur, comme pour lui laisser une seconde chance."
   },
   {
+   "type": "image",
+   "src": "images/ch18-1.webp",
+   "caption": "Une seconde chance pour le frigo"
+  },
+  {
    "type": "text",
    "value": "Depuis quatre jours, j'évite Odette. J'ai mené une enquête d'une rare finesse : « Quand vous dites la fin, c'est une fin de quelle longueur ? » Elle n'a entendu que mon cri. Rien sur le contrat ni sur l'argent. En revanche, chaque fois qu'elle me croise, elle me tapote la main comme si j'avais raté un train. Elle m'a promis de ne pas en parler à Côme. « Ce n'est pas à moi de lui porter tes bêtises », m'a-t-elle dit. J'ai trop de bêtises en stock pour demander laquelle."
   },
@@ -135,6 +140,11 @@
    "value": "La deuxième occasion nous attend au portail de la villa. Elle mesure deux mètres de haut et elle a un long cou blanc. C'est un pédalo en forme de cygne, posé sur une remorque, que M. Lacoste, du numéro quinze, s'apprête à faire entrer en marche arrière."
   },
   {
+   "type": "image",
+   "src": "images/ch18-2.webp",
+   "caption": "Le pensionnaire de l'hiver"
+  },
+  {
    "type": "text",
    "value": "— Ah, Côme ! Comme l'an dernier ! Je vous le mets sous le tilleul jusqu'au printemps ?"
   },
@@ -233,6 +243,11 @@
   {
    "type": "text",
    "value": "Elle attend la suite. Il n'y en a pas."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-3.webp",
+   "caption": "Un non tout entier"
   },
   {
    "type": "text",
