@@ -2,14 +2,195 @@
  "id": "un-ete-sous-contrat",
  "title": "Un été sous contrat",
  "author": "FouLaude",
- "summary": "Nina vient de perdre son onzième emploi en un an. Cette fois, une mouette, un mariage et quarante litres de sauce tomate sont en cause. Quand une éditrice désespérée lui propose 15 000 euros pour l'été, elle signe avant même de lire. Sa mission : faire vivre dix premières fois à Côme, un écrivain très timide qui n'arrive plus à écrire. Surf, karaoké, mariage d'inconnus : tout est permis, sauf deux choses. Il ne doit jamais savoir qu'elle est payée. Et elle n'a pas le droit de le séduire. Facile ! Côme répète ses appels au livreur de pizzas et s'excuse auprès des meubles. Mais il cache lui aussi un secret. Sous le nom de Victoria Desmoulins, il est la reine du roman d'amour, alors qu'il n'a jamais été amoureux. Et il a peut-être compris bien plus de choses que Nina ne le croit. Dix défis, deux menteurs, un seul été. Et un contrat qui n'avait pas prévu les sentiments.",
+ "summary": "Nina, 29 ans, vient de perdre son onzième emploi en un an. Cette fois, une mouette, un mariage et quarante litres de sauce tomate sont en cause. Quand une éditrice désespérée lui propose 15 000 euros pour l'été, elle signe avant même de lire. Sa mission : faire vivre dix premières fois à Côme, 31 ans, un écrivain très timide qui n'arrive plus à écrire. Surf, karaoké, mariage d'inconnus : Côme peut toujours dire non. Nina, elle, a deux règles à respecter. Il ne doit jamais savoir qu'elle est payée. Et elle n'a pas le droit de le séduire. Facile ! Côme répète ses appels au livreur de pizzas et s'excuse auprès des meubles. Mais il cache lui aussi un secret. Sous le nom de Victoria Desmoulins, il est la reine du roman d'amour, alors qu'il n'a jamais été amoureux. Et il a peut-être compris bien plus de choses que Nina ne le croit. Dix défis, deux menteurs, un seul été. Et un contrat qui n'avait pas prévu les sentiments.",
  "cover": "books/un-ete-sous-contrat/cover.webp",
  "categories": [
   "comedie",
   "romance"
  ],
  "tags": [],
- "status": "ongoing",
- "updatedAt": "2026-11-29T02:50:25Z",
- "chapters": []
+ "status": "completed",
+ "updatedAt": "2026-11-29T03:08:34Z",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Le onzième",
+   "file": "chapters/001.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 2,
+   "title": "Article 8",
+   "file": "chapters/002.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 3,
+   "title": "Bonjour, chaise",
+   "file": "chapters/003.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 4,
+   "title": "Premier défi : pardon, monsieur",
+   "file": "chapters/004.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 5,
+   "title": "Deuxième défi : debout",
+   "file": "chapters/005.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 6,
+   "title": "Pas mal pour une chute",
+   "file": "chapters/006.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 7,
+   "title": "Crêpes et interrogatoire",
+   "file": "chapters/007.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 8,
+   "title": "Troisième défi : adjugé",
+   "file": "chapters/008.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 9,
+   "title": "Douze kilos",
+   "file": "chapters/009.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 10,
+   "title": "Quatrième défi : le micro",
+   "file": "chapters/010.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 11,
+   "title": "Cinquième défi : des gens qui s'aiment",
+   "file": "chapters/011.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 12,
+   "title": "Nos noces de lin",
+   "file": "chapters/012.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 13,
+   "title": "Trois minutes",
+   "file": "chapters/013.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 14,
+   "title": "Sixième défi : mille étoiles",
+   "file": "chapters/014.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 15,
+   "title": "Septième défi : à gauche",
+   "file": "chapters/015.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 16,
+   "title": "Ce que le vent a dit",
+   "file": "chapters/016.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 17,
+   "title": "Le solde",
+   "file": "chapters/017.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 18,
+   "title": "Huitième défi : non",
+   "file": "chapters/018.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 19,
+   "title": "Puis-je ?",
+   "file": "chapters/019.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 20,
+   "title": "Les trois aveux ratés",
+   "file": "chapters/020.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 21,
+   "title": "Neuvième défi : bonsoir",
+   "file": "chapters/021.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 22,
+   "title": "Page 214",
+   "file": "chapters/022.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 23,
+   "title": "Nora",
+   "file": "chapters/023.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 24,
+   "title": "Le douzième",
+   "file": "chapters/024.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 25,
+   "title": "Chapitre blanc",
+   "file": "chapters/025.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 26,
+   "title": "Stylo rouge",
+   "file": "chapters/026.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 27,
+   "title": "Dixième défi",
+   "file": "chapters/027.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 28,
+   "title": "Victoria",
+   "file": "chapters/028.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 29,
+   "title": "Le dernier chapitre",
+   "file": "chapters/029.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  },
+  {
+   "number": 30,
+   "title": "Premières fois",
+   "file": "chapters/030.json",
+   "updatedAt": "2026-11-29T03:08:34Z"
+  }
+ ]
 }
