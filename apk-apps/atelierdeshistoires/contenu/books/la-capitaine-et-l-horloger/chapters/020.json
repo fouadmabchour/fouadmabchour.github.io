@@ -47,6 +47,11 @@
    "value": "Il ouvrit le carter de la pompe, bien refroidie, et en sortit une petite roue de laiton. Cinq dents manquaient, à la suite."
   },
   {
+   "type": "image",
+   "src": "images/ch20-1.webp",
+   "caption": "Cinq dents en moins"
+  },
+  {
    "type": "text",
    "value": "— Elle avait l'âge de ma tante, dit Adèle. J'avais prévu de la changer."
   },
@@ -191,6 +196,11 @@
    "value": "— Elle a toujours donné l'heure, déclara-t-il avec émotion. Pas toujours la bonne, depuis la Porte. Mais elle s'est donné du mal."
   },
   {
+   "type": "image",
+   "src": "images/ch20-2.webp",
+   "caption": "Hommage à une pendule"
+  },
+  {
    "type": "text",
    "value": "— C'était très beau, dit Rahmat. J'espère qu'on en dira autant de moi."
   },
@@ -221,6 +231,11 @@
   {
    "type": "text",
    "value": "Tous se retournèrent. La tête dans le seau suivant, posé derrière lui, Virgule buvait avec méthode. Elle dépassa la marque sans ralentir."
+  },
+  {
+   "type": "image",
+   "src": "images/ch20-3.webp",
+   "caption": "Elle ne respecte pas les traits"
   },
   {
    "type": "text",

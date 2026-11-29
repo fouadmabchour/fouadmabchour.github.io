@@ -91,6 +91,11 @@
    "value": "Vane frappa les galets du bout de sa canne. Le bruit courut autour du cirque et revint derrière lui. Il se retourna, ne vit personne et lissa ses cheveux."
   },
   {
+   "type": "image",
+   "src": "images/ch27-1.webp",
+   "caption": "L'écho a le dernier mot"
+  },
+  {
    "type": "text",
    "value": "— J'ai suivi la fumée de votre cheminée, capitaine. Elle penche, mais elle est d'une grande franchise. À présent, réglons cela entre gens raisonnables. Un choix, une fois par génération. Je peux vous dédommager."
   },
@@ -173,6 +178,11 @@
   {
    "type": "text",
    "value": "Il se pencha davantage. Dans le lac, l'autre Vane déplaçait un disque doré, inscrivait un chiffre et en prenait un deuxième. Autour de la table attendaient onze chaises vides. On n'y voyait ni veste, ni livre, ni chapeau oublié par un visiteur. L'homme déplaça un nouveau disque."
+  },
+  {
+   "type": "image",
+   "src": "images/ch27-2.webp",
+   "caption": "Onze chaises vides"
   },
   {
    "type": "text",
@@ -265,6 +275,11 @@
   {
    "type": "text",
    "value": "Virgule renifla le cuir, baissa la tête et recula d'un pas."
+  },
+  {
+   "type": "image",
+   "src": "images/ch27-3.webp",
+   "caption": "La sacoche que Virgule respecte"
   },
   {
    "type": "text",

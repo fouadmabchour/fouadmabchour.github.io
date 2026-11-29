@@ -55,6 +55,11 @@
    "value": "Personne ne parla. Le lac des Heures reposait au milieu d'un grand cirque de calcaire, ouvert sur le ciel. Rien ne bougeait à sa surface. Les parois blanches s'y enfonçaient aussi haut qu'elles s'élevaient dans l'air. Une rive de galets pâles longeait l'eau. Le ciel au-dessus d'eux était bleu. Dans le lac, il était rose, comme un soir d'une autre année. Un vol d'oiseaux y passa, et Adèle leva la tête : le vrai ciel était vide."
   },
   {
+   "type": "image",
+   "src": "images/ch23-1.webp",
+   "caption": "Le lac des Heures"
+  },
+  {
    "type": "text",
    "value": "Rahmat siffla entre ses dents."
   },
@@ -195,6 +200,11 @@
    "value": "Il retira ses lunettes, les essuya, puis oublia de les remettre. Adèle les lui prit des mains et les lui posa doucement sur le nez."
   },
   {
+   "type": "image",
+   "src": "images/ch23-2.webp",
+   "caption": "Quarante ans"
+  },
+  {
    "type": "text",
    "value": "— Il n'a pas abandonné mon père, dit-il. Il a dormi."
   },
@@ -241,6 +251,11 @@
   {
    "type": "text",
    "value": "Au milieu de tout cela, un homme en costume brun rampait sur les galets, les coudes d'abord. Il avait une loupe vissée à l'œil, une chaussette trouée au pied gauche, aucune au droit, et le derrière en l'air. Il soulevait chaque caillou, s'excusait auprès de lui et le remettait en place."
+  },
+  {
+   "type": "image",
+   "src": "images/ch23-3.webp",
+   "caption": "À la recherche d'une vis"
   },
   {
    "type": "text",

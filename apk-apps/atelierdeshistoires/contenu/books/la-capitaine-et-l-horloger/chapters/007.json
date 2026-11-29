@@ -99,6 +99,11 @@
    "value": "Le silence dura longtemps. Basile, la fourchette levée, visait encore l'endroit où s'était trouvé son dîner."
   },
   {
+   "type": "image",
+   "src": "images/ch07-1.webp",
+   "caption": "Il ne reste que le couvercle"
+  },
+  {
    "type": "text",
    "value": "— Rahmat, dit Adèle d'une voix posée, où est le poulet ?"
   },
@@ -187,6 +192,11 @@
    "value": "Pendant ce temps, Rahmat était allé chercher sa boîte à outils. Il déplaça deux clés, une burette et un chiffon, puis découvrit ses six plus jolies boîtes de sardines, alignées comme des lingots."
   },
   {
+   "type": "image",
+   "src": "images/ch07-2.webp",
+   "caption": "Les économies de Rahmat"
+  },
+  {
    "type": "text",
    "value": "— Rahmat, dit Adèle avec une douceur inhabituelle, nous sommes amis depuis longtemps."
   },
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "Basile mangeait sa banane à la fourchette."
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-3.webp",
+   "caption": "Une fourchette pour un poulet"
   },
   {
    "type": "text",

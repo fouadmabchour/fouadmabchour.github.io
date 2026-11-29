@@ -35,6 +35,11 @@
    "value": "Il posa le chapeau sur un coffre et recula. Elle le prit, passa le pouce sur le feutre usé, puis l'envoya dans la nuit d'un geste ample. Il tournoya, se posa sur l'eau noire et s'éloigna, les bords bien étalés. Le courant l'emporta au-delà du cercle de lumière."
   },
   {
+   "type": "image",
+   "src": "images/ch10-1.webp",
+   "caption": "Premier lancer"
+  },
+  {
    "type": "text",
    "value": "Basile consulta une montre et fit la soustraction."
   },
@@ -163,6 +168,11 @@
    "value": "Le chapeau s'y était accroché par le bord. Il se balançait au ras de l'eau, gorgé et dégoulinant, avec l'air satisfait d'un client qui a enfin trouvé la sonnette."
   },
   {
+   "type": "image",
+   "src": "images/ch10-2.webp",
+   "caption": "L'air satisfait"
+  },
+  {
    "type": "text",
    "value": "— Il est parti vers l'aval ! protesta Basile. Je l'ai vu !"
   },
@@ -285,6 +295,11 @@
   {
    "type": "text",
    "value": "— Je n'ai pas les mains libres."
+  },
+  {
+   "type": "image",
+   "src": "images/ch10-3.webp",
+   "caption": "Quarante centimètres"
   },
   {
    "type": "text",

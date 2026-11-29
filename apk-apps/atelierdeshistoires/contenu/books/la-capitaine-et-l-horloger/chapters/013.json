@@ -75,6 +75,11 @@
    "value": "Restait à sortir. Jalen posa une galette sur la carte, à la place du yacht, puis suivit du doigt un mince filet bleu."
   },
   {
+   "type": "image",
+   "src": "images/ch13-1.webp",
+   "caption": "Un yacht en galette"
+  },
+  {
    "type": "text",
    "value": "— Le chenal des Jarres. Il passe derrière mon chantier et rejoint le fleuve plus haut. D'habitude, il n'y a pas assez de fond pour vous. Mais chaque matin, à cinq heures quarante-six, l'eau monte de deux mains. À six heures, elle redescend."
   },
@@ -173,6 +178,11 @@
   {
    "type": "text",
    "value": "— Madame, nous sommes en pleine évasion !"
+  },
+  {
+   "type": "image",
+   "src": "images/ch13-2.webp",
+   "caption": "En pleine évasion"
   },
   {
    "type": "text",
@@ -381,6 +391,11 @@
   {
    "type": "text",
    "value": "La cheminée, si droite une minute plus tôt, lâchait sa fumée de travers. Elle était tordue à gauche, exactement comme dans l'aperçu."
+  },
+  {
+   "type": "image",
+   "src": "images/ch13-3.webp",
+   "caption": "Tordue à gauche"
   }
  ]
 }

@@ -83,6 +83,11 @@
    "value": "— Notre poulet au riz du 17 octobre ! Encore chaud !"
   },
   {
+   "type": "image",
+   "src": "images/ch29-1.webp",
+   "caption": "Le poulet a une semaine de retard"
+  },
+  {
    "type": "text",
    "value": "— Chaud, et un jour où on ne l'attendait plus, dit Rahmat. Basile, vous me devez une sardine. Au singulier."
   },
@@ -191,6 +196,11 @@
    "value": "Lian s'avança. Elle attendait ce moment depuis des mois et ne se pressa pas. Elle étala sur la table les cartes et le registre de Long Tirai, puis les originaux, avec les marges où Vane avait noté ses prix. Elle expliqua la manœuvre, terre après terre, famille après famille. Quand elle eut fini, l'inspectrice contempla les vingt-deux parcelles alignées devant elle."
   },
   {
+   "type": "image",
+   "src": "images/ch29-2.webp",
+   "caption": "Un dossier très clair"
+  },
+  {
    "type": "text",
    "value": "— Je n'ai jamais reçu de dossier aussi clair."
   },
@@ -265,6 +275,11 @@
   {
    "type": "text",
    "value": "Elle saisit le papier, le glissa dans sa chemise et courut jusqu'au bateau, poursuivie par la chèvre, sous les applaudissements du quai. Pour la première fois de sa carrière, elle s'enfuyait d'un bureau sans y laisser de dettes."
+  },
+  {
+   "type": "image",
+   "src": "images/ch29-3.webp",
+   "caption": "Fuir un bureau sans dettes"
   },
   {
    "type": "text",

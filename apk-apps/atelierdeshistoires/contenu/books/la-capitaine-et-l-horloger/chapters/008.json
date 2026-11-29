@@ -99,6 +99,11 @@
    "value": "Il était là, sur le pont, trempé jusqu'aux os. Son costume crème avait la couleur et l'élégance d'une serpillière. Surtout, il portait le chapeau rouge. C'était bien l'énorme feutre à larges bords qu'il avait refusé au port et que la lettre l'avait obligé à emporter."
   },
   {
+   "type": "image",
+   "src": "images/ch08-1.webp",
+   "caption": "L'homme au chapeau rouge"
+  },
+  {
    "type": "text",
    "value": "— Non, dit-il."
   },
@@ -197,6 +202,11 @@
   {
    "type": "text",
    "value": "La véritable Adèle avait levé le couvercle de la marmite devant son visage. Elle l'abaissa d'un centimètre, regarda par-dessus et le remonta aussitôt."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-2.webp",
+   "caption": "Derrière la fonte"
   },
   {
    "type": "text",
@@ -405,6 +415,11 @@
   {
    "type": "text",
    "value": "Rahmat les regarda tour à tour. Il sortit tranquillement son carnet et son crayon."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-3.webp",
+   "caption": "Le carnet de Rahmat"
   },
   {
    "type": "text",

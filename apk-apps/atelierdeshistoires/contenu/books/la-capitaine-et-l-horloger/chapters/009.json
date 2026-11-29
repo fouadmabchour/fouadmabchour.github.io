@@ -79,6 +79,11 @@
    "value": "Pour mesurer la distance à respecter, ils se tenaient donc à quatre-vingt-dix centimètres."
   },
   {
+   "type": "image",
+   "src": "images/ch09-1.webp",
+   "caption": "Quatre-vingt-dix centimètres"
+  },
+  {
    "type": "text",
    "value": "— Vous êtes déjà en infraction, dit Lian."
   },
@@ -235,6 +240,11 @@
    "value": "— Je suis ponctuel. Cela demande une hâte permanente."
   },
   {
+   "type": "image",
+   "src": "images/ch09-2.webp",
+   "caption": "Le moins pressé recule"
+  },
+  {
    "type": "text",
    "value": "Aucun des deux ne recula. Au bout de trois minutes, Rahmat leur apporta à chacun un biscuit. Ils finirent par reculer ensemble, en comptant jusqu'à trois, et se retrouvèrent chacun à son point de départ. Basile déclara que l'essai était concluant. Adèle lui demanda ce qu'il avait conclu, et il changea de sujet."
   },
@@ -321,6 +331,11 @@
   {
    "type": "text",
    "value": "Elle rattacha Virgule avec un vrai nœud. Puis elle monta sur le banc de la barre et cloua le traité au plafond de l'abri, là où aucune chèvre ne pourrait l'atteindre. Basile lui fit passer les clous un par un, posés au bout de sa règle. Elle trouva cela parfaitement idiot, et se surprit à regretter qu'il n'y en ait que quatre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch09-3.webp",
+   "caption": "Hors de portée"
   },
   {
    "type": "text",

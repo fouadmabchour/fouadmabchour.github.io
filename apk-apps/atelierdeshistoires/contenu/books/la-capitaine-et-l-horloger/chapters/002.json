@@ -111,6 +111,11 @@
    "value": "Il descendit l'objet dans sa cabine et le posa sur la pendule. Elle eut immédiatement l'air d'une vieille dame qui partait aux courses."
   },
   {
+   "type": "image",
+   "src": "images/ch02-1.webp",
+   "caption": "Une vieille dame aux courses"
+  },
+  {
    "type": "text",
    "value": "À midi dix-neuf, la sirène toussa. À midi vingt-trois, le quai s'éloigna et l'estomac de Basile tenta de rester à terre."
   },
@@ -161,6 +166,11 @@
   {
    "type": "text",
    "value": "À seize heures, le port était loin derrière eux, au bout d'une dizaine de méandres. Des pirogues chargées de fruits descendaient le courant, et leurs rameuses saluaient Rahmat par son nom. Les rives s'élevaient, vertes, touffues, pleines de cris dont Basile n'avait pas apporté la liste. Un insecte se posa sur sa manche. Il avait six pattes, quatre ailes et une curiosité sans bornes."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-2.webp",
+   "caption": "Le visiteur à quatre ailes"
   },
   {
    "type": "text",
@@ -313,6 +323,11 @@
   {
    "type": "text",
    "value": "Virgule se tenait debout sur la chaise où il avait plié son costume, les pattes avant contre la cloison. Cela lui donnait, à vue de nez, un mètre soixante. Elle mâchait la page neuf."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-3.webp",
+   "caption": "Un mètre soixante"
   },
   {
    "type": "text",

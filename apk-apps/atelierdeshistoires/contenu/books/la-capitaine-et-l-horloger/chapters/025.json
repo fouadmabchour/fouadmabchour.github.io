@@ -63,6 +63,11 @@
    "value": "Le rire d'Anselme continua un instant, tout seul, comme un balancier qu'on vient de lâcher. Basile posa la photographie à côté de la montre. Le bord avait jauni. L'encre du verso était devenue brune."
   },
   {
+   "type": "image",
+   "src": "images/ch25-1.webp",
+   "caption": "Le bord a jauni"
+  },
+  {
    "type": "text",
    "value": "— Je l'ai glissée dans ma pendule avant de partir, murmura Anselme. Elle était toute neuve."
   },
@@ -125,6 +130,11 @@
   {
    "type": "text",
    "value": "Sa voix se brisa sur le dernier mot. Basile ouvrit les bras et s'arrêta à mi-chemin, gauche, inquiet, une manche plus haute que l'autre. Anselme s'y jeta. Le chapeau rouge roula sur les galets. Ils restèrent ainsi, agrippés l'un à l'autre, avec les mêmes épaules et les mêmes cheveux noirs. Adèle n'aurait plus su dire lequel des deux consolait l'autre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-2.webp",
+   "caption": "Lequel console l'autre ?"
   },
   {
    "type": "text",
@@ -309,6 +319,11 @@
   {
    "type": "text",
    "value": "Adèle baissa les yeux. Virgule, qu'elle avait laissée bien attachée à bord, la regardait au-dessus d'une bouche déjà pleine. Sa corde dénouée traînait derrière elle."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-3.webp",
+   "caption": "Pas celle-là !"
   },
   {
    "type": "text",

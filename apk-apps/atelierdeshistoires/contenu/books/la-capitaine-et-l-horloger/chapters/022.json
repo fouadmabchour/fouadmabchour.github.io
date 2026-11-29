@@ -27,6 +27,11 @@
    "value": "Elle s'assit sur la caisse et défit tranquillement le double fond de sa sacoche. Elle en sortit une carte enveloppée dans une toile cirée, la déplia et la tendit à Adèle. Basile reconnut la Porte, les courbes du fleuve et l'écriture minuscule de Lian."
   },
   {
+   "type": "image",
+   "src": "images/ch22-1.webp",
+   "caption": "La vraie carte"
+  },
+  {
    "type": "text",
    "value": "— La vraie, dit-elle. L'autre, je l'ai dessinée pour lui. Je savais qu'il volerait tôt ou tard une carte. Autant qu'elle soit mauvaise."
   },
@@ -211,6 +216,11 @@
    "value": "Ils essayèrent alors de coiffer la cheminée d'une toile mouillée, tenue au bout de deux longues perches. Aussitôt, la fumée redescendit et envahit le pont. On cessa de voir Vane, la rive et le bateau. Lian demanda qui marchait sur sa jupe. Rahmat répondit que ce n'était pas lui, puisqu'il marchait sur le pied de Basile. Basile présenta longuement ses excuses à Lian, qui bêla."
   },
   {
+   "type": "image",
+   "src": "images/ch22-2.webp",
+   "caption": "Mille excuses, Lian"
+  },
+  {
    "type": "text",
    "value": "— Virgule ? fit-il."
   },
@@ -361,6 +371,11 @@
   {
    "type": "text",
    "value": "Il les baissa de nouveau. Sous la coque, d'une rive à l'autre, le fleuve était noir et rempli d'étoiles."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-3.webp",
+   "caption": "Le fleuve d'étoiles"
   }
  ]
 }

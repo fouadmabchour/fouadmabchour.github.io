@@ -39,6 +39,11 @@
    "value": "Le lendemain, 18 octobre, peu avant midi, le fleuve s'élargit. La brume se déchira sur des rizières, un long ponton et des maisons de bois hautes sur pilotis. Des pirogues chargées de paniers se croisaient à grande vitesse en échangeant des reproches. À côté d'une école au toit neuf, on déchargeait des planches. Une femme chronométrait les porteurs en tapant du pied."
   },
   {
+   "type": "image",
+   "src": "images/ch11-1.webp",
+   "caption": "Long Tirai"
+  },
+  {
    "type": "text",
    "value": "À bord, quelque chose fit tic, puis tac, dans le bon ordre. Basile sortit une montre. Puis deux. Puis les sept."
   },
@@ -149,6 +154,11 @@
   {
    "type": "text",
    "value": "— Trois, et quelqu'un pour ramer. C'est mon dernier prix."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-2.webp",
+   "caption": "Le dernier prix"
   },
   {
    "type": "text",
@@ -329,6 +339,11 @@
   {
    "type": "text",
    "value": "Les rires retombèrent vite. Lian posa un caillou sur la rizière du nord, un autre sur l'épicerie, puis un troisième sur le chantier de Jalen. Bientôt, la moitié du village disparut sous les cailloux."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-3.webp",
+   "caption": "Un caillou par terre volée"
   },
   {
    "type": "text",

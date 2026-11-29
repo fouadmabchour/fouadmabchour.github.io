@@ -39,6 +39,11 @@
    "value": "Anselme s'approcha si près que leurs deux nez, identiques, se touchèrent presque."
   },
   {
+   "type": "image",
+   "src": "images/ch24-1.webp",
+   "caption": "Le menton des Montclar"
+  },
+  {
    "type": "text",
    "value": "— Montclar ! Bien sûr, regardez-moi ce menton ! Ne dis rien, je vais trouver. La branche de Dijon ? Tu es un garçon du cousin Hippolyte ! Il en a tellement qu'il les appelle par ordre d'arrivée. Lequel es-tu ?"
   },
@@ -145,6 +150,11 @@
   {
    "type": "text",
    "value": "Il se pencha pour ramasser une cuillère et resta coincé, une main dans le dos."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-2.webp",
+   "caption": "La sagesse arrive par vagues"
   },
   {
    "type": "text",
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Il déplia la feuille sur la pierre plate. La toupie n'occupait qu'un angle, entourée de chiffres. Tout le reste était pris par le contour d'une main d'enfant, tracé au crayon. Le trait sautait au bout du petit doigt."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-3.webp",
+   "caption": "La main d'un garçon de neuf ans"
   },
   {
    "type": "text",

@@ -83,6 +83,11 @@
    "value": "Adèle attrapa le coin qui dépassait. Elle tira, Virgule aussi. Le papier céda et Adèle se retrouva assise sur un cordage, avec entre les doigts un fragment où l'on lisait encore « veuillez agréer »."
   },
   {
+   "type": "image",
+   "src": "images/ch01-1.webp",
+   "caption": "Veuillez agréer"
+  },
+  {
    "type": "text",
    "value": "— J'ai vraiment essayé, dit-elle."
   },
@@ -201,6 +206,11 @@
   {
    "type": "text",
    "value": "M. Montclar n'écoutait plus. Il avait levé les yeux vers la cheminée. Il sortit de sa poche un fil à plomb, tendit le bras et ferma un œil. Adèle croisa les siens sur sa poitrine, prête au combat."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-2.webp",
+   "caption": "Parfaitement verticale"
   },
   {
    "type": "text",
@@ -365,6 +375,11 @@
   {
    "type": "text",
    "value": "Il ouvrit un portefeuille de cuir et en sortit une feuille pliée. Virgule tendit aussitôt le cou. D'un même élan, Adèle et lui s'interposèrent entre la chèvre et la lettre, elle par la gauche, lui par la droite. Virgule, cernée, fit semblant de s'intéresser au paysage. Pendant une seconde, ils avaient formé une équipe. Cela les surprit autant l'un que l'autre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-3.webp",
+   "caption": "Première équipe"
   },
   {
    "type": "text",

@@ -91,6 +91,11 @@
    "value": "Adèle fit deux tours. Rien ne bougea. Elle en fit un troisième, parce que le treuil avait l'air de la narguer. La cheminée grinça, se redressa, resta droite pendant une magnifique seconde, puis retomba à gauche, encore plus tordue qu'avant."
   },
   {
+   "type": "image",
+   "src": "images/ch15-1.webp",
+   "caption": "Un tour de trop"
+  },
+  {
    "type": "text",
    "value": "Personne ne parla. Dans le silence, on entendit mâcher Virgule. Adèle courut lui reprendre un morceau de papier."
   },
@@ -141,6 +146,11 @@
   {
    "type": "text",
    "value": "Adèle ajouta une casserole."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-2.webp",
+   "caption": "En prison"
   },
   {
    "type": "text",
@@ -325,6 +335,11 @@
   {
    "type": "text",
    "value": "Alors, Adèle se mit à chanter. Elle inventait les paroles au fur et à mesure et visait chaque note sans en toucher une seule. Deux oiseaux quittèrent la rive. Un long gémissement lui répondit de l'arrière, suivi d'applaudissements."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-3.webp",
+   "caption": "Chaque note manquée"
   },
   {
    "type": "text",
