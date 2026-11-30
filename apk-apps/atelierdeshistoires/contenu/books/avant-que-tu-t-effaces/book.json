@@ -9,7 +9,188 @@
   "romance"
  ],
  "tags": [],
- "status": "ongoing",
- "updatedAt": "2026-11-30T02:37:46Z",
- "chapters": []
+ "status": "completed",
+ "updatedAt": "2026-11-30T02:52:46Z",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "Trente jours",
+   "file": "chapters/001.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 2,
+   "title": "L'homme du faisceau",
+   "file": "chapters/002.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 3,
+   "title": "1968",
+   "file": "chapters/003.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 4,
+   "title": "Porté disparu",
+   "file": "chapters/004.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 5,
+   "title": "Entre deux images",
+   "file": "chapters/005.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 6,
+   "title": "Les fins",
+   "file": "chapters/006.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 7,
+   "title": "Une chaleur légère",
+   "file": "chapters/007.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 8,
+   "title": "Séance privée",
+   "file": "chapters/008.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 9,
+   "title": "Ce qui manque",
+   "file": "chapters/009.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 10,
+   "title": "Une minute, une vie",
+   "file": "chapters/010.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 11,
+   "title": "Le témoin",
+   "file": "chapters/011.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 12,
+   "title": "La Veilleuse",
+   "file": "chapters/012.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 13,
+   "title": "Colette",
+   "file": "chapters/013.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 14,
+   "title": "Un cercueil vide",
+   "file": "chapters/014.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 15,
+   "title": "Vivant",
+   "file": "chapters/015.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 16,
+   "title": "La canne",
+   "file": "chapters/016.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 17,
+   "title": "Le dernier soir",
+   "file": "chapters/017.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 18,
+   "title": "Le dossier",
+   "file": "chapters/018.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 19,
+   "title": "Cinq minutes par soir",
+   "file": "chapters/019.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 20,
+   "title": "La dernière bobine",
+   "file": "chapters/020.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 21,
+   "title": "L'ami",
+   "file": "chapters/021.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 22,
+   "title": "Ne rallume pas",
+   "file": "chapters/022.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 23,
+   "title": "La fin du dimanche",
+   "file": "chapters/023.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 24,
+   "title": "Le carton final",
+   "file": "chapters/024.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 25,
+   "title": "Aucune place à prendre",
+   "file": "chapters/025.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 26,
+   "title": "Quarante-sept",
+   "file": "chapters/026.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 27,
+   "title": "Le dernier plan",
+   "file": "chapters/027.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 28,
+   "title": "Vingt-trois heures quarante",
+   "file": "chapters/028.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 29,
+   "title": "La Porte du matin",
+   "file": "chapters/029.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  },
+  {
+   "number": 30,
+   "title": "Fin",
+   "file": "chapters/030.json",
+   "updatedAt": "2026-11-30T02:52:46Z"
+  }
+ ]
 }

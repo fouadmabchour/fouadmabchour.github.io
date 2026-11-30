@@ -1,0 +1,378 @@
+{
+ "number": 2,
+ "title": "L'homme du faisceau",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Le cinéma est fermé ! dis-je par la trappe."
+  },
+  {
+   "type": "text",
+   "value": "Ce n'est pas ma meilleure réplique. Mais je suis seule dans un bâtiment condamné, un inconnu en nœud papillon me demande si la séance a commencé, et mon cerveau n'a rien d'autre à me proposer."
+  },
+  {
+   "type": "text",
+   "value": "— Fermé ? répond l'homme. Alors, que faites-vous dans ma cabine ?"
+  },
+  {
+   "type": "text",
+   "value": "— Votre cabine ?"
+  },
+  {
+   "type": "text",
+   "value": "— La mienne, oui. Avec ma blouse sur la patère et mes crayons dans le pot. J'espère que vous n'avez pas touché à mes crayons. Je les range par taille."
+  },
+  {
+   "type": "text",
+   "value": "Je regarde le pot, malgré moi. Les crayons sont rangés par taille."
+  },
+  {
+   "type": "text",
+   "value": "Il a pu visiter la cabine avant moi. Un passionné, sans doute. J'en ai connu un qui passait ses vacances à photographier des guichets. Celui-ci a poussé le goût du détail jusqu'au costume. Il a dû se cacher derrière l'écran et il va sûrement me parler de la beauté des vieux cinémas. Je suis d'accord avec lui, mais je préfère qu'il m'en parle dehors."
+  },
+  {
+   "type": "text",
+   "value": "— Ne bougez pas, dis-je. Je descends."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne bouge pas. Vous avez laissé la lampe allumée sans film, au fait. C'est du gâchis."
+  },
+  {
+   "type": "text",
+   "value": "Un intrus qui me donne des leçons. De mieux en mieux."
+  },
+  {
+   "type": "text",
+   "value": "Je prends mon téléphone, prête à composer le numéro d'urgence. Je laisse la lampe allumée : je préfère le voir. Je retire le parapluie de la trappe, qui a la bonne idée de rester ouverte, et je descends les dix-neuf marches avec ce parapluie à la main. Il n'impressionnerait pas un pigeon, mais il me donne une contenance."
+  },
+  {
+   "type": "text",
+   "value": "Dans la salle, l'homme m'attend exactement au même endroit. Je m'arrête dans l'allée, à quatre rangs de lui."
+  },
+  {
+   "type": "text",
+   "value": "De près, il a l'air d'avoir mon âge, ou à peine plus. Il a des cheveux noirs ondulés, les joues bien rasées et des yeux très bleus, encore plissés par la lumière. Ses chaussures sont cirées. Il n'a pas une trace de poussière sur lui, alors que j'en ai jusque dans les sourcils."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez un parapluie, remarque-t-il. Il pleut dans la cabine ?"
+  },
+  {
+   "type": "text",
+   "value": "— Comment êtes-vous entré ?"
+  },
+  {
+   "type": "text",
+   "value": "— Par la porte, comme tout le monde. À deux heures de l'après-midi, pour préparer la séance. Et vous ?"
+  },
+  {
+   "type": "text",
+   "value": "— Par la porte aussi. Avec la clé que la propriétaire m'a donnée."
+  },
+  {
+   "type": "text",
+   "value": "— La propriétaire, répète-t-il, amusé. Elle aurait pu me prévenir que j'avais une remplaçante. Vous êtes du métier ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je suis restauratrice de films."
+  },
+  {
+   "type": "text",
+   "value": "— On peut restaurer des films ? Comme des tableaux ?"
+  },
+  {
+   "type": "text",
+   "value": "Son visage s'est éclairé d'un coup, avec une curiosité si franche que je manque lui répondre. Je me reprends à temps."
+  },
+  {
+   "type": "text",
+   "value": "— Monsieur, je vais vous raccompagner jusqu'au hall. Vous sortez, je referme, et nous en restons là. D'accord ?"
+  },
+  {
+   "type": "text",
+   "value": "— C'est très aimable, mais j'ai un film à terminer."
+  },
+  {
+   "type": "text",
+   "value": "— Pas ce soir."
+  },
+  {
+   "type": "text",
+   "value": "— C'est bien ce que je redoute depuis deux ans."
+  },
+  {
+   "type": "text",
+   "value": "Il a dit cela en souriant, mais son regard est parti vers l'écran. Je n'ai pas peur de lui. C'est peut-être imprudent, et je garde le pouce sur mon téléphone. Pourtant, je m'approche d'un rang, puis de deux. Je lui indique la sortie d'un geste large."
+  },
+  {
+   "type": "text",
+   "value": "— Après vous."
+  },
+  {
+   "type": "text",
+   "value": "— Très bien. Discutons-en dehors, si vous voulez."
+  },
+  {
+   "type": "text",
+   "value": "Il avance d'un pas vers l'allée. Son épaule atteint le bord du faisceau, et elle se défait."
+  },
+  {
+   "type": "text",
+   "value": "Je ne trouve pas d'autre mot. Le blanc de sa chemise se change en une poussière lumineuse, comme de la craie qu'on souffle. Il recule aussitôt. Sa manche se reforme. Il la regarde, la touche de l'autre main. Il n'a pas l'air d'avoir mal, seulement d'être très surpris."
+  },
+  {
+   "type": "text",
+   "value": "— Tiens, dit-il. Ça, c'est nouveau."
+  },
+  {
+   "type": "text",
+   "value": "— C'est une projection, dis-je d'une voix un peu trop aiguë. Il y a un deuxième appareil quelque part. Un miroir, de la fumée, un système de…"
+  },
+  {
+   "type": "text",
+   "value": "— Je vous assure que je ne suis pas un système."
+  },
+  {
+   "type": "text",
+   "value": "— Alors, donnez-moi la main."
+  },
+  {
+   "type": "text",
+   "value": "La phrase est sortie toute seule. Il hausse les sourcils, essuie sa paume sur son gilet, comme un garçon bien élevé, et il me la tend."
+  },
+  {
+   "type": "text",
+   "value": "J'avance le bras dans la lumière sans quitter l'ombre. Sa main est là, nette, bien dessinée. Je vois une petite cicatrice sur son pouce et une tache d'encre près de l'ongle. Elle me cache complètement les boutons de son gilet. On ne voit pas au travers."
+  },
+  {
+   "type": "text",
+   "value": "Je ferme les doigts. Ils ne rencontrent rien."
+  },
+  {
+   "type": "text",
+   "value": "Mon gant traverse sa paume, son poignet, le bord de sa manchette. Dans le coton, je crois sentir une tiédeur, mais mon cœur bat trop fort pour que je puisse jurer de quoi que ce soit. Je retire ma main d'un coup. L'homme a gardé la sienne tendue. Il a cessé de sourire."
+  },
+  {
+   "type": "text",
+   "value": "— Recommencez, demande-t-il doucement."
+  },
+  {
+   "type": "text",
+   "value": "— Certainement pas."
+  },
+  {
+   "type": "text",
+   "value": "— S'il vous plaît. Je crois que j'ai mal regardé."
+  },
+  {
+   "type": "text",
+   "value": "Je recommence, parce que moi aussi, j'ai besoin d'être sûre. Le résultat est le même. Nous restons face à face, deux adultes raisonnables qui n'arrivent pas à se serrer la main."
+  },
+  {
+   "type": "text",
+   "value": "— Je m'appelle Gabriel, dit-il enfin. Quand je suis inquiet, je parle beaucoup. Je préfère vous avertir."
+  },
+  {
+   "type": "text",
+   "value": "— Élise. Moi, je vérifie les branchements."
+  },
+  {
+   "type": "text",
+   "value": "Je remonte l'escalier deux marches à la fois. Dans la cabine, rien n'a changé : il n'y a ni câble suspect, ni second projecteur, ni miroir. Je passe la main devant l'objectif. Sur l'écran, l'ombre de mes doigts est énorme. Le faisceau se coupe entre eux, et en bas, Gabriel clignote."
+  },
+  {
+   "type": "text",
+   "value": "— Je vous vois très bien, lance-t-il. Vous faites un lapin en ombre chinoise ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je cherche d'où vous venez !"
+  },
+  {
+   "type": "text",
+   "value": "— De la petite maison de ma mère, en général. À pied."
+  },
+  {
+   "type": "text",
+   "value": "Je pose le doigt sur l'interrupteur. S'il s'agit d'un truc, il doit y avoir un homme quelque part dans le noir, avec un vrai poids et de vraies chaussures. Les lames du parquet grincent au moindre pas. Je l'entendrai."
+  },
+  {
+   "type": "text",
+   "value": "— Je vais éteindre quelques instants, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— D'accord, mais prévenez-moi avant. La dernière fois que j'ai traversé cette salle sans lumière, je me suis cogné contre le premier…"
+  },
+  {
+   "type": "text",
+   "value": "Je pousse l'interrupteur."
+  },
+  {
+   "type": "text",
+   "value": "Le faisceau s'éteint. L'homme aussi."
+  },
+  {
+   "type": "text",
+   "value": "Je retiens mon souffle. Aucun grincement, aucun pas. J'attends une minute entière, puis je rallume l'éclairage de la salle et je redescends, ma lampe de poche à la main."
+  },
+  {
+   "type": "text",
+   "value": "Je cherche partout. Derrière l'écran, je découvre un balai, deux échelles et une araignée qui ne veut pas être dérangée. Entre les rangs, il n'y a personne. Les issues sont verrouillées de l'intérieur, et les verrous couverts de poussière. Je passe le faisceau de ma lampe au ras du sol. Devant l'écran, la poussière est intacte. Pas la moindre empreinte, sauf les miennes, qui s'arrêtent à l'endroit où j'ai tendu la main."
+  },
+  {
+   "type": "text",
+   "value": "Je m'assois au bout d'une rangée. Le fauteuil gémit sous moi. Je compte mes doigts : il y en a dix. Je récite à mi-voix les étapes d'un nettoyage de pellicule, dans l'ordre, sans en oublier une. Mon esprit fonctionne. C'est embêtant, car j'aurais bien aimé que tout soit de sa faute."
+  },
+  {
+   "type": "text",
+   "value": "Mon téléphone vibre. Naïm a écrit : « La soupe s'impatiente. Moi aussi. Tout va bien ? »"
+  },
+  {
+   "type": "text",
+   "value": "Je tape : « Je vérifie une lampe. » Au moins, ce n'est pas un mensonge."
+  },
+  {
+   "type": "text",
+   "value": "Je pourrais rentrer, dormir et revenir demain avec un collègue. Je remonte dans la cabine. La pièce est silencieuse. Le compteur affiche 712. Huit de moins que tout à l'heure, alors que la lampe n'est restée allumée que le temps de notre conversation. Ce sont donc des minutes. Je l'inscris dans mon carnet. Mon écriture ressemble à celle d'un sismographe, mais les chiffres me rassurent."
+  },
+  {
+   "type": "text",
+   "value": "« Allumage n° 1 : 8 min. Phénomène lumineux. »"
+  },
+  {
+   "type": "text",
+   "value": "J'ajoute, parce qu'une restauratrice doit décrire ce qu'elle voit : « Bavard. »"
+  },
+  {
+   "type": "text",
+   "value": "J'éteins la salle. Je compte jusqu'à trois. J'appuie."
+  },
+  {
+   "type": "text",
+   "value": "— … rang, dit Gabriel. J'ai boité pendant une semaine. Allez-y, je suis prêt."
+  },
+  {
+   "type": "text",
+   "value": "Il est exactement au même endroit, les mains un peu écartées du corps, prêt à avancer dans le noir."
+  },
+  {
+   "type": "text",
+   "value": "Je m'agrippe au bord du hublot."
+  },
+  {
+   "type": "text",
+   "value": "— Prêt à quoi ?"
+  },
+  {
+   "type": "text",
+   "value": "— À ce que vous éteigniez. Vous venez de me dire que vous alliez le faire."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai éteint. Il y a plus d'un quart d'heure."
+  },
+  {
+   "type": "text",
+   "value": "— Non."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis descendue. J'ai fouillé toute la salle. Vous n'y étiez pas."
+  },
+  {
+   "type": "text",
+   "value": "— Mademoiselle, je vous ai parlé il y a deux secondes. Je n'ai même pas eu le temps de respirer entre « premier » et « rang »."
+  },
+  {
+   "type": "text",
+   "value": "Il tourne la tête à droite, à gauche. Son regard s'arrête en bas de l'écran. Juste hors du faisceau, j'ai oublié ma lampe de poche sur l'accoudoir du premier fauteuil. Elle est restée allumée et elle éclaire le sol."
+  },
+  {
+   "type": "text",
+   "value": "— Cette lampe n'y était pas, dit-il lentement."
+  },
+  {
+   "type": "text",
+   "value": "— Non."
+  },
+  {
+   "type": "text",
+   "value": "— Vous l'avez posée pendant que j'étais…"
+  },
+  {
+   "type": "text",
+   "value": "Il cherche la suite. Je la cherche aussi."
+  },
+  {
+   "type": "text",
+   "value": "Je descends la récupérer, parce que j'ai besoin de faire quelque chose de simple. Cette fois, je reste tout près de la lumière, à deux pas de lui. Il regarde mes cheveux, mes gants, mon manteau. Puis mon téléphone, dont l'écran s'allume dans ma main."
+  },
+  {
+   "type": "text",
+   "value": "— Qu'est-ce que c'est ?"
+  },
+  {
+   "type": "text",
+   "value": "— Mon téléphone."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'a pas de fil."
+  },
+  {
+   "type": "text",
+   "value": "— Non."
+  },
+  {
+   "type": "text",
+   "value": "— Ni de cadran."
+  },
+  {
+   "type": "text",
+   "value": "— Non plus."
+  },
+  {
+   "type": "text",
+   "value": "Il hoche la tête avec un sérieux admirable. Il lisse son nœud papillon, le remet droit alors qu'il l'était déjà. Je reconnais ce geste : chaque fois que je ne sais plus quoi faire, je plie mes gants en quatre."
+  },
+  {
+   "type": "text",
+   "value": "— Nous allons procéder par ordre, décide-t-il. Comme au montage. On trouve la première image, puis la suivante. Je suis au Miroir. La dernière séance publique est terminée. C'est la nuit. Jusque-là, vous êtes d'accord ?"
+  },
+  {
+   "type": "text",
+   "value": "— C'est le soir et nous sommes au Miroir. Pour le reste, je ne sais pas."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai des doutes, moi aussi. Vous allez sûrement trouver ma question idiote."
+  },
+  {
+   "type": "text",
+   "value": "— Au point où nous en sommes, allez-y."
+  },
+  {
+   "type": "text",
+   "value": "Le bourdonnement de la lampe remplit la salle. Autour de Gabriel, les grains dorés descendent sans se presser et traversent ses épaules comme s'ils avaient l'habitude."
+  },
+  {
+   "type": "text",
+   "value": "— Quel jour sommes-nous ?"
+  },
+  {
+   "type": "text",
+   "value": "— Le 1er novembre."
+  },
+  {
+   "type": "text",
+   "value": "Il me dévisage, comme si je venais de me tromper dans une addition très simple."
+  },
+  {
+   "type": "text",
+   "value": "— Impossible. Nous sommes le 30. Et novembre n'a pas commencé deux fois."
+  }
+ ]
+}

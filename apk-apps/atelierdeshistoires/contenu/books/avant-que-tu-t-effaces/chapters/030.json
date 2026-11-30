@@ -1,0 +1,282 @@
+{
+ "number": 30,
+ "title": "Fin",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Quatre-vingt-huit ans, lit la jeune bénévole derrière la caisse du Miroir. Vous ne les faites pas."
+  },
+  {
+   "type": "text",
+   "value": "— Je me couche tôt, répond Gabriel."
+  },
+  {
+   "type": "text",
+   "value": "Elle regarde les papiers provisoires, puis les cheveux noirs, puis les papiers. C'est bien écrit : né en avril 1939. Notre avocate appelle son dossier « l'inexplicable » et lui a consacré une étagère entière. Elle refuse la moindre petite tricherie, même pour nous simplifier la vie. Gabriel est donc, en attendant mieux, l'homme le mieux conservé de Valmorin."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez droit au tarif senior, conclut la bénévole."
+  },
+  {
+   "type": "text",
+   "value": "— Vraiment ? Élise, j'ai droit au tarif senior !"
+  },
+  {
+   "type": "text",
+   "value": "— Tu es le réalisateur. Tu ne paies pas."
+  },
+  {
+   "type": "text",
+   "value": "— Oui, mais c'est pour le principe."
+  },
+  {
+   "type": "text",
+   "value": "Il achète son billet à tarif réduit et le range contre son cœur avec une satisfaction révoltante. J'ajuste son nœud papillon, le bleu nuit. Il ne le met plus que les soirs de fête. Mes doigts s'attardent sur son col. Après un an, il m'arrive encore de le toucher sans raison, simplement parce que je le peux."
+  },
+  {
+   "type": "text",
+   "value": "— Tu es anxieuse ? demande-t-il."
+  },
+  {
+   "type": "text",
+   "value": "— C'est ton film, et c'est moi qui suis censée l'être ?"
+  },
+  {
+   "type": "text",
+   "value": "— Si tu t'en charges, je peux faire autre chose."
+  },
+  {
+   "type": "text",
+   "value": "Nous sommes le 30 novembre 2027. Dehors, sous la marquise réparée, la file descend jusqu'à la fontaine. La façade a retrouvé son bleu profond. Le velours des trois cent douze fauteuils est réparé, sauf un. Au deuxième rang, Gabriel a fait conserver celui du clou. On a limé le clou et posé une petite plaque : *Ici, aïe.* Les visiteurs demandent souvent ce qu'elle signifie. Chacun de nous leur donne une version différente."
+  },
+  {
+   "type": "text",
+   "value": "Cette année n'a pas ressemblé à une image de fin. Gabriel a voulu apprendre son nouveau siècle dans l'ordre alphabétique. Il a tenu jusqu'à *aspirateur robot*. Il le poursuit encore pour lui demander pardon chaque fois qu'il lui barre la route. Il a aussi pleuré à des heures impossibles, parce qu'une rue avait changé de nom ou parce qu'une boulangère rendait la monnaie comme sa mère. Il en parle à Colette, à moi, et à une psychologue qui ne s'étonne de rien. Certains jours, il est en colère contre tout un demi-siècle. Ces jours-là, je ne répare rien. Je fais du thé et je reste si c'est ce qu'il veut."
+  },
+  {
+   "type": "text",
+   "value": "Nous n'habitons pas ensemble. Il loue deux pièces au-dessus de l'ancien atelier d'horlogerie, où Colette le réveille en réglant douze pendules à la fois. J'ai mon appartement, mon compte en banque, mes commandes et ma clé de l'atelier. Je le dirige dans l'ancien foyer, au premier étage, avec deux apprenties et une machine plus capricieuse que moi. Quand un travail m'appelle ailleurs, je pars. Gabriel m'a demandé un jour s'il devait me proposer une autre vie, comme on le faisait de son temps. Je lui ai dit que j'aimais déjà la mienne, et qu'il y avait de la place dedans. Il a eu l'air soulagé. Lui aussi aimait bien ses deux pièces."
+  },
+  {
+   "type": "text",
+   "value": "— Mademoiselle Caron ?"
+  },
+  {
+   "type": "text",
+   "value": "Inès Laurent arrive dans son imperméable beige, un dossier sous le bras. Elle a passé l'année à suivre les travaux, et pas une de ses visites n'a coïncidé avec la présence de Gabriel. Ce soir, il est juste à côté de moi, et il n'y a aucune armoire où se cacher. D'ailleurs, il tend déjà la main."
+  },
+  {
+   "type": "text",
+   "value": "— Gabriel Morel. Je vous dois un cinéma."
+  },
+  {
+   "type": "text",
+   "value": "Inès serre la main, l'examine, la retourne presque pour chercher un numéro d'inventaire. Puis elle ouvre son dossier à la page d'une photo de 1968. Même sourire. Même mèche rebelle."
+  },
+  {
+   "type": "text",
+   "value": "— Vous êtes de la famille ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non, madame. C'est moi. Voulez-vous voir mes papiers ?"
+  },
+  {
+   "type": "text",
+   "value": "Elle les lit avec sa loupe. Elle vérifie la date, les tampons, le numéro du dossier. Autour de nous, plus personne ne respire. Naïm, au comptoir des livres, tient une pile à l'envers."
+  },
+  {
+   "type": "text",
+   "value": "— Il me faudrait des preuves, dit-elle."
+  },
+  {
+   "type": "text",
+   "value": "— De quoi ?"
+  },
+  {
+   "type": "text",
+   "value": "— Justement. Je ne sais pas dans quelle case les mettre."
+  },
+  {
+   "type": "text",
+   "value": "Elle replie la photo, range sa loupe et regarde la salle derrière lui."
+  },
+  {
+   "type": "text",
+   "value": "— Le bâtiment, en revanche, est parfaitement documenté. Je vais commencer par là. Bonsoir, monsieur Morel. Ravie de vous rencontrer, quel que soit votre âge."
+  },
+  {
+   "type": "text",
+   "value": "Elle entre. Trois pas plus loin, elle se retourne pour le regarder encore une fois, et je la vois écrire un gros point d'interrogation au crayon dans la marge. Pour Inès, c'est presque un acte de foi."
+  },
+  {
+   "type": "text",
+   "value": "Hélène traverse le hall, un talkie-walkie à la ceinture de son tailleur bordeaux. Elle aide l'association à tenir son budget et fait trembler tous les fournisseurs."
+  },
+  {
+   "type": "text",
+   "value": "— Quatre fauteuils réservés sont vides et le public attend, annonce-t-elle. Monsieur Haddad, votre pile est à l'envers."
+  },
+  {
+   "type": "text",
+   "value": "— C'est une installation artistique ! proteste Naïm."
+  },
+  {
+   "type": "text",
+   "value": "— Elle bloque la sortie de secours."
+  },
+  {
+   "type": "text",
+   "value": "Il déplace son installation. Depuis l'ouverture du petit comptoir, il vend autant de livres que de chaussons aux pommes. Il descend même seul au sous-sol, maintenant. Il chante tout le long, pour prévenir le noir de son arrivée."
+  },
+  {
+   "type": "text",
+   "value": "Près de l'escalier, la Veilleuse repose sous un globe de verre. Le nouveau projecteur a une lentille très ordinaire, dont tout le monde est ravi. La fente part du bord et traverse la vieille lentille jusqu'à son cœur. Le compteur est posé à côté, bloqué sur ses trois zéros. Une étiquette donne le nom d'Hortense Vasseur et la date de 1921. Dessous, nous avons recopié une seule phrase de son carnet : *Elle ne rend que ce qu'on achève.* Parfois, je viens la regarder après la fermeture. Aucune lueur n'y passe en dehors des nôtres. Elle a fini son travail."
+  },
+  {
+   "type": "text",
+   "value": "Une canne sonne sur le carrelage. Armand s'arrête devant le globe. À quatre-vingt-cinq ans, il a encore maigri, mais il se tient moins voûté. Il a répondu à toutes les questions, sur la place, aux autorités et dans les journaux. Des gens ont cessé de le saluer. Il l'accepte. Un jeudi sur deux, il déjeune avec Gabriel. Ils rient parfois, se taisent souvent. Un jour, Gabriel a quitté la table avant le dessert. Il est revenu au déjeuner suivant."
+  },
+  {
+   "type": "text",
+   "value": "Armand cherche un coin discret. Colette surgit, sa tresse grise épinglée en couronne, et lui tend un billet."
+  },
+  {
+   "type": "text",
+   "value": "— Dernier rang, siège douze. Je vous l'ai gardé."
+  },
+  {
+   "type": "text",
+   "value": "Il regarde le carton comme s'il risquait de s'envoler."
+  },
+  {
+   "type": "text",
+   "value": "— Merci. Et vous, où êtes-vous assise ?"
+  },
+  {
+   "type": "text",
+   "value": "— Au premier rang. J'ai choisi le siège le plus éloigné du vôtre. J'ai mesuré."
+  },
+  {
+   "type": "text",
+   "value": "— Je vois."
+  },
+  {
+   "type": "text",
+   "value": "— Vous verrez très bien l'écran, de là-bas. C'est une bonne place. Elle est seulement loin de la mienne."
+  },
+  {
+   "type": "text",
+   "value": "Il la remercie encore. Elle s'éloigne, revient sur ses pas, et ajuste d'un geste sec le billet qu'il allait laisser tomber."
+  },
+  {
+   "type": "text",
+   "value": "— Ne le perdez pas. Je n'en ferai pas deux."
+  },
+  {
+   "type": "text",
+   "value": "Je ne sais pas si la distance entre leurs sièges se réduira un jour. C'est à Colette d'en décider, et personne ne tient le compteur."
+  },
+  {
+   "type": "text",
+   "value": "La salle est pleine. Au-dessus de nous brillent les quatorze constellations, même celle qui se cache derrière le lustre. La porte jaune est accrochée au fond, près de l'entrée. Les enfants la poussent au passage, elle s'ouvre sans un bruit. Gabriel refuse de s'asseoir."
+  },
+  {
+   "type": "text",
+   "value": "— Et s'ils s'ennuient ? me glisse-t-il. La bobine 2 traîne un peu. La 3 aussi. Et si j'allais leur expliquer ?"
+  },
+  {
+   "type": "text",
+   "value": "— Ton film va leur parler tout seul."
+  },
+  {
+   "type": "text",
+   "value": "— Il est muet."
+  },
+  {
+   "type": "text",
+   "value": "— Il se débrouillera."
+  },
+  {
+   "type": "text",
+   "value": "Je lui prends la main et je le fais asseoir. Le rideau rouge s'ouvre. Les lumières s'éteignent, et je sens ses doigts serrer les miens. Nous avons gardé ce réflexe. Dans le noir, nous vérifions que l'autre est là."
+  },
+  {
+   "type": "text",
+   "value": "Il est là."
+  },
+  {
+   "type": "text",
+   "value": "La première image tremble, puis se pose. Un homme en long manteau traverse une ville vide et frappe à une porte. Trois cents personnes le regardent. À la bobine 2, celle qui traîne un peu, personne ne bouge. À la bobine 3, le vieux portail déclenche un rire si net que, du dernier rang, un autre lui répond avec une seconde de retard. Je reconnais celui d'Armand. Gabriel le reconnaît aussi. Il ne se retourne pas, mais son pouce cesse de tapoter l'accoudoir."
+  },
+  {
+   "type": "text",
+   "value": "La bobine 4 finit. La cinquième commence."
+  },
+  {
+   "type": "text",
+   "value": "Je ne pensais pas que j'aurais peur. Rien ne dépend plus de ces douze minutes. Pourtant, quand l'homme lève la main vers la dernière porte, je pense à un canapé, à une couverture à carreaux et à une voix fatiguée. *On regardera la fin dimanche.* Papa me manque. Il me manquera aussi quand les lumières seront revenues. Dimanche prochain, nous passerons *Les Jours de pluie*, et je présenterai la séance. J'imiterai les deux sœurs de la gare, puisqu'il n'a pas pu le faire, et je resterai jusqu'au bout."
+  },
+  {
+   "type": "text",
+   "value": "J'ai longtemps cru qu'une fin refermait tout ce qu'elle touchait. Mais les dimanches avec mon père sont toujours là. Je les ai retrouvés intacts, avec leurs tickets froissés et nos désaccords sur la meilleure place."
+  },
+  {
+   "type": "text",
+   "value": "La porte s'ouvre à l'écran."
+  },
+  {
+   "type": "text",
+   "value": "Gabriel avance vers nous, immense, presque transparent. J'entends quelqu'un pleurer au rang de derrière. À côté de moi, l'autre Gabriel, le mien, celui qui chauffe ma main et dont le genou cogne le mien, respire par petits coups. Sa peur d'autrefois traverse encore son visage. Puis elle passe."
+  },
+  {
+   "type": "text",
+   "value": "Le noir. Les lettres blanches."
+  },
+  {
+   "type": "text",
+   "value": "*Un film de Gabriel Morel et Armand Delcourt.*"
+  },
+  {
+   "type": "text",
+   "value": "Au dernier rang, une canne glisse et tombe. Au premier, Colette lève le menton. Elle ne se retourne pas, mais elle se met à applaudir. Je crois que c'est pour son frère, et peut-être aussi pour le film. Cela lui appartient."
+  },
+  {
+   "type": "text",
+   "value": "Au bas du carton, mon écriture penche toujours un peu."
+  },
+  {
+   "type": "text",
+   "value": "*Fin.*"
+  },
+  {
+   "type": "text",
+   "value": "Je la regarde jusqu'à la toute dernière image. Je connais la couleur de ce noir, son grain, le minuscule point blanc dans l'angle. J'ai restauré tout le reste. Celui-là, je l'ai laissé."
+  },
+  {
+   "type": "text",
+   "value": "L'écran redevient blanc. La salle se lève. Les applaudissements roulent du balcon au premier rang, Naïm siffle entre ses doigts, Inès applaudit en rythme, Hélène pleure dans son talkie-walkie et tout le monde l'entend à la caisse. Gabriel ne salue pas. Il n'a d'yeux que pour moi."
+  },
+  {
+   "type": "text",
+   "value": "— Tu es restée, dit-il."
+  },
+  {
+   "type": "text",
+   "value": "— Jusqu'au bout."
+  },
+  {
+   "type": "text",
+   "value": "Il m'embrasse, et je l'embrasse aussi, sans compter les secondes. Puis il garde ma main dans la sienne. Derrière nous, quelqu'un a ouvert les portes de la salle, et l'air frais de la nuit entre avec les bruits de la ville."
+  },
+  {
+   "type": "text",
+   "value": "— Et maintenant, demande-t-il, qu'est-ce que tu veux faire ?"
+  },
+  {
+   "type": "text",
+   "value": "— Commencer."
+  }
+ ]
+}
