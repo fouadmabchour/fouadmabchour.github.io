@@ -1,0 +1,434 @@
+{
+ "number": 30,
+ "title": "Le toit de la mairie",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Objet perdu ?"
+  },
+  {
+   "type": "text",
+   "value": "— Ma patience, répond Honorin Praline."
+  },
+  {
+   "type": "text",
+   "value": "Je note. Moi, Dazy Marlowe, 25 ans, je dirige le Bureau des retrouvailles. Je prends toutes les demandes au sérieux, même celles du maire qui vient se plaindre chaque matin à 9 heures."
+  },
+  {
+   "type": "text",
+   "value": "— Où l'avez-vous vue pour la dernière fois ?"
+  },
+  {
+   "type": "text",
+   "value": "— Sous mon toit ! Celui que vous avez mangé !"
+  },
+  {
+   "type": "text",
+   "value": "— Il est inauguré cet après-midi, votre nouveau toit."
+  },
+  {
+   "type": "text",
+   "value": "— Justement ! Je n'aurai plus aucune raison de venir me plaindre !"
+  },
+  {
+   "type": "text",
+   "value": "Sa moustache retombe. Je lui tends un formulaire vierge, pour les urgences. Il le range avec soin dans son écharpe et repart presque consolé."
+  },
+  {
+   "type": "text",
+   "value": "Nous sommes le dimanche 7 mai 2028. La plaque neuve brille au-dessus du comptoir. Derrière moi, l'étagère Z ne se referme plus. À gauche, l'Entre-Deux. À droite, Croquembourg. En face, la gare et son distributeur de boissons, que Sir Pépin considère comme le quatrième monde. Il le trouve hostile."
+  },
+  {
+   "type": "text",
+   "value": "Oscar et moi sommes rentrés en avril. Nous avons fait le tour du monde en train et en ferry. J'ai perdu une chaussette sur trois continents, mais j'ai gardé la longue-vue. Oscar a manqué deux correspondances. La seconde fois, il a commandé un dessert."
+  },
+  {
+   "type": "text",
+   "value": "Nous habitons un appartement au-dessus de la gare. Il n'y a plus aucun carton fermé. Mon réveil vit sur la table de nuit, et quand nous sommes heureux, nous nous levons à 4 heures du matin."
+  },
+  {
+   "type": "text",
+   "value": "— Dazy ! Tu as vu mes clés ? crie Rose depuis le fond du bureau."
+  },
+  {
+   "type": "text",
+   "value": "— Dans ta main gauche !"
+  },
+  {
+   "type": "text",
+   "value": "— Ah, oui ! C'est de famille !"
+  },
+  {
+   "type": "text",
+   "value": "Capitaine Moufle entre au pas, son képi bien droit. Elle pose une fiche devant moi."
+  },
+  {
+   "type": "text",
+   "value": "— Dossier sensible. Et je ne veux aucune question sur ma famille."
+  },
+  {
+   "type": "text",
+   "value": "Je lis. Objet recherché : une moufle rouge, main opposée. Je viens justement de classer une fiche identique. Même laine, même écriture et même phrase en bas : « Aucune question sur ma famille. »"
+  },
+  {
+   "type": "text",
+   "value": "— Capitaine, qui tient le guichet des départs, à la douane ?"
+  },
+  {
+   "type": "text",
+   "value": "— La lieutenante des départs. Un excellent élément, d'après ses rapports. Je ne l'ai jamais vue. Elle commence quand je termine."
+  },
+  {
+   "type": "text",
+   "value": "— Depuis combien de temps ?"
+  },
+  {
+   "type": "text",
+   "value": "— Onze ans."
+  },
+  {
+   "type": "text",
+   "value": "Je retourne la seconde fiche vers elle. Elle la lit, puis la relit. Son poignet de laine vacille."
+  },
+  {
+   "type": "text",
+   "value": "— Personne ne vous l'a dit ?"
+  },
+  {
+   "type": "text",
+   "value": "— Nous avions interdit la question, souffle-t-elle."
+  },
+  {
+   "type": "text",
+   "value": "Une petite voix autoritaire résonne alors derrière l'étagère Z."
+  },
+  {
+   "type": "text",
+   "value": "— Bureau des retrouvailles ? Je viens pour ma réclamation. Et je vous préviens, aucune question sur…"
+  },
+  {
+   "type": "text",
+   "value": "Une moufle rouge apparaît, un minuscule képi bleu sur le bout de laine. Les deux sœurs se figent. Elles se mettent au garde-à-vous en même temps, se saluent en même temps, puis courent l'une vers l'autre. Elles se prennent le pouce et ne le lâchent plus."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as bien rangé les tampons, hier soir, dit la capitaine, la voix étranglée."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as bien rempli l'encrier, hier matin, répond sa sœur."
+  },
+  {
+   "type": "text",
+   "value": "Rose renifle. J'appose moi-même le cachet « Retrouvées » sur leurs fiches. Elles vérifient toutes les deux qu'il est bien droit."
+  },
+  {
+   "type": "text",
+   "value": "À 14 heures, la grande place de Croquembourg est noire de monde. Le piano à queue est venu de son port pour la fête. Trois théières dansent autour de lui. Gustave lui offre de jouer un air. Le piano accepte, à condition que ce soit un autre qui joue. Gustave l'écoute jusqu'au bout et le remercie de sa franchise."
+  },
+  {
+   "type": "text",
+   "value": "Au premier rang, Colombe discute avec Anselmine et la troupe du Rideau Bancal. Tout le monde l'a réélue mairesse. Elle sort tout juste de son mois de tournée, et son chapeau porte une deuxième plume. Elle me montre une petite liste."
+  },
+  {
+   "type": "text",
+   "value": "— Les quatre comédiens, les costumes, le décor et moi. J'ai tout compté dans le train."
+  },
+  {
+   "type": "text",
+   "value": "— Il ne manquait rien ?"
+  },
+  {
+   "type": "text",
+   "value": "— Si, le décor. Mais il a envoyé une carte postale."
+  },
+  {
+   "type": "text",
+   "value": "Près d'elle, un grand jeune homme triture son sac à dos. Je reconnais Théo d'après les photos. Oscar et lui se sont parlé au téléphone tout l'hiver. Ils vont se revoir pour la première fois."
+  },
+  {
+   "type": "text",
+   "value": "— Il m'a dit 14 heures précises, me glisse Théo."
+  },
+  {
+   "type": "text",
+   "value": "— Attends un peu."
+  },
+  {
+   "type": "text",
+   "value": "L'horloge de la place marque 14 h 04 quand Oscar apparaît au bout de la rue, sa cravate au vent. Il a 27 ans, les joues rouges, un pain sous le bras et de la poussière sur les genoux. Il ne court pas. La foule se tait. Solange consulte sa montre, puis la secoue."
+  },
+  {
+   "type": "text",
+   "value": "Oscar s'arrête devant Théo. Ils ne se sont pas vus depuis cinq ans."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as quatre minutes de retard, dit Théo."
+  },
+  {
+   "type": "text",
+   "value": "— Oui, répond Oscar."
+  },
+  {
+   "type": "text",
+   "value": "Rien d'autre. Pas une excuse. Théo attend la suite, comprend qu'il n'y en aura pas, et éclate de rire. Ils se tombent dans les bras. Le pain s'écrase entre eux."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis passé à la boulangerie, explique Oscar quand il m'embrasse sur la joue. Le boulanger me racontait une histoire. J'ai voulu connaître la fin."
+  },
+  {
+   "type": "text",
+   "value": "— Elle était bien ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non. Mais il était très content de la finir."
+  },
+  {
+   "type": "text",
+   "value": "— Ça, mon garçon, c'est un vrai voyageur, dit Rose. Tu me gardes le croûton ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je te le gardais déjà."
+  },
+  {
+   "type": "text",
+   "value": "Un roulement de tambour couvre nos voix. Sur le perron de la mairie, devant une immense toile, Honorin lève les bras. Le toit est caché dessous."
+  },
+  {
+   "type": "text",
+   "value": "— Mes amis ! Je serai bref !"
+  },
+  {
+   "type": "text",
+   "value": "Clémence s'assied tout de suite. Mirabelle sort un pique-nique de sept poches différentes."
+  },
+  {
+   "type": "text",
+   "value": "Le discours dure quarante-sept minutes. Honorin remercie les tuiles une par une. Il raconte la bâche, la pluie et ses dossiers mouillés. Gustave ne l'interrompt pas. Il ne dort pas non plus. Au premier rang, il hoche la tête aux bons endroits. Les membres de son conseil prennent des notes. L'un d'eux dessine un canard."
+  },
+  {
+   "type": "text",
+   "value": "— Et c'est ainsi que je termine, conclut enfin Honorin."
+  },
+  {
+   "type": "text",
+   "value": "La place revit. Quelques personnes s'étirent."
+  },
+  {
+   "type": "text",
+   "value": "Gustave lève la main."
+  },
+  {
+   "type": "text",
+   "value": "— Une question, monsieur le maire. Pourriez-vous nous en dire un peu plus sur la deuxième girouette ?"
+  },
+  {
+   "type": "text",
+   "value": "Trois mille personnes gémissent. Honorin, bouleversé, serre ses feuilles contre son cœur."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez écouté, Majesté ?"
+  },
+  {
+   "type": "text",
+   "value": "— Jusqu'au bout."
+  },
+  {
+   "type": "text",
+   "value": "— Alors, je vais tout reprendre au début !"
+  },
+  {
+   "type": "text",
+   "value": "Clémence tire sur la corde."
+  },
+  {
+   "type": "text",
+   "value": "La toile tombe. Au-dessus de la mairie apparaît un toit rond, gigantesque, couleur dorée, orné de grosses tuiles brunes comme des pépites. C'est un biscuit géant. Sur le bord, il manque une seule bouchée, taillée avec une précision parfaite."
+  },
+  {
+   "type": "text",
+   "value": "Je fixe les marques de dents."
+  },
+  {
+   "type": "text",
+   "value": "— Honorin, ce sont les miennes ?"
+  },
+  {
+   "type": "text",
+   "value": "— Évidemment ! Je les ai décrites au sculpteur pendant six mois ! Je les reconnaîtrais n'importe où !"
+  },
+  {
+   "type": "text",
+   "value": "Tout le monde se tourne vers ma bouche. Je souris sans montrer mes dents. C'est trop tard : le sculpteur m'applaudit."
+  },
+  {
+   "type": "text",
+   "value": "— C'est en souvenir, ajoute Honorin, soudain timide. Sans cette bouchée, nous serions encore dans la boîte. Mais je vous interdis de recommencer."
+  },
+  {
+   "type": "text",
+   "value": "— Promis. Il est magnifique."
+  },
+  {
+   "type": "text",
+   "value": "— Et solide, dit le maire. Cette fois, il ne pleuvra plus jamais dans mon bureau !"
+  },
+  {
+   "type": "text",
+   "value": "Pour le prouver, il enlève sa casserole. On découvre des cheveux tout aplatis, en forme de casserole. La foule l'acclame."
+  },
+  {
+   "type": "text",
+   "value": "Une goutte tombe sur le nez du roi."
+  },
+  {
+   "type": "text",
+   "value": "— Enfin ! rugit Sir Pépin."
+  },
+  {
+   "type": "text",
+   "value": "Il en tremble de toutes ses baleines. Depuis ce matin, il a exigé deux fois le bulletin météo, insulté un grand soleil et traité un petit nuage de lâche."
+  },
+  {
+   "type": "text",
+   "value": "— Majesté, votre permission ?"
+  },
+  {
+   "type": "text",
+   "value": "— Vous n'en avez jamais eu besoin, mon ami."
+  },
+  {
+   "type": "text",
+   "value": "— YOUPI ! crie Sir Pépin."
+  },
+  {
+   "type": "text",
+   "value": "Il s'ouvre d'un coup, immense et superbe. Il se racle aussitôt la gorge."
+  },
+  {
+   "type": "text",
+   "value": "— Je voulais dire : en garde."
+  },
+  {
+   "type": "text",
+   "value": "L'averse éclate. Les deux moufles se réfugient ensemble dans la poche de ma veste. Colombe danse sous la pluie avec Anselmine, et le piano joue un air sans une seule fausse note. Il précise bien qu'il le joue seul."
+  },
+  {
+   "type": "text",
+   "value": "Puis un bruit sort de la mairie."
+  },
+  {
+   "type": "text",
+   "value": "Ploc."
+  },
+  {
+   "type": "text",
+   "value": "Honorin se raidit."
+  },
+  {
+   "type": "text",
+   "value": "Ploc. Ploc."
+  },
+  {
+   "type": "text",
+   "value": "Il se précipite à l'intérieur. Nous le suivons. Son bureau est splendide : des murs secs, des dossiers secs, un tapis sec. Au milieu, un mince filet d'eau tombe du plafond, tout droit, dans son assiette de soupe."
+  },
+  {
+   "type": "text",
+   "value": "Nous levons les yeux. Au-dessus de la table, il y a la bouchée."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez fait placer le trou au-dessus de votre soupe ? demande Clémence."
+  },
+  {
+   "type": "text",
+   "value": "— Je voulais une fidélité totale ! gémit Honorin."
+  },
+  {
+   "type": "text",
+   "value": "Il remet sa casserole sur sa tête. Elle tinte sous les gouttes. Après quelques secondes, son visage s'illumine. Il plonge la main dans son écharpe et brandit le formulaire vierge que je lui ai donné ce matin."
+  },
+  {
+   "type": "text",
+   "value": "— Demain, 9 heures ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je vous attendrai, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "Le soir, la fête continue derrière l'étagère Z. Au bureau, Oscar et Théo rangent des chaises dans le plus grand désordre. Gustave et Sir Pépin me tiennent compagnie au comptoir. J'ai sous le bras la boîte rouge de bienvenue, que Mirabelle m'a prêtée pour les invités. Elle est pleine de biscuits ordinaires. Oscar a vérifié. Clémence aussi. Honorin les a comparés à un plan de la ville, par prudence. La pancarte « Servez-vous » est accrochée dessus, dans huit langues et en très gros."
+  },
+  {
+   "type": "text",
+   "value": "La porte de la gare s'ouvre."
+  },
+  {
+   "type": "text",
+   "value": "Un inconnu entre. Il porte un costume trempé jusqu'aux genoux et un seau vide. Un crabe serait de trop, mais j'en cherche un quand même. L'homme jette un regard au roi, au parapluie ruisselant et aux deux moufles qui tamponnent une chaise. Rien ne semble l'étonner."
+  },
+  {
+   "type": "text",
+   "value": "— Bonsoir, dit-il. C'est bien ici, les objets perdus ?"
+  },
+  {
+   "type": "text",
+   "value": "— Vous êtes au bon endroit. Qu'avez-vous perdu ?"
+  },
+  {
+   "type": "text",
+   "value": "Il pose son seau sur le comptoir."
+  },
+  {
+   "type": "text",
+   "value": "— Un océan."
+  },
+  {
+   "type": "text",
+   "value": "Gustave se penche. Je le vois mourir d'envie de parler. Il prend une grande inspiration et attend que l'homme ait vraiment fini."
+  },
+  {
+   "type": "text",
+   "value": "— Il était dans un train, poursuit l'inconnu. Je n'ai fermé les yeux qu'une minute."
+  },
+  {
+   "type": "text",
+   "value": "Le roi pose aussitôt une main fraternelle sur son épaule. Sir Pépin, lui, frémit de bonheur."
+  },
+  {
+   "type": "text",
+   "value": "— Un océan, répète-t-il. Y pleut-il ?"
+  },
+  {
+   "type": "text",
+   "value": "Derrière moi, une chaise tombe. Oscar a entendu. Il consulte l'heure, puis décide que cela peut attendre."
+  },
+  {
+   "type": "text",
+   "value": "Je prends un formulaire, je taille mon crayon et j'écris « océan » sur la première ligne."
+  },
+  {
+   "type": "text",
+   "value": "— Avec ou sans les vagues ?"
+  },
+  {
+   "type": "text",
+   "value": "— Avec, dit l'homme. Je crains que ce soit long."
+  },
+  {
+   "type": "text",
+   "value": "Je regarde mes deux mondes, ma gare et tous les miens. J'ai tout mon temps. J'ouvre la boîte rouge et je la lui tends."
+  },
+  {
+   "type": "text",
+   "value": "— Un biscuit ?"
+  }
+ ]
+}

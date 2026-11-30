@@ -1,0 +1,330 @@
+{
+ "number": 8,
+ "title": "La vallée des Dépareillées",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Je me réveille la joue contre la vitre, mes cheveux roux pris dans un bouton de ma veste. En face de moi, Oscar dort assis, comme s'il attendait une correspondance. Notre voiture s'est arrêtée sans bruit au milieu d'un pré. Dehors, une chaussette à rayures jaunes m'observe, posée bien droite sur un escabeau."
+  },
+  {
+   "type": "text",
+   "value": "— Vous êtes combien ? demande-t-elle."
+  },
+  {
+   "type": "text",
+   "value": "— Cinq."
+  },
+  {
+   "type": "text",
+   "value": "— Un nombre impair ! Quel bonheur. Soyez les bienvenus."
+  },
+  {
+   "type": "text",
+   "value": "Oscar ouvre les yeux, cherche ses lunettes et annonce qu'il est sept heures trente-trois, mercredi. Ses cheveux noirs, d'habitude impeccables, se dressent d'un seul côté. Je décide de ne rien lui dire avant midi. C'est trop joli."
+  },
+  {
+   "type": "text",
+   "value": "— À quelle heure passe le prochain train pour la mer ? demande-t-il."
+  },
+  {
+   "type": "text",
+   "value": "— Jeudi dernier, répond la chaussette."
+  },
+  {
+   "type": "text",
+   "value": "Il se recoiffe, hélas, et se résigne à marcher."
+  },
+  {
+   "type": "text",
+   "value": "La vallée des Dépareillées est l'endroit le plus gai que j'aie vu depuis notre arrivée. De petites maisons, faites dans des chapeaux melons et des boîtes à chaussures, grimpent de chaque côté d'un ruisseau. Des chaussettes sèchent au soleil, pour le plaisir. Des boucles d'oreilles font de la balançoire aux branches. Un gant de jardin arrose ses tulipes en sifflotant. Dans les boutiques, tout se vend à l'unité : un bouton de manchette, un patin, la moitié d'un dialogue."
+  },
+  {
+   "type": "text",
+   "value": "— Comment vend-on la moitié d'un dialogue ? dis-je."
+  },
+  {
+   "type": "text",
+   "value": "La marchande, une boucle d'oreille en perle, m'écoute poliment et ne répond rien."
+  },
+  {
+   "type": "text",
+   "value": "— C'est parfait, admet Oscar. On voit très bien ce qui manque."
+  },
+  {
+   "type": "text",
+   "value": "La chaussette jaune s'appelle Rayure et préside le comité d'accueil, dont elle est la seule membre. C'est plus simple pour les réunions. En chemin, elle nous raconte la vie de la vallée. Au début, presque tous cherchaient leur moitié. Certains l'ont retrouvée et sont partis en dansant. D'autres ont découvert qu'ils aimaient les matins tranquilles, le jardinage ou la couleur orange, que leur jumelle détestait."
+  },
+  {
+   "type": "text",
+   "value": "— Moi, je suis restée trente centimètres derrière une machine à laver, dit Rayure. J'ai eu le temps de réfléchir. J'aimais bien ma sœur, mais j'en avais assez qu'on me demande toujours où elle était."
+  },
+  {
+   "type": "text",
+   "value": "Sur mon cœur, le petit képi se redresse."
+  },
+  {
+   "type": "text",
+   "value": "— On vous le demandait souvent ? dit Capitaine Moufle."
+  },
+  {
+   "type": "text",
+   "value": "— Tous les jours. Et vous, capitaine ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je suis en service."
+  },
+  {
+   "type": "text",
+   "value": "Rayure ne pose pas d'autre question. La capitaine rentre dans ma poche, mais je sens qu'elle se tourne vers chaque tache rouge que nous croisons. Un bonnet. Une pomme de pin peinte. Le nœud d'un paquet. Je fais semblant de regarder les vitrines et je ralentis à chaque fois, pour qu'elle ait le temps de voir."
+  },
+  {
+   "type": "text",
+   "value": "Sur la place, une foule nous attend autour d'une estrade. À notre arrivée, les gants essaient d'applaudir. Comme aucun n'a de jumeau, chacun doit trouver un voisin. Les voisins ne sont pas du même avis sur le rythme. Cela produit un bruit de poissons joyeux."
+  },
+  {
+   "type": "text",
+   "value": "Rayure saute sur l'estrade et regarde Gustave. Plus précisément, elle regarde son pied gauche."
+  },
+  {
+   "type": "text",
+   "value": "— La voilà, souffle-t-elle."
+  },
+  {
+   "type": "text",
+   "value": "Il se fait un profond silence. Gustave pose une main sur sa robe de chambre bordeaux et salue."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis très touché, mes amis. Je préfère toutefois que vous disiez « le voilà ». Je suis un…"
+  },
+  {
+   "type": "text",
+   "value": "— La pantoufle, monsieur. La gauche."
+  },
+  {
+   "type": "text",
+   "value": "Les mots restent suspendus. Nous baissons tous les yeux. C'est une pantoufle marron, toute simple et un peu avachie. Dans la vallée, des chaussettes pleurent déjà."
+  },
+  {
+   "type": "text",
+   "value": "— Notre présidente a pris sa retraite au printemps, explique Rayure. Depuis, nous cherchons quelqu'un de solide. Regardez cette semelle ! Elle a connu le monde. Elle est usée, mais elle n'a pas craqué. Et surtout, depuis que vous êtes sur la place, elle n'a pas coupé la parole une seule fois."
+  },
+  {
+   "type": "text",
+   "value": "— Contrairement à son propriétaire, murmure Sir Pépin."
+  },
+  {
+   "type": "text",
+   "value": "— Je vous ai entendu, dit Gustave."
+  },
+  {
+   "type": "text",
+   "value": "— Je l'espérais, sire."
+  },
+  {
+   "type": "text",
+   "value": "— Elle ne parle pas encore ! dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— C'est une immense qualité pour une présidente, répond la boucle d'oreille en perle."
+  },
+  {
+   "type": "text",
+   "value": "Une règle graduée déplie alors le programme. La présidente inaugurerait la fête des boutons, regarderait l'horizon et ne signerait jamais rien sans y avoir posé tout son poids. Elle aurait un coussin en velours, une vue sur le ruisseau et tous ses dimanches libres. Oscar lit le programme par-dessus la règle et trouve le calendrier « étonnamment sérieux »."
+  },
+  {
+   "type": "text",
+   "value": "— Et la pantoufle droite ? demande Gustave."
+  },
+  {
+   "type": "text",
+   "value": "— Elle aurait droit aux visites, promet Rayure. Le mercredi."
+  },
+  {
+   "type": "text",
+   "value": "Le roi recule d'un pas. Il grimace et se penche vers son pied."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'en est pas question. Ces pantoufles viennent de ma tante, et cette marche m'a déjà donné bien du souci avec ce maudit caillou !"
+  },
+  {
+   "type": "text",
+   "value": "— Retirez-la donc pour l'enlever, propose une sandale. Nous avons un coussin."
+  },
+  {
+   "type": "text",
+   "value": "— Un roi ne se déchausse pas en public ! Mon père me l'a répété cent fois. Et la seule phrase de lui que j'ai écoutée jusqu'au bout, j'entends la respecter."
+  },
+  {
+   "type": "text",
+   "value": "Un murmure déçu parcourt la place. Un gant insiste : « Au moins un essai de deux ans ? » La règle indique la taille du coussin. La foule ne nous menace pas du tout, mais elle est triste, et c'est bien pire. Le visage de Gustave se ferme, et sa couronne tremble un peu."
+  },
+  {
+   "type": "text",
+   "value": "— Voilà donc où j'en suis, dit-il tout bas. On veut bien de mes pantoufles. Pas de moi."
+  },
+  {
+   "type": "text",
+   "value": "Cette fois, il ne demande pas qu'on le console. Je monte sur l'estrade avant d'avoir décidé quoi que ce soit, comme toujours quand j'ai peur ou que quelqu'un que j'aime bien a de la peine."
+  },
+  {
+   "type": "text",
+   "value": "— Bonjour ! Je m'appelle Dazy, j'ai vingt-quatre ans, et je perds tout."
+  },
+  {
+   "type": "text",
+   "value": "On m'écoute. C'est terrible, une foule qui écoute, quand on n'a pas de deuxième phrase."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai perdu des centaines de chaussettes, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "Un frisson d'horreur parcourt le premier rang."
+  },
+  {
+   "type": "text",
+   "value": "— Enfin, pas des centaines ! Beaucoup. Surtout des gauches. Je veux dire que je les regrette ! Parfois, je garde l'autre. Je la mets avec… avec une autre autre."
+  },
+  {
+   "type": "text",
+   "value": "— Elle mélange, dit une chaussette verte, scandalisée."
+  },
+  {
+   "type": "text",
+   "value": "— Elle mélange et ça va très bien ensemble ! Le lundi, j'ai des pois avec des rayures."
+  },
+  {
+   "type": "text",
+   "value": "Je cherche de l'aide du côté d'Oscar. Très calme, il articule sans bruit : « Le sujet. » C'est vrai, il y avait un sujet. Je respire."
+  },
+  {
+   "type": "text",
+   "value": "— Écoutez. Hier encore, je croyais qu'une chose toute seule attendait forcément quelqu'un. Vous m'avez prouvé que non. Vous avez le droit d'être très bien sans votre paire. Ceux qui sont repartis avec la leur avaient le droit d'être très bien à deux. Ce qui serait moche, c'est que quelqu'un choisisse à votre place."
+  },
+  {
+   "type": "text",
+   "value": "Même les boucles d'oreilles ont cessé de se balancer. Je montre le pied du roi."
+  },
+  {
+   "type": "text",
+   "value": "— Cette pantoufle ne peut pas encore vous dire ce qu'elle veut. Un jour, si elle se réveille, vous lui demanderez. Pour le moment, elle n'est pas perdue, parce qu'elle est au pied de quelqu'un. Et ce quelqu'un ne l'a pas enfilée pour faire joli. Il marche avec depuis lundi, il a mal, il se plaint beaucoup…"
+  },
+  {
+   "type": "text",
+   "value": "— Beaucoup est un peu fort, dit Gustave."
+  },
+  {
+   "type": "text",
+   "value": "— … mais il continue, parce que trois mille douze personnes comptent sur lui. Il coupe la parole, d'accord. Il oublie des choses, et même une très grosse. Mais il est venu la chercher. Alors, si cette pantoufle est aussi solide que vous le dites, c'est peut-être aussi parce que quelqu'un n'arrête pas de se relever dedans."
+  },
+  {
+   "type": "text",
+   "value": "Je ne sais plus comment descendre de ma phrase. J'ajoute donc :"
+  },
+  {
+   "type": "text",
+   "value": "— Merci, et vive les trous. Pas tous. Ceux pour les pieds."
+  },
+  {
+   "type": "text",
+   "value": "Il y a un silence. Puis Rayure s'incline, son talon touche presque son élastique, et toute la place applaudit, à deux ou à trois, n'importe comment. Les poissons joyeux deviennent une rivière."
+  },
+  {
+   "type": "text",
+   "value": "— La candidature est retirée, déclare-t-elle. Vos pieds sont libres, monsieur. Et nous vous devons des excuses : nous avons regardé votre chaussure avant de vous demander votre nom."
+  },
+  {
+   "type": "text",
+   "value": "— Gustave, répond-il, la voix un peu enrouée. Gustave IX."
+  },
+  {
+   "type": "text",
+   "value": "— Le combien ? demande Capitaine Moufle, son crayon de douane à moitié sorti."
+  },
+  {
+   "type": "text",
+   "value": "— Gustave tout court suffira. On ne va pas compliquer les choses avec des chiffres."
+  },
+  {
+   "type": "text",
+   "value": "La capitaine range son crayon. Mais déjà, la foule me tire par les manches."
+  },
+  {
+   "type": "text",
+   "value": "— Et elle ? crie la sandale. Elle parle aussi mal que nous ! Votons pour la dame qui mélange !"
+  },
+  {
+   "type": "text",
+   "value": "— Non, merci ! J'ai un royaume à retrouver !"
+  },
+  {
+   "type": "text",
+   "value": "— À mi-temps ?"
+  },
+  {
+   "type": "text",
+   "value": "Nous quittons la place d'un pas très digne, et très rapide. Oscar a pris ma sacoche pour que je ne la perde pas en route. Il me la rend de l'autre côté du pont."
+  },
+  {
+   "type": "text",
+   "value": "— Votre comparaison avec les pois n'avait aucun sens, me dit-il. Tout le reste était juste."
+  },
+  {
+   "type": "text",
+   "value": "— Vous trouvez ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je n'aurais pas changé un mot. Sauf peut-être « vive les trous »."
+  },
+  {
+   "type": "text",
+   "value": "J'ai soudain trop chaud, et le soleil n'y est pour rien. Derrière nous, Gustave réclame à Sir Pépin le meilleur passage de mon discours. Le parapluie choisit « il se plaint beaucoup ». Ils se disputent avec entrain, et le dos du roi s'est redressé."
+  },
+  {
+   "type": "text",
+   "value": "Rayure nous accompagne jusqu'au dernier chapeau du village. À pied, la mer est à une petite journée par la route des collines, celle qui mène au péage."
+  },
+  {
+   "type": "text",
+   "value": "— Et si un jour vous croisez une moufle, rouge, dit la capitaine très vite, sans sortir de ma poche, dites-lui… Dites-lui que les douanes sont ouvertes tous les jours."
+  },
+  {
+   "type": "text",
+   "value": "— Même le dimanche ?"
+  },
+  {
+   "type": "text",
+   "value": "— Surtout le dimanche."
+  },
+  {
+   "type": "text",
+   "value": "— C'est noté, promet Rayure avec douceur."
+  },
+  {
+   "type": "text",
+   "value": "Je ne pose pas de question. Je passe simplement un doigt sur le bord de la poche. La capitaine le laisse là, le temps de trois pas."
+  },
+  {
+   "type": "text",
+   "value": "La route monte entre des buissons chargés de boutons. Tout en haut, au croisement, un panneau de bois attend. La peinture est propre, les lettres ont été repassées plusieurs fois. Je les lis. Je les relis, parce qu'elles n'ont aucune raison d'être là."
+  },
+  {
+   "type": "text",
+   "value": "— Oscar ? Dites-moi que vous lisez autre chose."
+  },
+  {
+   "type": "text",
+   "value": "Il remonte ses lunettes et secoue lentement la tête."
+  },
+  {
+   "type": "text",
+   "value": "Sur le panneau, une flèche indique le chemin de droite : « Entrepôt Dazy Marlowe, 300 mètres. »"
+  }
+ ]
+}

@@ -1,0 +1,442 @@
+{
+ "number": 14,
+ "title": "Le procès d'un biscuit",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Il est 14 h 03 à l'horloge de la Réserve et l'audience aurait dû commencer à 14 heures. En tant que contrôleur, je désapprouve ; en tant que défenseur de Dazy, je remercie ces trois minutes du fond du cœur, car je n'ai toujours pas de plaidoirie."
+  },
+  {
+   "type": "text",
+   "value": "Elle est assise à côté de moi, les mains à plat sur la table. Depuis hier soir, elle parle peu. J'attribue ce silence au procès."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as dormi ? lui demandé-je."
+  },
+  {
+   "type": "text",
+   "value": "— Deux heures. Et toi ?"
+  },
+  {
+   "type": "text",
+   "value": "— J'ai lu huit cents pages de procédure. Il est interdit de plaider en tongs. Pour le reste, l'affaire se présente mal."
+  },
+  {
+   "type": "text",
+   "value": "La salle deux est pleine. Au premier rang, Gustave tient Sir Pépin. Trois rangs derrière lui, Madame Sans-Retour attend, parfaitement immobile. Capitaine Moufle garde la porte. Une partie du public est assise, et l'autre partie est constituée des chaises."
+  },
+  {
+   "type": "text",
+   "value": "— Le tribunal ! annonce la capitaine."
+  },
+  {
+   "type": "text",
+   "value": "Le juge entre sur une planche à roulettes. C'est un gros fer à repasser en fonte, coiffé d'un napperon."
+  },
+  {
+   "type": "text",
+   "value": "— Je veux une affaire sans faux plis, déclare-t-il. Monsieur le procureur ?"
+  },
+  {
+   "type": "text",
+   "value": "Le procureur est un entonnoir en cuivre."
+  },
+  {
+   "type": "text",
+   "value": "— Je serai bref, dit-il. Je pars de l'ensemble des choses, et j'arrive à mademoiselle Marlowe. C'est elle."
+  },
+  {
+   "type": "text",
+   "value": "— Remarquable, dit le juge. Greffière, vous avez noté ?"
+  },
+  {
+   "type": "text",
+   "value": "La greffière, une machine à écrire noire, claque ses dernières touches et fait sonner son chariot."
+  },
+  {
+   "type": "text",
+   "value": "— Tout, monsieur le juge. Je rappelle qu'il me manque une lettre, la vingt-troisième de l'alphabet. Je prie chacun d'en tenir compte."
+  },
+  {
+   "type": "text",
+   "value": "Je calcule rapidement. C'est le W. Je me détends, car on l'utilise très peu en français. J'ai tort, et je l'ignore encore."
+  },
+  {
+   "type": "text",
+   "value": "— Premier témoin !"
+  },
+  {
+   "type": "text",
+   "value": "La fourchette du dîner sautille jusqu'à la barre. Chacune de ses quatre dents étincelle, sauf la dernière, un peu tordue."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai quatre points, commence-t-elle. Un, l'accusée a avoué. Deux, elle avait la bouche pleine. Trois, elle s'est resservie de pommes de terre."
+  },
+  {
+   "type": "text",
+   "value": "— Et le quatrième ? dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Il est tordu. Je le réserve aux insinuations."
+  },
+  {
+   "type": "text",
+   "value": "Un murmure indigné parcourt le public. Dazy se penche vers moi."
+  },
+  {
+   "type": "text",
+   "value": "— Pour les pommes de terre, c'est vrai."
+  },
+  {
+   "type": "text",
+   "value": "— Ne plaide jamais coupable sur l'accompagnement, chuchoté-je."
+  },
+  {
+   "type": "text",
+   "value": "Je me lève et je boutonne ma veste."
+  },
+  {
+   "type": "text",
+   "value": "— Madame la fourchette, étiez-vous présente au bureau lundi, au moment de la bouchée ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non."
+  },
+  {
+   "type": "text",
+   "value": "— Avez-vous déjà vu une mairie ?"
+  },
+  {
+   "type": "text",
+   "value": "— De dos."
+  },
+  {
+   "type": "text",
+   "value": "— Pouvez-vous me montrer le dos d'une mairie ?"
+  },
+  {
+   "type": "text",
+   "value": "La fourchette réfléchit, tourne sur elle-même et finit par désigner le juge. La greffière tape : « Le juge a un dos de mairie. » Le juge exige qu'on retire cette phrase. Elle répond que sa touche de correction est en congé jusqu'à lundi."
+  },
+  {
+   "type": "text",
+   "value": "— Deuxième témoin ! soupire le juge."
+  },
+  {
+   "type": "text",
+   "value": "Deux portemanteaux apportent une grande balance à plateaux. Elle pèse tout, nous explique-t-elle : le courrier, les regrets et surtout les arguments. Le procureur se penche vers le plateau de gauche."
+  },
+  {
+   "type": "text",
+   "value": "— Un toit, dit-il d'une voix profonde, est fait pour rester au-dessus des gens."
+  },
+  {
+   "type": "text",
+   "value": "Le plateau descend aussitôt."
+  },
+  {
+   "type": "text",
+   "value": "— Deux kilos cent, annonce la balance. Argument solide, livré avec son arête."
+  },
+  {
+   "type": "text",
+   "value": "À mon tour. Je me penche au-dessus du plateau de droite."
+  },
+  {
+   "type": "text",
+   "value": "— Ma cliente avait perdu son dîner."
+  },
+  {
+   "type": "text",
+   "value": "— Neuf grammes, dit la balance. Emballage compris."
+  },
+  {
+   "type": "text",
+   "value": "— Puis-je ajouter qu'elle avait très faim ?"
+  },
+  {
+   "type": "text",
+   "value": "— Vous pouvez. Huit grammes. Vous gâchez le premier."
+  },
+  {
+   "type": "text",
+   "value": "Dans le public, Gustave lève la main et se met debout sans attendre qu'on l'interroge. Il vient à la barre en boitant et déclare solennellement :"
+  },
+  {
+   "type": "text",
+   "value": "— Ce toit laissait déjà passer un petit courant d'air ! J'en avais reçu cinquante plaintes. Je n'en ai lu aucune jusqu'au bout, mais leurs débuts étaient très clairs !"
+  },
+  {
+   "type": "text",
+   "value": "— Quatre kilos, dit la balance."
+  },
+  {
+   "type": "text",
+   "value": "— En notre faveur ? demandé-je."
+  },
+  {
+   "type": "text",
+   "value": "— Contre le roi."
+  },
+  {
+   "type": "text",
+   "value": "Gustave se rassoit. Sir Pépin lui tapote le genou de la poignée. Sur mon plateau, mes deux pauvres arguments ont l'air de miettes. Cette image n'est pas heureuse, vu les circonstances. Je prends mon exemplaire du règlement des trains, celui qui ne quitte jamais ma poche intérieure, et j'attaque."
+  },
+  {
+   "type": "text",
+   "value": "— Monsieur le juge, article 17, alinéa 4 : « Tout contenant de moins de cinquante centimètres laissé sur une banquette est un bagage à main. » La boîte mesure vingt-huit centimètres. La mairie se trouvait dans la boîte. Il ne s'agit donc plus d'un bâtiment public. Juridiquement, c'est un bagage."
+  },
+  {
+   "type": "text",
+   "value": "Le public en reste muet. La balance oscille."
+  },
+  {
+   "type": "text",
+   "value": "— Un kilo trois ! annonce-t-elle."
+  },
+  {
+   "type": "text",
+   "value": "Dazy me serre le poignet. Je perds mon alinéa, puis je le retrouve."
+  },
+  {
+   "type": "text",
+   "value": "— Objection ! dit le procureur. Si la mairie est un bagage, l'accusée a mangé un bagage !"
+  },
+  {
+   "type": "text",
+   "value": "— Article 22 : « Les bagages alimentaires sont admis dans tous les wagons. »"
+  },
+  {
+   "type": "text",
+   "value": "*Clac*. La greffière s'est arrêtée net."
+  },
+  {
+   "type": "text",
+   "value": "— Dans tous les quoi, maître ?"
+  },
+  {
+   "type": "text",
+   "value": "Je comprends l'étendue de ma catastrophe."
+  },
+  {
+   "type": "text",
+   "value": "— Les… Le mot commence par la vingt-troisième lettre."
+  },
+  {
+   "type": "text",
+   "value": "— Je peux écrire « agons »."
+  },
+  {
+   "type": "text",
+   "value": "— « Agons » ne veut rien dire."
+  },
+  {
+   "type": "text",
+   "value": "— Alors « vagons »."
+  },
+  {
+   "type": "text",
+   "value": "Quelque chose se brise en moi. Je m'appuie sur la table."
+  },
+  {
+   "type": "text",
+   "value": "— Je refuse. C'est une faute dans un document officiel."
+  },
+  {
+   "type": "text",
+   "value": "— Dis « voiture », me souffle Dazy."
+  },
+  {
+   "type": "text",
+   "value": "— Impossible. Une voiture transporte les voyageurs, et un… l'autre transporte les marchandises. Tout mon raisonnement repose sur cette distinction !"
+  },
+  {
+   "type": "text",
+   "value": "— Je mets un M à l'envers ? propose la greffière."
+  },
+  {
+   "type": "text",
+   "value": "Une touche se soulève, se contorsionne et retombe sur le flanc. Elle jure comme un tiroir coincé. Tout le public se penche. Elle recommence, bloque toute sa rangée et tape d'un seul coup : « MMMMMMMM »."
+  },
+  {
+   "type": "text",
+   "value": "— Voilà le plus long train de marchandises de ma carrière, dit-elle."
+  },
+  {
+   "type": "text",
+   "value": "Il est 14 h 28 et je viens de perdre sept minutes de plaidoirie à cause d'une lettre. Le juge réclame une suspension. Les chaises refusent de se lever. La suspension est donc annulée."
+  },
+  {
+   "type": "text",
+   "value": "Je me tourne vers Dazy pour lui expliquer mon plan de secours. Il comporte six annexes. Elle pose la main sur mon règlement et le referme avec douceur."
+  },
+  {
+   "type": "text",
+   "value": "— Merci, Oscar. Tu es génial. Mais je ne veux pas gagner comme ça."
+  },
+  {
+   "type": "text",
+   "value": "— Nous avions un kilo trois !"
+  },
+  {
+   "type": "text",
+   "value": "— Je sais. Laisse-moi dire la vérité, s'il te plaît."
+  },
+  {
+   "type": "text",
+   "value": "Je pourrais objecter. Je connais neuf motifs recevables. Je regarde ses yeux verts, très sérieux, et je me rassois. Je note simplement l'heure, par habitude : 14 h 31."
+  },
+  {
+   "type": "text",
+   "value": "Dazy s'avance jusqu'à la barre, sans parler à toute vitesse, pour une fois."
+  },
+  {
+   "type": "text",
+   "value": "— Je l'ai mangé, dit-elle. Je travaille aux objets trouvés. Je sais qu'on ne mange jamais la nourriture qu'on y dépose. C'est interdit, c'est imprudent, et même sans règlement, ce biscuit n'était pas à moi. L'étiquette « denrée périssable » me permettait de le jeter, pas de le goûter. J'avais faim, j'étais seule, je me suis dit que ça ne dérangerait personne. Je me suis trompée. C'était une très mauvaise idée."
+  },
+  {
+   "type": "text",
+   "value": "Elle n'ajoute aucune plaisanterie."
+  },
+  {
+   "type": "text",
+   "value": "— Un homme travaille sous la pluie à cause de moi. J'ai aussi avalé sa girouette et trois pots de fleurs. Je voudrais réparer. Je ne sais pas encore comment."
+  },
+  {
+   "type": "text",
+   "value": "Le plateau de droite descend, sans hâte. Il soulève les deux kilos cent du procureur, continue et touche la table avec un petit tintement."
+  },
+  {
+   "type": "text",
+   "value": "— Combien ? demande le juge."
+  },
+  {
+   "type": "text",
+   "value": "La balance se tait un instant."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis graduée jusqu'à dix kilos, dit-elle. Il me manque des graduations."
+  },
+  {
+   "type": "text",
+   "value": "Le public, chaises comprises, se met à applaudir. Ma manche a quelque chose à essuyer au coin de mes lunettes. Je la laisse faire."
+  },
+  {
+   "type": "text",
+   "value": "Le procureur se redresse sur son bec."
+  },
+  {
+   "type": "text",
+   "value": "— Je retire mes réquisitions. Elles étaient un peu étroites à la fin."
+  },
+  {
+   "type": "text",
+   "value": "— Le tribunal a tout ce qu'il lui faut, déclare le juge. Accusée, vous êtes coupable d'avoir dégusté un bâtiment public. J'hésitais entre deux peines : recopier le menu du buffet de la Réserve, desserts compris, ou présenter des excuses."
+  },
+  {
+   "type": "text",
+   "value": "— Elle choisit les excuses, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Je choisis les excuses, confirme Dazy."
+  },
+  {
+   "type": "text",
+   "value": "— Vous les présenterez au maire de cette ville. En personne. Face à face."
+  },
+  {
+   "type": "text",
+   "value": "Il laisse échapper un jet de vapeur."
+  },
+  {
+   "type": "text",
+   "value": "— Jugement rendu. C'est repassé, on n'y revient plus."
+  },
+  {
+   "type": "text",
+   "value": "Je me tourne vers Dazy pour la féliciter. Elle a pâli. Je comprends une seconde après elle : le maire en question est minuscule et vit au fond d'une boîte, derrière des portes blindées."
+  },
+  {
+   "type": "text",
+   "value": "Madame Sans-Retour se lève."
+  },
+  {
+   "type": "text",
+   "value": "— Monsieur le juge, votre peine est charmante, dit-elle avec calme. Elle est aussi impossible. On n'entre pas dans une boîte. Je demande que mademoiselle Marlowe recopie plutôt le menu."
+  },
+  {
+   "type": "text",
+   "value": "— Moi-même, j'y entre d'habitude avec ma clé, reconnaît Gustave. Mais elle est au palais, et le palais est à l'intérieur. Vous voyez le problème !"
+  },
+  {
+   "type": "text",
+   "value": "Le juge hésite. Le procureur hésite aussi, en tournant. Le fer se tourne enfin vers la mairesse."
+  },
+  {
+   "type": "text",
+   "value": "— Un jugement repassé ne se froisse pas sans preuve, dit-il. Pouvez-vous prouver que c'est impossible ?"
+  },
+  {
+   "type": "text",
+   "value": "— Sans difficulté. Le vieux règlement des contenants interdit ces visites depuis toujours. Que la greffière nous le lise."
+  },
+  {
+   "type": "text",
+   "value": "Un portemanteau rapporte un registre si poussiéreux qu'il éternue en arrivant. La greffière accroche la première feuille à son rouleau. Ses touches parcourent les lignes une à une. Je regarde l'horloge, qui indique 14 h 46. J'ai lu huit cents pages cette nuit, et pas celles-là : on avait rangé ce registre au rayon « cuisine »."
+  },
+  {
+   "type": "text",
+   "value": "— « Chapitre sept. Des boîtes habitées », lit la greffière. « Nul ne peut y entrer sans clé. »"
+  },
+  {
+   "type": "text",
+   "value": "— Merci, dit la mairesse. Voilà qui règle la question."
+  },
+  {
+   "type": "text",
+   "value": "Le juge lève déjà son napperon pour conclure. Mais je suis contrôleur et je regarde toujours comment les phrases se terminent. Au bout de celle-ci, je ne vois pas de point. Il y a une virgule."
+  },
+  {
+   "type": "text",
+   "value": "— Objection de ponctuation ! m'écrié-je."
+  },
+  {
+   "type": "text",
+   "value": "Je ne savais pas que je pouvais crier si fort. Les chaises reculent, et tous les spectateurs assis reculent avec elles."
+  },
+  {
+   "type": "text",
+   "value": "— Tournez la page, s'il vous plaît. La phrase n'est pas finie."
+  },
+  {
+   "type": "text",
+   "value": "La mairesse ne bouge plus. La greffière tourne la feuille, un peu de poussière tombe, et sa clochette sonne toute seule."
+  },
+  {
+   "type": "text",
+   "value": "— « Nul ne peut y entrer sans clé, sauf celui qui en a goûté le contenu », lit-elle."
+  },
+  {
+   "type": "text",
+   "value": "Elle s'interrompt, le temps de vérifier la ligne suivante."
+  },
+  {
+   "type": "text",
+   "value": "— « Qui a goûté peut entrer, en posant la main dessus, avec ceux qu'il tient par la main. »"
+  },
+  {
+   "type": "text",
+   "value": "Plus un bruit. Le procureur se tourne le premier, puis la fourchette, la balance et le juge sur sa planche à roulettes. Gustave en perd sa couronne et la rattrape au vol."
+  },
+  {
+   "type": "text",
+   "value": "Un par un, tous les regards se posent sur Dazy."
+  }
+ ]
+}

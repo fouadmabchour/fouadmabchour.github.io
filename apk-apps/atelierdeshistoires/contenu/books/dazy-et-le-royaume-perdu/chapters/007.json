@@ -1,0 +1,358 @@
+{
+ "number": 7,
+ "title": "Le train de 8 h 61",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Huit heures soixante et une, ça n'existe pas, dit Oscar."
+  },
+  {
+   "type": "text",
+   "value": "Il est planté sous le panneau des départs comme devant un accident, et je n'ose plus lui proposer de s'asseoir, même en m'appelant Dazy et en ayant perdu mon propre billet entre le guichet et le quai."
+  },
+  {
+   "type": "text",
+   "value": "— Cela s'appelle neuf heures une, continue-t-il."
+  },
+  {
+   "type": "text",
+   "value": "— Neuf heures, ça fait peur aux retardataires, répond le haut-parleur. Alors, on prolonge huit heures tant qu'il y a du monde. L'hiver dernier, on est allés jusqu'à 8 h 94."
+  },
+  {
+   "type": "text",
+   "value": "Oscar se tourne vers moi."
+  },
+  {
+   "type": "text",
+   "value": "— Dazy, dites-moi que vous avez entendu autre chose."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai entendu 8 h 94."
+  },
+  {
+   "type": "text",
+   "value": "Il inspire très lentement par le nez."
+  },
+  {
+   "type": "text",
+   "value": "Le train entre en gare. Chaque voiture vient d'ailleurs : une armoire couchée, une baignoire à rideaux, une longue malle à fenêtres. Nous montons dans la voiture 4, la malle, qui a des banquettes de velours et un poêle éteint. Une pince à billets fait le contrôle. Elle pince aussi le bord de ma manche, parce que je n'ai plus rien d'autre à lui tendre."
+  },
+  {
+   "type": "text",
+   "value": "— J'avais son billet en double, dit Oscar."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez fait un double de mon billet ?"
+  },
+  {
+   "type": "text",
+   "value": "— Dès que vous l'avez pris en main."
+  },
+  {
+   "type": "text",
+   "value": "À neuf heures une, nous partons. Oscar s'assied, pose les mains sur ses genoux et se détend d'un millimètre. C'est un vrai train, sur de vrais rails, et il est parti à l'heure. J'ai presque envie de le féliciter."
+  },
+  {
+   "type": "text",
+   "value": "À neuf heures quatre, nous nous arrêtons en pleine campagne."
+  },
+  {
+   "type": "text",
+   "value": "— Mesdames, messieurs et divers, annonce la pince, nous nous arrêtons pour laisser passer notre retard."
+  },
+  {
+   "type": "text",
+   "value": "Oscar se relève."
+  },
+  {
+   "type": "text",
+   "value": "— Pardon ?"
+  },
+  {
+   "type": "text",
+   "value": "— Le retard est prioritaire. Il est plus pressé que nous, il a déjà perdu beaucoup de temps."
+  },
+  {
+   "type": "text",
+   "value": "Sur la voie d'à côté, un wagonnet passe à toute allure en sifflant. Il est vide. Une pancarte accrochée derrière annonce : « RETARD, 22 MIN ». Tous les passagers lui font signe. Moi aussi, par politesse."
+  },
+  {
+   "type": "text",
+   "value": "— Mais si notre retard est devant nous, dit Oscar, nous sommes derrière lui. Donc nous allons le rattraper. Et quand nous l'aurons rattrapé…"
+  },
+  {
+   "type": "text",
+   "value": "— On sera en retard, confirme la pince."
+  },
+  {
+   "type": "text",
+   "value": "— Et si nous ne le rattrapons pas ?"
+  },
+  {
+   "type": "text",
+   "value": "— On sera en retard sur notre retard. Ça, c'est grave. Il y a une amende."
+  },
+  {
+   "type": "text",
+   "value": "Oscar ouvre la bouche, la referme, puis se rassied. Il sort sa montre et la regarde comme on demande à un ami de confirmer qu'on n'a pas rêvé. Je me mords la joue. Ne ris pas, Dazy. Cet homme souffre."
+  },
+  {
+   "type": "text",
+   "value": "Un peu plus loin, les rails se séparent en deux. Une clochette tinte, et la pince distribue des jetons rouges et bleus."
+  },
+  {
+   "type": "text",
+   "value": "— Vote de direction ! Rouge, à gauche, vers la Réserve. Bleu, à droite, vers le lac des Bouchons, où il y a de la musique."
+  },
+  {
+   "type": "text",
+   "value": "— Un train ne vote pas ! proteste Oscar. Il a un itinéraire !"
+  },
+  {
+   "type": "text",
+   "value": "— Monsieur a raison, approuve une cafetière. C'est aux voyageurs de voter."
+  },
+  {
+   "type": "text",
+   "value": "Je mets mon jeton rouge dans l'urne, Oscar aussi. Capitaine Moufle s'abstient au nom du devoir de réserve, « avec un petit r », précise-t-elle. Gustave, lui, demande à quoi correspond le bleu. Dès qu'il entend « où il y a de la musique », il glisse son jeton sans attendre la question suivante."
+  },
+  {
+   "type": "text",
+   "value": "Le bleu l'emporte d'une voix."
+  },
+  {
+   "type": "text",
+   "value": "— Majesté ! dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Il y aura de la musique, se défend-il. Cela soutient le moral d'une expédition."
+  },
+  {
+   "type": "text",
+   "value": "Nous faisons donc le tour du lac des Bouchons, où un unique violon joue la même note pendant quarante minutes. À chaque tour, on vote pour savoir si on en fait un autre. Au troisième tour, Oscar se lève devant la voiture et plaide contre la note. Son discours est clair, ferme, plein de chiffres. Il l'emporte, et le violon vient lui serrer la main en disant qu'il n'en pouvait plus lui non plus."
+  },
+  {
+   "type": "text",
+   "value": "À midi, la pince apporte de la soupe pour les « visiteurs à estomac ». Je la renifle, puis l'examine de très près."
+  },
+  {
+   "type": "text",
+   "value": "— Cette soupe n'est la mairie de personne ?"
+  },
+  {
+   "type": "text",
+   "value": "— C'est du potiron, dit la pince."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'y a pas d'habitants ?"
+  },
+  {
+   "type": "text",
+   "value": "— Des croûtons."
+  },
+  {
+   "type": "text",
+   "value": "— Ils sont d'accord ?"
+  },
+  {
+   "type": "text",
+   "value": "Oscar, avec le plus grand sérieux, se penche au-dessus de mon bol."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai compté six croûtons. Aucun ne porte de casserole sur la tête."
+  },
+  {
+   "type": "text",
+   "value": "Je le dévisage. Il ne bouge pas d'un cil."
+  },
+  {
+   "type": "text",
+   "value": "— Vous venez de faire une blague ?"
+  },
+  {
+   "type": "text",
+   "value": "— C'était une vérification."
+  },
+  {
+   "type": "text",
+   "value": "Un coin de sa bouche vient pourtant de bouger. Ça y est, c'est parti : je ris dans ma cuillère, le potiron saute sur son beau col blanc, et je m'excuse en riant encore plus. Il tamponne la tache avec un mouchoir plié en quatre et marmonne qu'il en a un deuxième. Évidemment qu'il en a un deuxième. Je pleure de rire."
+  },
+  {
+   "type": "text",
+   "value": "Après la soupe, la pince passe avec un carnet mauve."
+  },
+  {
+   "type": "text",
+   "value": "— Places pour la veille ! Qui veut des places pour la veille ? Il en reste beaucoup, tout le monde est déjà descendu !"
+  },
+  {
+   "type": "text",
+   "value": "Gustave se redresse si vite que sa couronne atterrit sur Sir Pépin."
+  },
+  {
+   "type": "text",
+   "value": "— La veille ? Lundi ? Vous vendez des places pour lundi ?"
+  },
+  {
+   "type": "text",
+   "value": "Et là, j'ai le souffle coupé, moi aussi. Lundi, la boîte était sur sa banquette. Lundi, il suffisait qu'il reste éveillé. Lundi, elle n'avait pas encore croisé mes dents."
+  },
+  {
+   "type": "text",
+   "value": "— J'en prends quatre ! dit-il. Toutes les quatre côté fenêtre. Je ne dormirai pas, je vous le jure !"
+  },
+  {
+   "type": "text",
+   "value": "— Laissez-la finir d'expliquer, Maj…, commence Oscar."
+  },
+  {
+   "type": "text",
+   "value": "— Quatre !"
+  },
+  {
+   "type": "text",
+   "value": "Il les paie avec son bon pour une agrafe. La pince poinçonne les billets mauves et colle une pastille de la même couleur sur la porte de la voiture. Puis elle nous sert de la soupe froide et nous remet un journal de lundi. Nous attendons. Par la fenêtre, une colline passe, tout à fait semblable aux autres."
+  },
+  {
+   "type": "text",
+   "value": "— Quand serons-nous hier ? demande Gustave."
+  },
+  {
+   "type": "text",
+   "value": "— Vous y êtes, monsieur. Vous avez le journal d'hier et la soupe d'hier. Le train, lui, reste à aujourd'hui. Un train ne peut pas revenir en arrière, enfin, ce serait dangereux !"
+  },
+  {
+   "type": "text",
+   "value": "Gustave plie lentement le journal."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai cru que je pourrais garder les yeux ouverts, cette fois."
+  },
+  {
+   "type": "text",
+   "value": "Je m'assieds près de lui. Je ne sais pas quoi dire, et c'est rare quand j'ai le cœur serré. Alors je prends une cuillerée de la soupe de lundi. Elle est affreuse. Je lui en propose une. Il goûte et fait une grimace si royale que nous rions tous les deux."
+  },
+  {
+   "type": "text",
+   "value": "— On ne peut pas refaire lundi, Majesté, lui dis-je. Mais il nous reste jusqu'à dimanche."
+  },
+  {
+   "type": "text",
+   "value": "— C'est la première fois qu'on me le dit avec de la soupe, répond-il en remettant sa couronne de travers."
+  },
+  {
+   "type": "text",
+   "value": "L'après-midi passe, par morceaux. Nous rattrapons notre retard, payons pour l'avoir doublé, puis devons nous arrêter pour l'attendre, parce qu'il boude. À vingt et une heures quarante-deux, d'après Oscar, la nuit tombe et la clochette tinte encore. Cette fois, toutes les voitures sont convoquées au grand débat. La pince arrive avec un porte-voix."
+  },
+  {
+   "type": "text",
+   "value": "— Question de ce soir : un passager a constaté une irrégularité dans le train."
+  },
+  {
+   "type": "text",
+   "value": "Oscar rougit jusqu'aux oreilles."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai seulement déposé une remarque dans la boîte à remarques."
+  },
+  {
+   "type": "text",
+   "value": "— Quand ça ? dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— À chaque arrêt."
+  },
+  {
+   "type": "text",
+   "value": "— Il a surtout raison ! lance la pince. « Pour la sécurité, toutes les voitures d'un même train doivent circuler à la même date. » C'est magnifique. Monsieur, voulez-vous bien le lire en entier à l'assemblée ?"
+  },
+  {
+   "type": "text",
+   "value": "Je comprends une seconde trop tard. Tous les trains de ce pays manquent de règlement, et Oscar en a tellement à offrir. Il s'avance, ajuste ses lunettes et lit. Il parle des dates, des voyageurs, de la confiance, de la beauté d'un train où chacun sait où il va et quand. Sa voix ne tremble plus. Les valises se taisent. La cafetière fume d'émotion. Au dernier mot, c'est un triomphe. Une malle crie « bravo » et claque son couvercle. J'applaudis plus fort que les autres."
+  },
+  {
+   "type": "text",
+   "value": "— Adopté à l'unanimité ! conclut la pince. Une voiture est-elle à une autre date ?"
+  },
+  {
+   "type": "text",
+   "value": "Le silence tombe. Tous les regards, ou ce qui en tient lieu, se tournent vers la pastille mauve de notre porte."
+  },
+  {
+   "type": "text",
+   "value": "— Oh, dit Oscar."
+  },
+  {
+   "type": "text",
+   "value": "— La voiture 4 est à hier, constate la pince. Que ceux qui veulent lui permettre de vivre sa vie à son rythme déposent un jeton rouge !"
+  },
+  {
+   "type": "text",
+   "value": "— Attendez, dis-je. Ce n'est pas une urgence !"
+  },
+  {
+   "type": "text",
+   "value": "— Vous dites toujours que je coupe la parole, me glisse Gustave. Cette fois, j'ai écouté jusqu'à « vivre sa vie ». C'est une très belle idée. J'ai voté oui."
+  },
+  {
+   "type": "text",
+   "value": "— Majesté, c'est notre voiture !"
+  },
+  {
+   "type": "text",
+   "value": "— Ah. C'était dans la deuxième moitié de la phrase."
+  },
+  {
+   "type": "text",
+   "value": "Le train ralentit et s'arrête complètement. Un crochet bien huilé se défait dans un petit soupir. Les passagers des autres voitures nous font des signes affectueux. La cafetière nous lance un baiser de vapeur. Puis le train repart sans nous, en chantant quelque chose sur une seule note."
+  },
+  {
+   "type": "text",
+   "value": "Notre malle, vexée ou heureuse, je ne saurais le dire, desserre elle-même son frein. Elle choisit les rails de gauche et se met à rouler au pas."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai été éloquent, dit Oscar d'une voix lointaine. J'ai été si éloquent que je nous ai détachés."
+  },
+  {
+   "type": "text",
+   "value": "— Votre discours était superbe, je vous assure."
+  },
+  {
+   "type": "text",
+   "value": "— Ils ont applaudi pendant une minute et dix secondes."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez chronométré ?"
+  },
+  {
+   "type": "text",
+   "value": "— Bien sûr. C'était la première fois."
+  },
+  {
+   "type": "text",
+   "value": "Je plaque une main sur ma bouche. Trop tard. Il me regarde, regarde le rail vide devant nous, la pastille mauve, la tache de potiron sur son col. Ses épaules se mettent à trembler. Je crois qu'il va craquer, et c'est ce qu'il fait : il éclate de rire. C'est un rire maladroit et rouillé, qui semble l'étonner plus que le train. Alors je ris avec lui, jusqu'à devoir m'accrocher à la banquette. Je n'ai jamais autant ri de ma vie. Chaque fois que l'un de nous reprend son souffle, l'autre murmure « 8 h 94 », et tout recommence."
+  },
+  {
+   "type": "text",
+   "value": "— La gaieté est autorisée jusqu'à vingt-trois heures, nous prévient Capitaine Moufle."
+  },
+  {
+   "type": "text",
+   "value": "Elle ressort pourtant de ma poche pour lire un vieux poteau, au bord de la voie. Sous les étoiles, notre voiture prend un peu de vitesse et s'engage seule dans la pente."
+  },
+  {
+   "type": "text",
+   "value": "— Ce n'est pas du tout la ligne de la mer, dit-elle. Nous descendons vers la vallée des Dépareillées."
+  }
+ ]
+}

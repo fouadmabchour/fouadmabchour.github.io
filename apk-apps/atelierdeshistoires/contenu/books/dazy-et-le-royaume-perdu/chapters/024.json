@@ -1,0 +1,334 @@
+{
+ "number": 24,
+ "title": "Le vote",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Nous avons attrapé le train parce que mon réveil a sonné sur le quai, près de la locomotive. Elle a cru que c'était le matin et a attendu qu'on lui souhaite une bonne journée. Deux cent treize objets, une capitaine, un chevalier et quatre personnes ont eu le temps de monter. Oscar a traversé tout le couloir avec la boîte sans la pencher d'un millimètre. J'ai rarement vu quelqu'un courir aussi lentement et aussi vite à la fois."
+  },
+  {
+   "type": "text",
+   "value": "Il est maintenant huit heures, et nous sommes dimanche. Le charme se termine ce soir à minuit."
+  },
+  {
+   "type": "text",
+   "value": "— Seize heures, dit Oscar en descendant sur le quai."
+  },
+  {
+   "type": "text",
+   "value": "— Comment vas-tu ? lui dis-je tout bas. Il n'est pas encore neuf heures."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis presque moins triste que prévu. Je suis en avance."
+  },
+  {
+   "type": "text",
+   "value": "Son sourire est petit, mais vrai. Je le garde pour la journée."
+  },
+  {
+   "type": "text",
+   "value": "La capitale est décorée de banderoles. Sur un trottoir, on lit « POUR la fermeture ». Sur l'autre, « CONTRE la fermeture ». Au milieu, une rangée de chaises pliantes brandit un panneau : « On peut s'asseoir ? »"
+  },
+  {
+   "type": "text",
+   "value": "L'assemblée se tient dans une immense valise ouverte, derrière la mairie. Les gradins sont faits de tiroirs. Il y a des bottes, des lunettes, des bougeoirs, des bouilloires, et même une baignoire qui prend trois places. Mes affaires se serrent au fond. Capitaine Moufle fait poser la boîte sur une table, bien à plat, et monte la garde à côté du couvercle entrouvert. La présidente de séance est une grande passoire accrochée à un pupitre."
+  },
+  {
+   "type": "text",
+   "value": "— La séance est ouverte ! annonce-t-elle. Je rappelle que je laisse passer toutes les questions. C'est dans ma nature."
+  },
+  {
+   "type": "text",
+   "value": "La première question porte sur l'ordre du jour : faut-il en avoir un ? Elle est adoptée. On demande ensuite si l'ordre du jour doit parler du jour. Un sablier réclame la parole, se retourne et compte ses trois minutes sans rien dire. Il reçoit de longs applaudissements. Un interrupteur vote pour, contre, pour, puis contre. On lui demande de se décider."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne sais faire que ça ! proteste-t-il."
+  },
+  {
+   "type": "text",
+   "value": "À côté de moi, Oscar remplit frénétiquement son carnet."
+  },
+  {
+   "type": "text",
+   "value": "— Ils ont voté une pause pour décider s'ils feront une pause, murmure-t-il. Mon stylo n'en peut plus."
+  },
+  {
+   "type": "text",
+   "value": "Les rires s'arrêtent quand Madame Sans-Retour entre."
+  },
+  {
+   "type": "text",
+   "value": "Elle avance dans l'allée, sa robe émeraude balayant le sol, la plume de son chapeau bien droite. Elle regarde la boîte sur la table, puis nous, et ses articulations se figent."
+  },
+  {
+   "type": "text",
+   "value": "— Vous…"
+  },
+  {
+   "type": "text",
+   "value": "Elle pose une main de bois sur la table, comme si le sol avait bougé."
+  },
+  {
+   "type": "text",
+   "value": "— Vous êtes là, dit-elle enfin. J'ai attendu près de la boîte toute la nuit de vendredi. Je vous ai appelés. Je vous croyais perdus."
+  },
+  {
+   "type": "text",
+   "value": "J'ai préparé trois phrases dures pendant le voyage. Je ne les retrouve plus, et c'est tant mieux."
+  },
+  {
+   "type": "text",
+   "value": "— Je vous avais promis de revenir, dis-je. Je suis désolée d'être si en retard. Nous ne savions plus comment sortir."
+  },
+  {
+   "type": "text",
+   "value": "— Et le couvercle ?"
+  },
+  {
+   "type": "text",
+   "value": "— Nous étions dessous. Tout le monde va bien."
+  },
+  {
+   "type": "text",
+   "value": "Elle hoche la tête. Pendant un instant, elle est seulement soulagée. Puis elle rejoint son pupitre et redevient la mairesse."
+  },
+  {
+   "type": "text",
+   "value": "— Citoyens, voici exactement ce que je veux vous éviter. Une porte s'ouvre, quelqu'un disparaît, et un autre reste à attendre. Ce soir, à minuit, si vous l'acceptez, toutes les portes seront fermées. Plus personne ne nous oubliera. Plus personne n'attendra !"
+  },
+  {
+   "type": "text",
+   "value": "Beaucoup d'objets applaudissent. D'autres restent silencieux. Dans un tiroir, une vieille botte lève timidement son lacet."
+  },
+  {
+   "type": "text",
+   "value": "— Et moi ? demande-t-elle. Mon propriétaire est jardinier. Il a gardé l'autre botte, j'en suis sûre. Si on ferme, je ne le saurai jamais."
+  },
+  {
+   "type": "text",
+   "value": "— Et si on n'ouvre que pour partir ? lance une théière. Qui nous promet qu'on ne nous y obligera pas ? J'ai une maison ici, deux chambres et un balcon ! Je ne veux pas retourner au fond d'un placard !"
+  },
+  {
+   "type": "text",
+   "value": "— Moi non plus ! crie une roue de vélo."
+  },
+  {
+   "type": "text",
+   "value": "— Moi, si ! dit un chapeau. Mais pas le mardi !"
+  },
+  {
+   "type": "text",
+   "value": "La salle explose. On agite des manches, des anses et des couvercles. La baignoire se met à déborder d'émotion, ce qui oblige les premiers rangs à remonter d'un tiroir. La passoire crie qu'elle ne peut plus rien retenir."
+  },
+  {
+   "type": "text",
+   "value": "— Parle-leur, me souffle Oscar."
+  },
+  {
+   "type": "text",
+   "value": "— Moi ? J'ai mangé un toit !"
+  },
+  {
+   "type": "text",
+   "value": "— Justement. Tu sais ce que ça fait de devoir présenter des excuses. Et tu sais écouter les gens qui ont perdu quelque chose."
+  },
+  {
+   "type": "text",
+   "value": "Je me lève. Mon genou cogne la table. Tout le monde retient son souffle, et la boîte reste immobile. Je monte sur l'estrade avec beaucoup plus de prudence."
+  },
+  {
+   "type": "text",
+   "value": "— Bonjour. Je m'appelle Dazy Marlowe, dis-je. Je travaille aux objets trouvés de Valbrumelle. J'ai perdu deux cent quatorze affaires."
+  },
+  {
+   "type": "text",
+   "value": "— C'est exact ! clament mes affaires."
+  },
+  {
+   "type": "text",
+   "value": "— Merci. Mercredi, je les ai invitées à rentrer. Je croyais que rentrer était forcément un cadeau. Certaines en ont envie, d'autres sont heureuses ici."
+  },
+  {
+   "type": "text",
+   "value": "La théière ne quitte pas mon visage de son bec. J'ai peur de mal choisir mes mots. Alors je choisis les plus simples."
+  },
+  {
+   "type": "text",
+   "value": "— Je vous promets une chose, pour mon bureau. Personne ne sera emmené de force. Si quelqu'un vous réclame, vous pourrez dire oui, non, ou « je dois réfléchir ». Si vous voulez rester, vous resterez. Si vous voulez rentrer, je vous aiderai. Et si vous changez d'avis, il y aura encore une porte."
+  },
+  {
+   "type": "text",
+   "value": "— Même le mercredi ? demande le chapeau."
+  },
+  {
+   "type": "text",
+   "value": "— Même le mercredi."
+  },
+  {
+   "type": "text",
+   "value": "— Et qui tiendra cette promesse quand vous serez fatiguée ? insiste la théière. Les gens font toujours de belles promesses."
+  },
+  {
+   "type": "text",
+   "value": "C'est une bonne question, et je n'ai pas de réponse brillante. Avant que j'invente n'importe quoi, Gustave se lève, Sir Pépin au bras."
+  },
+  {
+   "type": "text",
+   "value": "— Madame, pendant quarante ans, j'ai promis à mon peuple de l'écouter. Je le faisais jusqu'au milieu des phrases. La fin, je la devinais. Très mal, d'ailleurs. Une promesse ne tient pas toute seule. Il faut pouvoir venir râler quand elle n'est plus tenue."
+  },
+  {
+   "type": "text",
+   "value": "— Parfait, dit la théière. J'adore râler."
+  },
+  {
+   "type": "text",
+   "value": "— Alors écrivons-la, dit Capitaine Moufle. Article un : chaque objet choisit. Article deux : le bureau des réclamations sur les réclamations sera ouvert à toute heure."
+  },
+  {
+   "type": "text",
+   "value": "— Trois : on peut aller et venir ! ajoute la botte."
+  },
+  {
+   "type": "text",
+   "value": "— Quatre : je suis courageux ! dit Sir Pépin."
+  },
+  {
+   "type": "text",
+   "value": "— Cet article est refusé, tranche Oscar."
+  },
+  {
+   "type": "text",
+   "value": "Cette fois, les applaudissements viennent des deux trottoirs. La théière tape des pieds dans son tiroir, sauf qu'elle n'en a pas. C'est donc tout le tiroir qui saute. Sur son pupitre, Madame Sans-Retour n'a pas bougé. Elle me regarde avec une sorte de tendresse inquiète."
+  },
+  {
+   "type": "text",
+   "value": "— Vous auriez fait une excellente ministre, dit-elle. Ma proposition tient toujours."
+  },
+  {
+   "type": "text",
+   "value": "Je pensais avoir très peur de cet instant. Je cherche Oscar des yeux. Il ne me fait aucun signe, pour me laisser répondre seule."
+  },
+  {
+   "type": "text",
+   "value": "— Merci. Vous avez vu ce que je savais faire, et cela m'a touchée, dis-je. Mais c'est non. J'aurais dû vous répondre dès jeudi. J'ai un voyage à commencer et une table à déballer."
+  },
+  {
+   "type": "text",
+   "value": "— Une table ?"
+  },
+  {
+   "type": "text",
+   "value": "— C'est une longue histoire. Elle est dans un carton."
+  },
+  {
+   "type": "text",
+   "value": "Elle accepte d'un léger signe de tête. Gustave vient alors près de moi, et Mirabelle ouvre le carnet d'Aldegonde sur la table."
+  },
+  {
+   "type": "text",
+   "value": "— Madame la mairesse, dit le roi, la boîte s'endormira ce soir, à l'heure même où vous voulez fermer les portes. Il manque la fin d'une phrase pour comprendre comment l'empêcher. Regardez ce dessin."
+  },
+  {
+   "type": "text",
+   "value": "Mirabelle montre l'étiquette entière, avec ses deux petites lettres. Puis elle pose sur la table un bocal de poudre blonde."
+  },
+  {
+   "type": "text",
+   "value": "— Hier matin, c'était encore le rebord d'une fontaine. Elle se trouvait sur une place vide. Personne n'était à côté, mais la pierre s'est effritée."
+  },
+  {
+   "type": "text",
+   "value": "La mairesse se penche et tourne lentement le bocal."
+  },
+  {
+   "type": "text",
+   "value": "— C'est de la poudre de biscuit, dit-elle. Dans une boîte à biscuits. Vous m'avez déjà fait ce récit, Majesté. Vous me demandez d'ouvrir toutes les portes sur une histoire."
+  },
+  {
+   "type": "text",
+   "value": "— Non, dis-je. Nous vous demandons seulement de regarder votre ticket. Le papier que vous portez sur le cœur est dentelé d'un côté, comme la déchirure sous la boîte. Nous pensons que c'est l'autre moitié. Il y a peut-être des mots au dos."
+  },
+  {
+   "type": "text",
+   "value": "Un murmure parcourt les tiroirs. La main de la mairesse vole vers le petit papier jauni. Entre ses doigts de bois, je vois encore les mots « aller simple »."
+  },
+  {
+   "type": "text",
+   "value": "— C'est ma seule preuve de voyage, dit-elle."
+  },
+  {
+   "type": "text",
+   "value": "— Nous ne voulons pas vous le prendre. Vous n'êtes même pas obligée de nous le montrer. Vous pouvez le retourner seule."
+  },
+  {
+   "type": "text",
+   "value": "— Non."
+  },
+  {
+   "type": "text",
+   "value": "Elle l'a dit sans élever la voix, mais tout le monde l'entend."
+  },
+  {
+   "type": "text",
+   "value": "— S'il n'y a rien derrière, vous aurez fait espérer trois mille personnes pour un bout de papier. S'il y a quelque chose…"
+  },
+  {
+   "type": "text",
+   "value": "Elle s'arrête. Sa main se referme davantage."
+  },
+  {
+   "type": "text",
+   "value": "— On me l'a épinglé le soir où l'on m'a laissée. C'est tout ce qui me reste de ceux à qui j'appartenais. Je ne le détacherai pas. Même pour une belle histoire."
+  },
+  {
+   "type": "text",
+   "value": "Je vois trois de mes badges s'approcher du bord de leur tiroir. Je leur fais non de la tête. Il suffirait d'un geste pour prendre ce ticket. Mais il est à elle. Si je le lui arrachais, ma promesse ne vaudrait déjà plus rien."
+  },
+  {
+   "type": "text",
+   "value": "Capitaine Moufle l'a compris aussi. Elle quitte sa place à côté de la boîte et s'interpose entre la salle et la mairesse."
+  },
+  {
+   "type": "text",
+   "value": "— Personne n'approche, ordonne-t-elle. Ce ticket n'a pas été réclamé, et sa propriétaire a dit non !"
+  },
+  {
+   "type": "text",
+   "value": "— Merci, capitaine, murmure la mairesse."
+  },
+  {
+   "type": "text",
+   "value": "Elle descend de l'estrade. La plume de son chapeau tremble à chacun de ses pas. Dans les gradins, le sablier se retourne tout seul."
+  },
+  {
+   "type": "text",
+   "value": "— Madame ! crie la passoire. Et le vote ? On ne peut pas voter sur votre loi sans vous !"
+  },
+  {
+   "type": "text",
+   "value": "— Faites-le à dix-huit heures."
+  },
+  {
+   "type": "text",
+   "value": "— Adopté ! Enfin, je crois !"
+  },
+  {
+   "type": "text",
+   "value": "Oscar pâlit. Il doit déjà calculer les six heures qu'il nous restera. Moi, je ne pense plus aux heures. J'ai vu des gens partir de mon bureau comme cela, très droits. Leur objet n'était pas sur l'étagère. Ils disaient « tant pis, ce n'est rien ». Ce n'était jamais rien."
+  },
+  {
+   "type": "text",
+   "value": "— Attendez, dis-je. Ceux qui vous ont laissée, vous les avez cherchés ?"
+  },
+  {
+   "type": "text",
+   "value": "Elle s'arrête devant la grande fermeture éclair de la sortie. Pendant quelques secondes, je crois qu'elle ne répondra pas. Puis elle se retourne. Son visage de bois est toujours aussi lisse. Sa voix, elle, ne l'est plus."
+  },
+  {
+   "type": "text",
+   "value": "— Ils avaient promis de revenir. J'ai attendu trente ans. Pas une seule lettre."
+  }
+ ]
+}

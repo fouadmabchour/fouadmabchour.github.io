@@ -393,7 +393,26 @@
    "chapterCount": 30,
    "coverVersion": "b7f164beb3",
    "featured": false
+  },
+  {
+   "id": "dazy-et-le-royaume-perdu",
+   "publishedAt": "2026-11-30T21:39:56Z",
+   "order": 20,
+   "title": "Dazy et le royaume perdu",
+   "author": "FouLaude",
+   "cover": "books/dazy-et-le-royaume-perdu/cover.webp",
+   "summary": "Dazy, 24 ans, travaille au bureau des objets trouvés d'une gare. Elle retrouve les affaires de tout le monde, sauf les siennes. Un soir, affamée, elle ouvre une vieille boîte et croque un biscuit. Mauvaise idée. Un roi en pantoufles surgit : elle vient de manger le toit de sa mairie. Son royaume et ses 3 012 habitants tiennent dans cette boîte, qu'il a oubliée dans un train. Dessous, une date : « À consommer avant dimanche ». Puis la boîte roule derrière la dernière étagère et disparaît dans l'Entre-Deux, le pays des objets perdus. Dazy a sept jours pour la retrouver, avec un roi très distrait, un contrôleur obsédé par les horaires et un parapluie chevalier qui a peur de la pluie. Mais là-bas, une mairesse refuse que quoi que ce soit rentre chez soi. Comment sauver un royaume quand on perd même ses clés ?",
+   "categories": [
+    "comedie",
+    "fantasy"
+   ],
+   "tags": [],
+   "status": "completed",
+   "updatedAt": "2026-11-30T21:39:56Z",
+   "chapterCount": 30,
+   "coverVersion": "807c4b1ad9",
+   "featured": false
   }
  ],
- "updatedAt": "2026-11-30T19:00:16Z"
+ "updatedAt": "2026-11-30T21:39:56Z"
 }

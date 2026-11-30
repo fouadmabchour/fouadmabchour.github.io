@@ -1,0 +1,370 @@
+{
+ "number": 11,
+ "title": "La mer de clés",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "J'ai perdu assez de clés dans ma vie pour remplir un seau. Ce jeudi matin, debout sur une plage grise à côté d'Oscar, je découvre ce que donne le seau quand tout le monde s'y met."
+  },
+  {
+   "type": "text",
+   "value": "Des clés, jusqu'à l'horizon. Des petites, des rouillées, des dorées, qui glissent les unes sur les autres en longues vagues. Chaque rouleau s'écrase sur le sable avec un bruit de concierge qui court. Entre deux vagues, un peu d'eau salée brille tout au fond."
+  },
+  {
+   "type": "text",
+   "value": "Sur l'autre rive, la Réserve n'est qu'un point sombre. Dans ma longue-vue, ses portes blindées sont toujours fermées."
+  },
+  {
+   "type": "text",
+   "value": "— Et dire qu'à force de chercher les miennes, j'ai habité trois jours sur mon paillasson, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— La mienne est unique au monde, déclare Gustave. La clé royale ! Elle m'attend au palais, sur ma commode. Ou sous quelque chose, sur ma commode. En tout cas, il y a une commode."
+  },
+  {
+   "type": "text",
+   "value": "Il repart vers le ponton en boitillant et en maudissant son éternel caillou."
+  },
+  {
+   "type": "text",
+   "value": "Au bout du ponton flotte un piano à queue, couché sur le dos. Ses trois pieds dressés vers le ciel lui servent de mâts. Un grand panneau de bois verni forme le pont, et son clavier, monté sur une charnière, a été rabattu du bon côté."
+  },
+  {
+   "type": "text",
+   "value": "— Un pliage sur mesure, annonce une belle voix grave. J'assure la traversée depuis vingt-deux ans. Qui d'entre vous joue ?"
+  },
+  {
+   "type": "text",
+   "value": "— Moi, répond Oscar. J'ai pris onze ans de leçons. Je ne faisais presque plus de fautes."
+  },
+  {
+   "type": "text",
+   "value": "— Quel dommage, soupire le piano. Et vous, Majesté ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je joue divinement ! J'ai appris seul, en une après-midi."
+  },
+  {
+   "type": "text",
+   "value": "— Parfait. Vous serez notre moteur."
+  },
+  {
+   "type": "text",
+   "value": "Avant de nous laisser monter, il nous fait enfiler à chacun une grosse bouée orange. Capitaine Moufle, debout sur mon épaule, vérifie les attaches une par une. Quand vient son tour, il ne reste plus qu'un rond de serviette. Elle l'enfile sans un mot. Son minuscule képi bleu dépasse à peine."
+  },
+  {
+   "type": "text",
+   "value": "— Le premier qui rit recommence sa déclaration de bagages, prévient-elle."
+  },
+  {
+   "type": "text",
+   "value": "Je me mords les joues si fort que j'en ai mal aux oreilles."
+  },
+  {
+   "type": "text",
+   "value": "Sir Pépin, dans la main du roi, inspecte le pont du bout de la pointe."
+  },
+  {
+   "type": "text",
+   "value": "— Jadis, j'ai franchi des océans autrement plus féroces. J'ai vaincu des tempêtes. Elles en parlent encore."
+  },
+  {
+   "type": "text",
+   "value": "— Alors vous nous protégerez, dit Gustave en s'installant au clavier."
+  },
+  {
+   "type": "text",
+   "value": "— C'est-à-dire que je suis surtout redoutable par temps sec."
+  },
+  {
+   "type": "text",
+   "value": "Oscar détache la corde. Gustave lève les mains, ferme les yeux et plaque son premier accord. On dirait une armoire pleine de casseroles qui descend un escalier."
+  },
+  {
+   "type": "text",
+   "value": "Le piano sursaute de toute sa longueur. Nous faisons un bond de dix mètres en avant."
+  },
+  {
+   "type": "text",
+   "value": "— Magnifique ! crie Gustave."
+  },
+  {
+   "type": "text",
+   "value": "— C'était un do ? demande le piano d'une voix étranglée."
+  },
+  {
+   "type": "text",
+   "value": "— C'était l'ensemble des do."
+  },
+  {
+   "type": "text",
+   "value": "— Je comprends mieux la douleur."
+  },
+  {
+   "type": "text",
+   "value": "Deuxième accord, deuxième bond. Je me retrouve assise. Voilà donc le secret : chaque fausse note vexe le piano, et il fuit droit devant. Comme le musicien est sur son dos, ils fuient ensemble."
+  },
+  {
+   "type": "text",
+   "value": "— On peut essayer quelque chose ? demande Oscar. Pour comprendre le mécanisme."
+  },
+  {
+   "type": "text",
+   "value": "Il s'assoit au bord du clavier et joue une petite valse, très propre, très douce. J'ignorais que ses doigts savaient faire autre chose que des tableaux d'horaires. Je le regarde peut-être un peu trop longtemps."
+  },
+  {
+   "type": "text",
+   "value": "Le piano s'arrête net au milieu de la mer. Il sanglote."
+  },
+  {
+   "type": "text",
+   "value": "— Encore, dit-il. Je vous en prie, encore. Nous n'irons nulle part, mais je serai si heureux."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis désolé, répond Oscar en retirant ses mains. Nous devons sauver 3 012 personnes avant dimanche minuit."
+  },
+  {
+   "type": "text",
+   "value": "— Je comprends. Rendez-moi le coupable. Pardon, le roi."
+  },
+  {
+   "type": "text",
+   "value": "Gustave, qui n'a entendu que le mot « roi », retourne à sa place avec un sourire modeste. Il enchaîne une marche royale, une berceuse et un morceau de sa composition : *Mon portrait en majeur*. Nous filons. Les clés sifflent le long de la coque. Mes cheveux me fouettent la figure et j'avale autant de vent que de rires."
+  },
+  {
+   "type": "text",
+   "value": "— Il avance encore plus vite dans les refrains ! crié-je."
+  },
+  {
+   "type": "text",
+   "value": "— Parce qu'il les reconnaît et qu'il redoute la suite, répond Oscar."
+  },
+  {
+   "type": "text",
+   "value": "Vers onze heures et demie, selon la grosse horloge de la Réserve que je surveille dans ma longue-vue, Gustave termine son sixième rappel. Personne ne lui en avait demandé un seul. Le piano s'immobilise."
+  },
+  {
+   "type": "text",
+   "value": "— Trêve artistique, déclare-t-il. Quarante minutes. C'est dans mon contrat. Il faut que mes cordes oublient."
+  },
+  {
+   "type": "text",
+   "value": "— Quarante minutes ? répète Oscar. À l'arrêt ?"
+  },
+  {
+   "type": "text",
+   "value": "— Il y a des rames sous le tabouret. Mais ne chantez pas."
+  },
+  {
+   "type": "text",
+   "value": "Les rames sont deux vieux skis en bois. Oscar prend celui de gauche, moi celui de droite. Il s'assoit bien droit, remonte ses lunettes et pose la main sur la poche de sa veste. Elle est vide. Sa montre est restée au péage, parce qu'il l'a choisi. Il retire sa main un peu vite."
+  },
+  {
+   "type": "text",
+   "value": "— Elle te manque ? dis-je tout bas."
+  },
+  {
+   "type": "text",
+   "value": "— Toutes les six secondes. Enfin, je suppose. Je ne peux plus vérifier."
+  },
+  {
+   "type": "text",
+   "value": "J'ai envie de toucher son bras. À la place, je lui tends son ski. Dans le genre romantique, on peut mieux faire."
+  },
+  {
+   "type": "text",
+   "value": "— Très bien, dit-il. Nous rameons à « un » et nous nous relevons à « deux ». Un, deux. Un, deux. Prête ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je suis née prête !"
+  },
+  {
+   "type": "text",
+   "value": "Je pars à « prête ». Le piano tourne sur lui-même comme une toupie."
+  },
+  {
+   "type": "text",
+   "value": "— À « un », Dazy."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as dit « prête » avant. Mon ski a cru que c'était pour lui."
+  },
+  {
+   "type": "text",
+   "value": "Nous recommençons. Cette fois, je pars à « un », mais j'ai fini avant qu'il arrive à « deux ». Nouveau tour complet. À l'arrière, Gustave salue la même vague pour la quatrième fois."
+  },
+  {
+   "type": "text",
+   "value": "— Que de paysages ! dit-il."
+  },
+  {
+   "type": "text",
+   "value": "— C'est toujours le même, Majesté, grogne Sir Pépin. Je commence à connaître cette clé de cadenas. Elle nous trouve ridicules."
+  },
+  {
+   "type": "text",
+   "value": "Capitaine Moufle sort un carnet de la taille d'un timbre."
+  },
+  {
+   "type": "text",
+   "value": "— Trois tours sur place sans permis de manège. Je note."
+  },
+  {
+   "type": "text",
+   "value": "— Attendez, on apprend ! proteste Oscar."
+  },
+  {
+   "type": "text",
+   "value": "Il a les joues rouges. Une mèche noire lui tombe sur le front, et pour une fois il ne la remet pas en place. Je pose mon ski sur mes genoux."
+  },
+  {
+   "type": "text",
+   "value": "— Arrête de compter, dis-je. Parle-moi."
+  },
+  {
+   "type": "text",
+   "value": "— De quoi ?"
+  },
+  {
+   "type": "text",
+   "value": "— De quelque chose qui t'énerve."
+  },
+  {
+   "type": "text",
+   "value": "Il n'a pas besoin de chercher."
+  },
+  {
+   "type": "text",
+   "value": "— Les gens qui se placent devant les portes du train et empêchent les autres de descendre."
+  },
+  {
+   "type": "text",
+   "value": "Il donne un grand coup de rame sur « descendre ». J'en donne un en même temps, pour lui montrer que je compatis."
+  },
+  {
+   "type": "text",
+   "value": "— Les biscottes qui se cassent sous le beurre, dis-je en ramant."
+  },
+  {
+   "type": "text",
+   "value": "— Les files d'attente en forme de triangle !"
+  },
+  {
+   "type": "text",
+   "value": "— Les clés qui ressemblent à d'autres clés !"
+  },
+  {
+   "type": "text",
+   "value": "— Les réunions qu'on fait pour préparer une réunion !"
+  },
+  {
+   "type": "text",
+   "value": "À chaque plainte, nos deux skis plongent ensemble. Le piano glisse tout droit. Je ne regarde plus ma rame, je regarde Oscar prendre son souffle. Son épaule avance, la mienne aussi. Au bout d'un moment, nous n'avons plus rien à reprocher au monde. Nous ramons quand même, et le rythme tient."
+  },
+  {
+   "type": "text",
+   "value": "— Tu vois, dis-je, on sait faire."
+  },
+  {
+   "type": "text",
+   "value": "— Nous avons seulement tourné quatorze fois avant."
+  },
+  {
+   "type": "text",
+   "value": "— Tu avais arrêté de compter !"
+  },
+  {
+   "type": "text",
+   "value": "— Je n'ai pas compté. Capitaine Moufle me l'a dit."
+  },
+  {
+   "type": "text",
+   "value": "Un rire lui échappe, un vrai, qui lui plisse le nez derrière ses lunettes. Je rate un coup. Le piano fait son quinzième tour, et je prétends que c'était une vague."
+  },
+  {
+   "type": "text",
+   "value": "Nous nous arrêtons pour souffler. La mer, plus calme, découvre par endroits son petit fond d'eau. Sur le rebord du pont, les embruns ont laissé une croûte blanche qui scintille. J'approche un doigt, puis je le retire aussitôt et le cache derrière mon dos."
+  },
+  {
+   "type": "text",
+   "value": "— C'est du sel ? demandé-je. Je ne touche à rien, je demande. J'ai changé. J'ai mangé un toit lundi, depuis je pose des questions."
+  },
+  {
+   "type": "text",
+   "value": "— Du sel, oui, dit le piano. Il reste quand les clés ont fini de chercher leurs serrures. Chacun de nous y tient beaucoup. Ouvrez mon petit compartiment à partitions, je vous prie."
+  },
+  {
+   "type": "text",
+   "value": "J'y trouve un sachet de toile blanche, déjà plein, fermé par un ruban bleu. Il tient dans le creux de ma main. Je cherche mon porte-monnaie, me rappelle que je l'ai perdu en février et rougis."
+  },
+  {
+   "type": "text",
+   "value": "— Je n'ai pas de quoi vous payer."
+  },
+  {
+   "type": "text",
+   "value": "— Et je ne le vends pas. Un passeur a le droit d'en faire cadeau une fois par an, au nom de tout l'Entre-Deux. Depuis vingt-deux ans, je n'avais trouvé personne."
+  },
+  {
+   "type": "text",
+   "value": "— Pourquoi nous ?"
+  },
+  {
+   "type": "text",
+   "value": "Le piano fait vibrer une corde, très doucement."
+  },
+  {
+   "type": "text",
+   "value": "— On me demande toujours si je vais vite. Votre ami m'a joué une valse. Le roi m'a joué tout le reste, et je sens qu'il m'aime malgré le résultat. Quant à vous, mademoiselle, vous avez retiré votre doigt. Alors, au nom de l'Entre-Deux, je vous l'offre."
+  },
+  {
+   "type": "text",
+   "value": "Capitaine Moufle retire son képi, comme hier à l'entrepôt."
+  },
+  {
+   "type": "text",
+   "value": "— Cadeau officiel, constate-t-elle. Aucune taxe. C'est affreusement simple."
+  },
+  {
+   "type": "text",
+   "value": "— Merci, dis-je au piano. J'en prendrai soin. Et je sais ce que vaut ma parole quand il s'agit d'un petit objet, alors je vais faire un nœud."
+  },
+  {
+   "type": "text",
+   "value": "J'attache le ruban à l'anneau intérieur de ma sacoche, juste à côté de la longue-vue de mamie Rose. Oscar vérifie le nœud. Je vérifie qu'il vérifie. Je mettrai ce sel sur un œuf dur, le jour où tout ira bien. À cette idée, mon ventre gronde."
+  },
+  {
+   "type": "text",
+   "value": "— La trêve est finie, annonce le piano avec courage. Majesté, si vous voulez bien. Pas la berceuse."
+  },
+  {
+   "type": "text",
+   "value": "Gustave fait craquer ses doigts. La Réserve a grandi : j'en distingue déjà les murs de métal, les portes et le petit port. Encore quelques heures de massacre musical et nous y serons."
+  },
+  {
+   "type": "text",
+   "value": "Il frappe son premier accord. Au même moment, un autre grondement lui répond."
+  },
+  {
+   "type": "text",
+   "value": "— Qui joue avec moi ? demande-t-il, ravi."
+  },
+  {
+   "type": "text",
+   "value": "Personne ne joue. Derrière la Réserve, une masse de nuages monte et avale le soleil. La mer perd ses reflets. Les clés commencent à s'entrechoquer, plus vite, plus fort."
+  },
+  {
+   "type": "text",
+   "value": "Dans la main du roi, Sir Pépin tremble si fort que ses baleines cliquettent. Il n'a plus rien d'un vainqueur d'océans."
+  },
+  {
+   "type": "text",
+   "value": "— Pas la pluie, murmure-t-il. Tout, mais pas la pluie."
+  }
+ ]
+}
