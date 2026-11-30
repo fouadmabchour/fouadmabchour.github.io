@@ -375,7 +375,25 @@
    "chapterCount": 30,
    "coverVersion": "e1f4cdf4c4",
    "featured": false
+  },
+  {
+   "id": "la-fenetre-d-en-face",
+   "publishedAt": "2026-11-30T17:56:45Z",
+   "order": 19,
+   "title": "La fenêtre d'en face",
+   "author": "FouLaude",
+   "cover": "books/la-fenetre-d-en-face/cover.webp",
+   "summary": "Alma, 25 ans, crée des décors de théâtre en papier. Un soir d'orage, toute la rue est plongée dans le noir. À sa fenêtre du quatrième étage, elle improvise un petit spectacle d'ombres pour ses voisins. En face, une ombre lui répond. C'est celle de Raphaël, 28 ans, qui vient d'emménager. Soir après soir, ils inventent une histoire à deux, d'une fenêtre à l'autre. Un rideau fermé veut dire « pas ce soir ». Un rideau ouvert, « je suis là ». Puis ils se rencontrent, et leurs soirées ne leur suffisent plus. Mais un immeuble se construit entre eux. Il monte d'un étage chaque semaine. Dans quatre semaines, il cachera leurs fenêtres. Alma se bat avec tout le quartier pour l'arrêter. Elle ignore que Raphaël est l'héritier du promoteur, et que sa signature est sur les plans. Que reste-t-il d'un amour né dans la lumière, quand celui qu'on aime a dessiné le mur ?",
+   "categories": [
+    "romance"
+   ],
+   "tags": [],
+   "status": "ongoing",
+   "updatedAt": "2026-11-30T17:56:45Z",
+   "chapterCount": 0,
+   "coverVersion": "b7f164beb3",
+   "featured": false
   }
  ],
- "updatedAt": "2026-11-30T16:02:03Z"
+ "updatedAt": "2026-11-30T17:56:45Z"
 }
