@@ -23,6 +23,11 @@
    "value": "L'atelier sent le caoutchouc et le thé à la menthe. Une trentaine de vélos attendent, suspendus au plafond. Depuis mon arrivée, nous avons parlé de rayons, de la pluie et d'une cliente qui a baptisé sa selle Geneviève."
   },
   {
+   "type": "image",
+   "src": "images/ch26-1.webp",
+   "caption": "L'atelier, à la nuit tombée"
+  },
+  {
    "type": "text",
    "value": "Le téléphone sonne sur l'établi, entre une clé plate et une boîte de rustines. Mon père s'essuie les mains et lit l'écran."
   },
@@ -187,6 +192,11 @@
    "value": "Il tourne son verre d'un quart de tour."
   },
   {
+   "type": "image",
+   "src": "images/ch26-2.webp",
+   "caption": "Le droit de choisir"
+  },
+  {
    "type": "text",
    "value": "— On n'a pas besoin d'assister à un combat pour prouver qu'on aime quelqu'un. Ni d'encaisser pour lui. J'ai cru protéger Malik en disparaissant. Je l'ai laissé seul. Et toi aussi. Tu as le droit d'aimer ce garçon et de rester loin de cette salle."
   },
@@ -305,6 +315,11 @@
   {
    "type": "text",
    "value": "Il lève les yeux. Son regard traverse les rangées et me trouve. Il ne sourit pas, il ne me demande rien. Il semble seulement surpris, puis ému, et il baisse la tête vers le micro."
+  },
+  {
+   "type": "image",
+   "src": "images/ch26-3.webp",
+   "caption": "Un regard dans la salle"
   },
   {
    "type": "text",

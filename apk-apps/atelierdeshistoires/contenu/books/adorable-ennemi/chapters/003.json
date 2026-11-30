@@ -31,6 +31,11 @@
    "value": "Je range une pile de fiches déjà rangée. Il m'observe avec une attention gênante."
   },
   {
+   "type": "image",
+   "src": "images/ch03-1.webp",
+   "caption": "Un mètre de bois verni"
+  },
+  {
    "type": "text",
    "value": "— Je ne me venge pas avec la santé des gens, dis-je. Expliquez-moi ce qui vous amène, sans me faire de démonstration. Vous gardez votre blouson et vous restez assis."
   },
@@ -145,6 +150,11 @@
   {
    "type": "text",
    "value": "Il reste planté devant la vitre. Dans la cour obscure, l'enseigne au phare répand un rond de lumière sur les pavés. Je garde les yeux sur lui pour ne pas la regarder."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-2.webp",
+   "caption": "La lumière du phare"
   },
   {
    "type": "text",
@@ -309,6 +319,11 @@
   {
    "type": "text",
    "value": "J'écris les phrases en deux exemplaires. Aucun mot sur son épaule, aucun détail médical : deux noms, des dates, le mot « consignes » et nos deux engagements. Il exige d'ajouter « sans fanfare ». J'exige « sans mauvaise foi ». Nous barrons les deux, faute de pouvoir les tenir. Je détache le mois de mars du calendrier de la boulangerie et je lui tends la brioche triste."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-3.webp",
+   "caption": "En deux exemplaires"
   },
   {
    "type": "text",

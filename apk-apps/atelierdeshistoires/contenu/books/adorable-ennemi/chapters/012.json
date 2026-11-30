@@ -39,6 +39,11 @@
    "value": "Il s'est arrêté. Il pose la main gauche sur une borne, sans doute pour ne pas tomber à l'eau."
   },
   {
+   "type": "image",
+   "src": "images/ch12-1.webp",
+   "caption": "Chacun de son côté"
+  },
+  {
    "type": "text",
    "value": "— Tu me plais aussi, dit-il. Depuis un moment. Je ne t'ai rien dit parce que tu essayais de me soigner correctement, et que moi, j'essayais d'être correct tout court. C'est épuisant, d'ailleurs. Je ne sais pas comment tu fais toute l'année."
   },
@@ -109,6 +114,11 @@
   {
    "type": "text",
    "value": "Dans la cuisine, Sacha ouvre le four. Un nuage en sort. Le gratin est noir dessus, blanc sur les côtés et, quand il y plante une cuillère, tout à fait cru au milieu. Je me penche, intéressée malgré moi."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-2.webp",
+   "caption": "Le gratin a pris la parole"
   },
   {
    "type": "text",
@@ -265,6 +275,11 @@
   {
    "type": "text",
    "value": "— L'ordre des mots a été longuement étudié."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-3.webp",
+   "caption": "Il manquait un adjectif"
   },
   {
    "type": "text",

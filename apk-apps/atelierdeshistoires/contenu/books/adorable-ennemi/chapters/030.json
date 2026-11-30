@@ -43,6 +43,11 @@
    "value": "— Colin a envoyé une bouture, annonce Malik. Un camélia blanc. Je l'ai mis à l'ombre."
   },
   {
+   "type": "image",
+   "src": "images/ch30-1.webp",
+   "caption": "Une bouture à l'ombre"
+  },
+  {
    "type": "text",
    "value": "Bernard Colin n'a plus aucun rôle dans la boxe. Il écrit à mon père de temps en temps, et ils parlent surtout de terre et de pluie."
   },
@@ -93,6 +98,11 @@
   {
    "type": "text",
    "value": "Ma gorge se serre un instant, et l'air revient. Je garde les yeux ouverts."
+  },
+  {
+   "type": "image",
+   "src": "images/ch30-2.webp",
+   "caption": "Les yeux ouverts"
   },
   {
    "type": "text",
@@ -165,6 +175,11 @@
   {
    "type": "text",
    "value": "Sacha arrive par l'allée, les cheveux mouillés, son vieux sweat gris sous le bomber. Il a vingt-huit ans, une démarche épuisée et un sourire énorme. Il se laisse tomber sur la chaise voisine."
+  },
+  {
+   "type": "image",
+   "src": "images/ch30-3.webp",
+   "caption": "Quand la salle s'est vidée"
   },
   {
    "type": "text",

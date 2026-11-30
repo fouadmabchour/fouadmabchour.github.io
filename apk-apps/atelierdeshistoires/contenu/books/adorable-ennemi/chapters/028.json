@@ -23,6 +23,11 @@
    "value": "La salle de réunion de la Ligue des Rivages ne ressemble pas à un tribunal. Une longue table claire, des gobelets en carton, une plante verte qui aurait besoin d'un rendez-vous. Dans un coin, un distributeur de sucre en panne."
   },
   {
+   "type": "image",
+   "src": "images/ch28-1.webp",
+   "caption": "Neuf heures moins cinq"
+  },
+  {
    "type": "text",
    "value": "Solène Marchal nous accueille debout. La présidente de séance a cinquante ans, un carnet ouvert et un stylo sans capuchon. Elle serre la main de tout le monde avec la même attention, Victor compris."
   },
@@ -109,6 +114,11 @@
   {
    "type": "text",
    "value": "Sa voix se casse. Personne ne le presse. Mme Marchal pose son stylo pour le laisser respirer."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-2.webp",
+   "caption": "Le temps de respirer"
   },
   {
    "type": "text",
@@ -205,6 +215,11 @@
   {
    "type": "text",
    "value": "Quatre secondes, cinq peut-être. Il n'ajoute rien. Les mots que j'ai attendus pendant toutes mes études, tous nos Noëls trop polis et tous nos appels sur la météo sont enfin posés au milieu de la table. Je me mords la lèvre. Les larmes coulent quand même, et je les laisse faire. À ma droite, Malik respire fort par le nez."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-3.webp",
+   "caption": "La parole de Paul"
   },
   {
    "type": "text",

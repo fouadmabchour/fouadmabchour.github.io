@@ -43,6 +43,11 @@
    "value": "En bas, une ampoule grésille et nous révèle le royaume de Firmin Bonnet. Des étagères courent le long des murs jusqu'au plafond. Tout est étiqueté à l'encre violette. Il y a là des dizaines de gants desséchés, suspendus par paires. Un carton annonce « Gants gauches célibataires ». Un autre contient des « Clés dont on ignore la porte »."
   },
   {
+   "type": "image",
+   "src": "images/ch18-1.webp",
+   "caption": "Le royaume de Firmin"
+  },
+  {
    "type": "text",
    "value": "— Tu ne jettes vraiment jamais rien, souffle Sacha."
   },
@@ -109,6 +114,11 @@
   {
    "type": "text",
    "value": "Sacha hoche la tête. Il connaît cette peur, je le vois à la manière dont il fixe le sol. Puis il pose la main gauche sur l'épaule du vieil homme."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-2.webp",
+   "caption": "Sans Firmin"
   },
   {
    "type": "text",
@@ -217,6 +227,11 @@
   {
    "type": "text",
    "value": "Agnès habite à dix minutes du cabinet. Elle nous ouvre en robe de chambre, ses lunettes rouges sur le front, un feutre coincé dans son plâtre. Elle examine nos trois mines poussiéreuses."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-3.webp",
+   "caption": "Visite tardive"
   },
   {
    "type": "text",

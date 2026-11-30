@@ -71,6 +71,11 @@
    "value": "— Les gens qui s'en vont ont toujours une raison très propre, dit-il. En 2021, le courrier pour fermer le club tenait sur une page. Pas une rature."
   },
   {
+   "type": "image",
+   "src": "images/ch11-1.webp",
+   "caption": "Une raison très propre"
+  },
+  {
    "type": "text",
    "value": "Cela me touche à un endroit précis. J'ai envie de lui jurer que je ne pars pas, que je suis à trois mètres, que je n'ai jamais eu aussi peu envie de partir. Je serre le bord du bureau."
   },
@@ -145,6 +150,11 @@
   {
    "type": "text",
    "value": "— Jamais. Mais il fallait une troisième couleur."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-2.webp",
+   "caption": "Le sérieux des trois couleurs"
   },
   {
    "type": "text",
@@ -325,6 +335,11 @@
   {
    "type": "text",
    "value": "Je ne m'en prive pas. Il sourit aussi, mais reste à sa place. Il n'y a plus ni bureau ni comptoir entre nous. Juste une flaque, en forme de poire, qu'aucun de nous deux ne contourne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-3.webp",
+   "caption": "Il ne reste qu'une flaque"
   },
   {
    "type": "text",

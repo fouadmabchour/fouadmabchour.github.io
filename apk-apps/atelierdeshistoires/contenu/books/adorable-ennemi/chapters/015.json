@@ -63,6 +63,11 @@
    "value": "Je ris, et mon estomac se dénoue un peu. Sacha m'a proposé de venir jeudi, quand je lui ai dit où j'allais. Il a tout de suite ajouté qu'il resterait à la gare. « C'est ton père. Je peux être à côté sans être au milieu. »"
   },
   {
+   "type": "image",
+   "src": "images/ch15-1.webp",
+   "caption": "Face à face"
+  },
+  {
    "type": "text",
    "value": "À Saint-Aubrac, la gare compte un quai, une pendule et un banc. La pluie s'est arrêtée. Sacha s'installe avec le reste des sandwichs, qu'un pigeon inspecte de loin."
   },
@@ -85,6 +90,11 @@
   {
    "type": "text",
    "value": "L'atelier de mon père se trouve au bout de la rue principale, dans une ancienne forge. Des roues pendent à la façade. Je l'ai prévenu de ma visite par un message de huit mots, et il a répondu « Bien. Attention, la rue glisse. » C'est ainsi que nous nous parlons depuis six ans : la pluie, les tomates, la route."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-2.webp",
+   "caption": "L'ancienne forge"
   },
   {
    "type": "text",
@@ -253,6 +263,11 @@
   {
    "type": "text",
    "value": "Je me recule assez pour voir son visage."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-3.webp",
+   "caption": "Six ans de silence"
   },
   {
    "type": "text",

@@ -63,6 +63,11 @@
    "value": "Je cherche le petit pot. Une tige brune, droite comme un soldat, est attachée à une baguette. L'air entre un peu plus bas."
   },
   {
+   "type": "image",
+   "src": "images/ch08-1.webp",
+   "caption": "Patience"
+  },
+  {
    "type": "text",
    "value": "— Il l'a appelé comment ? demandé-je."
   },
@@ -93,6 +98,11 @@
   {
    "type": "text",
    "value": "Il se redresse avec une grimace théâtrale et montre l'autre extrémité du banc. J'acquiesce. Il s'assoit tout au bord, une place vide entre nous."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-2.webp",
+   "caption": "Une place vide entre nous"
   },
   {
    "type": "text",
@@ -337,6 +347,11 @@
   {
    "type": "text",
    "value": "À dix-sept heures vingt, mon dernier patient parti, j'en ai toujours envie. Nous longeons les quais jusqu'au petit port. L'école de voile est une cabane bleue, au bout d'un ponton où les mâts tintent dans le vent. Le son est léger, irrégulier, et ma gorge reste ouverte. J'ai la photo contre moi, dans mon carnet. Sacha ralentit pour marcher à mon pas et ne fait aucun commentaire."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-3.webp",
+   "caption": "Au bout du ponton"
   },
   {
    "type": "text",

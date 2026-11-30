@@ -7,6 +7,11 @@
    "value": "J'ai acheté deux éclairs au café et j'attends Sacha dans la cour, le carton sur les genoux. L'un est au chocolat, l'autre à la vanille, parce que je ne sais pas si nous avons quelque chose à fêter."
   },
   {
+   "type": "image",
+   "src": "images/ch22-1.webp",
+   "caption": "Chocolat et vanille"
+  },
+  {
    "type": "text",
    "value": "Il est vingt heures passées, ce mercredi soir, et mes deux messages sont restés sans réponse. J'ai rangé trois fois mon studio. J'ai relu ma copie du pari, puis la convocation de la Ligue. J'ai surtout évité de frapper à la porte de Yann pour lui demander ce que je n'ai pas le droit de savoir."
   },
@@ -167,6 +172,11 @@
    "value": "Il ferme les yeux. J'ai l'impression de parler à travers notre mur."
   },
   {
+   "type": "image",
+   "src": "images/ch22-2.webp",
+   "caption": "Chacun à un bout du banc"
+  },
+  {
    "type": "text",
    "value": "Il fouille encore dans sa poche et en sort un rectangle aux bords usés. C'est son exemplaire du pari. Nos deux signatures sont là, la mienne bien droite, la sienne pareille à un sismographe."
   },
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Dans mon studio, je m'assieds par terre, le dos contre le lit. De l'autre côté du mur, il n'y a ni coups dans le sac ni musique. Je tends quand même l'oreille."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-3.webp",
+   "caption": "De l'autre côté du mur"
   },
   {
    "type": "text",

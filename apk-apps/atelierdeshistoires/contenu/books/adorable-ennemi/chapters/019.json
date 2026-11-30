@@ -31,6 +31,11 @@
    "value": "Il ne me dit pas que j'aurais dû trouver plus tôt. Il fait glisser un autre carnet vers moi, du bout du pied. Je feuillette le précédent, puis je prends celui-là. Il a une couverture jaune et un élastique fatigué. À l'intérieur, en lettres majuscules, j'ai écrit : « PRINTEMPS 2021. TOUT COMMENCE. »"
   },
   {
+   "type": "image",
+   "src": "images/ch19-1.webp",
+   "caption": "Le carnet jaune"
+  },
+  {
    "type": "text",
    "value": "J'ai du mal à tourner la page. La fille qui a écrit ces mots croyait que son père serait debout au premier rang de toute sa vie. Dix jours plus tard, elle ne lui répondait presque plus."
   },
@@ -77,6 +82,11 @@
   {
    "type": "text",
    "value": "Je m'essuie les joues dans ma propre chaussette, et je pleure encore longtemps. Je pleure les anniversaires expédiés en deux minutes, les conversations sur la météo, et toutes les fois où j'ai préparé une question pour la ravaler ensuite. Sacha reste à côté de moi. Quand je lui tends la main, il la serre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch19-2.webp",
+   "caption": "Rire et pleurer"
   },
   {
    "type": "text",
@@ -241,6 +251,11 @@
   {
    "type": "text",
    "value": "— Alors ? demande-t-il, le front contre le mien."
+  },
+  {
+   "type": "image",
+   "src": "images/ch19-3.webp",
+   "caption": "Au bout de la jetée"
   },
   {
    "type": "text",

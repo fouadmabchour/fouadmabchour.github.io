@@ -19,6 +19,11 @@
    "value": "Hier, entre deux patients, j'ai également appelé une psychologue. Mme Fabre a une voix calme et un créneau la semaine prochaine. Quand elle m'a demandé ce qui m'amenait, j'ai répondu : « Une cloche. » Elle n'a pas eu l'air surprise. J'ai noté l'heure dans mon carnet, à côté d'un ticket de tram. Depuis, j'y ai collé une plume de goéland, rapportée du bateau dans mes cheveux."
   },
   {
+   "type": "image",
+   "src": "images/ch10-1.webp",
+   "caption": "Souvenir de traversée"
+  },
+  {
    "type": "text",
    "value": "À huit heures pile, pour la séance décalée d'hier, Sacha entre avec son calendrier plié en quatre. Onze cases cochées."
   },
@@ -65,6 +70,11 @@
   {
    "type": "text",
    "value": "C'est idiot. C'est même l'une des plaisanteries les plus mauvaises qu'on m'ait faites dans cette pièce, où j'ai pourtant entendu Yann commenter ses tableaux de suivi. Le rire me prend par surprise. Il monte, il déborde, je dois m'appuyer au bureau et retirer la main de mon clavier. Sacha essaie de tenir, les lèvres pincées, l'élastique solennellement posé sur ses deux paumes. Puis il craque à son tour."
+  },
+  {
+   "type": "image",
+   "src": "images/ch10-2.webp",
+   "caption": "La pire blague du cabinet"
   },
   {
    "type": "text",
@@ -229,6 +239,11 @@
   {
    "type": "text",
    "value": "Elle approuve, puis pousse enfin le paquet de biscuits vers moi. Je l'ouvre. Nous mangeons en silence."
+  },
+  {
+   "type": "image",
+   "src": "images/ch10-3.webp",
+   "caption": "Dire la vérité à voix haute"
   },
   {
    "type": "text",

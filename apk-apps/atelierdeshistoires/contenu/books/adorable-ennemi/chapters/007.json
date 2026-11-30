@@ -23,6 +23,11 @@
    "value": "Elle me prend les serviettes et les pose en pile parfaite sur le comptoir."
   },
   {
+   "type": "image",
+   "src": "images/ch07-1.webp",
+   "caption": "Enlevée en plein rangement"
+  },
+  {
    "type": "text",
    "value": "— Le gymnase d'à côté est fermé depuis hier, panne de chauffage. Et comme un malheur aime la compagnie, la chaudière du club a rendu l'âme ce matin. Mon petit-fils donne donc son cours dans la cour. Huit de mes camarades sont restés au lit. Nous ne sommes plus que cinq, et il me faut une partenaire."
   },
@@ -117,6 +122,11 @@
   {
    "type": "text",
    "value": "Je croyais connaître par cœur son impatience, ses piques et ses ruses. Mais je n'avais jamais vu ce calme."
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-2.webp",
+   "caption": "Le professeur du jeudi"
   },
   {
    "type": "text",
@@ -321,6 +331,11 @@
   {
    "type": "text",
    "value": "La cloche sonne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-3.webp",
+   "caption": "Un seul coup, clair et dur"
   },
   {
    "type": "text",

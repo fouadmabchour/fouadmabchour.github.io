@@ -27,6 +27,11 @@
    "value": "Le tournevis tombe. Mon père tend une main vers son tabouret sans le trouver. Je le lui avance, et il s'assoit lourdement, sa veste verte remontée jusqu'aux oreilles."
   },
   {
+   "type": "image",
+   "src": "images/ch16-1.webp",
+   "caption": "Le poids des mots"
+  },
+  {
    "type": "text",
    "value": "— Il croit que je l'ai sali pendant six ans, murmure-t-il."
   },
@@ -85,6 +90,11 @@
   {
    "type": "text",
    "value": "Nous regardons les vaches pendant quatre arrêts. Le wagon est presque vide. Dehors, les champs mouillés défilent dans une lumière grise. Quand une longue haie finit par cacher le paysage, je me lance. Je répète ce que mon père m'a dit, dans l'ordre, sans rien y ajouter. Je précise qu'il m'a autorisée à le faire. Sacha ne m'interrompt pas. Seul son genou s'arrête de battre la mesure."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-2.webp",
+   "caption": "D'abord, les vaches"
   },
   {
    "type": "text",
@@ -289,6 +299,11 @@
   {
    "type": "text",
    "value": "Personne ne répond. Je rallume. Sur le tapis, une petite clé plate dépasse d'un papier plié en quatre. Une étiquette jaunie y est attachée avec de la ficelle de cuisine. Dehors, une casquette bleue traverse déjà la cour avec toute la discrétion d'un trousseau de deux kilos."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-3.webp",
+   "caption": "Glissée sous la porte"
   },
   {
    "type": "text",

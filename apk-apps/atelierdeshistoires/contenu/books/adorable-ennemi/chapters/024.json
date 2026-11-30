@@ -79,6 +79,11 @@
    "value": "Le petit est un camélia de trente centimètres, entouré de ficelle comme une scène de spectacle. Je le contourne avec respect. Chaque plant porte une étiquette soigneusement calligraphiée. Nous nous asseyons à une table en fer où attendent trois tasses et une théière. Colin verse le thé à côté de la mienne, s'excuse, éponge avec sa manche et s'excuse encore."
   },
   {
+   "type": "image",
+   "src": "images/ch24-1.webp",
+   "caption": "Attention au petit"
+  },
+  {
    "type": "text",
    "value": "Mon père attend qu'il ait fini."
   },
@@ -187,6 +192,11 @@
    "value": "Il reste accroupi, les avant-bras sur les genoux. C'est dans cette position qu'il parlait aux boxeurs assis dans leur coin. Pour une fois, ce souvenir du ring ne me fait pas peur."
   },
   {
+   "type": "image",
+   "src": "images/ch24-2.webp",
+   "caption": "Les mots de Paul"
+  },
+  {
    "type": "text",
    "value": "— Je ne suis pas venu vous demander de vous sacrifier, monsieur Colin. J'ai essayé, et je ne le conseille à personne. Je croyais protéger Malik. Je me trouvais même assez courageux. Seulement, je n'ai jamais demandé à Malik s'il voulait être protégé. Pendant six ans, il a vécu en pensant que je l'avais trahi. Je lui ai pris son entraîneur, et je croyais lui faire un cadeau."
   },
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Son caillou coule sans un seul rebond. Nous éclatons de rire tous les deux. Je lance le mien : trois ricochets. Au dernier, mon téléphone vibre dans ma poche."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-3.webp",
+   "caption": "Concours de ricochets"
   },
   {
    "type": "text",

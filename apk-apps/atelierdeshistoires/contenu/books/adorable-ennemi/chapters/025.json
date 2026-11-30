@@ -103,6 +103,11 @@
    "value": "Je ris malgré moi. Elle me prend le menton entre deux doigts."
   },
   {
+   "type": "image",
+   "src": "images/ch25-1.webp",
+   "caption": "Ce que Rose voit"
+  },
+  {
    "type": "text",
    "value": "— Je suis fière de mon boxeur. Mais quand tu gagnes, je ne regarde jamais l'arbitre qui te lève le bras. Je cherche mon petit-fils derrière. Lui, il a toujours été là. Il n'y a que toi qui ne le vois pas."
   },
@@ -121,6 +126,11 @@
   {
    "type": "text",
    "value": "Je m'arrête au bout de la digue. J'ai passé ma vie à croire qu'en retirant les gants, je ne trouverais rien dessous."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-2.webp",
+   "caption": "Au bout de la digue"
   },
   {
    "type": "text",
@@ -257,6 +267,11 @@
   {
    "type": "text",
    "value": "J'en envoie une copie confidentielle à la Ligue. Je glisse la mienne dans une enveloppe, sur laquelle j'écris : *audience du 10 avril*. Je la remettrai là-bas, à ceux dont c'est le travail. Demain, je parlerai seulement de mon épaule et de mon choix. À Victor, je ne sais pas encore quoi dire. Je ne suis pas prêt à lui pardonner. Je ne suis pas prêt non plus à ne plus l'aimer."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-3.webp",
+   "caption": "L'enveloppe fermée"
   },
   {
    "type": "text",

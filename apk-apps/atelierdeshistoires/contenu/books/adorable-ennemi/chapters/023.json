@@ -59,6 +59,11 @@
    "value": "Il s'assoit dans la salle d'attente, le sachet sur les genoux. Ses yeux sont cernés. Avec sa veste noire trop large et son crâne penché, il a l'air d'un grand-père inquiet. Je crois qu'il l'est. Je crois aussi qu'il s'en sert."
   },
   {
+   "type": "image",
+   "src": "images/ch23-1.webp",
+   "caption": "Une visite à midi"
+  },
+  {
    "type": "text",
    "value": "— Il ne me parle plus, dit-il. Je le connais, pourtant. Il a quelque chose à l'épaule, n'est-ce pas ?"
   },
@@ -215,6 +220,11 @@
    "value": "Elle me glisse dans la main son petit cheval jaune, celui avec lequel elle joue toujours."
   },
   {
+   "type": "image",
+   "src": "images/ch23-2.webp",
+   "caption": "Le petit cheval jaune"
+  },
+  {
    "type": "text",
    "value": "— Sans lui, je ne peux plus jouer. Vous serez obligés de revenir jouer, un jour. Ensemble ou séparément. Moi, je gagnerai dans les deux cas."
   },
@@ -289,6 +299,11 @@
   {
    "type": "text",
    "value": "Je relis deux fois, à la recherche d'une menace cachée entre les lignes. Je n'en trouve pas. J'ajoute mon numéro, je ferme l'enveloppe et marche jusqu'au quartier des jardins. Il fait encore un peu jour. Je ne sonne pas. Je glisse la lettre dans sa boîte et repars aussitôt, sans regarder les fenêtres."
+  },
+  {
+   "type": "image",
+   "src": "images/ch23-3.webp",
+   "caption": "Sans sonner"
   },
   {
    "type": "text",

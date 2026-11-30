@@ -35,6 +35,11 @@
    "value": "Il éclate de rire. J'ai gagné trois secondes. À la boxe, on appelle ça tourner. On ne résout rien, on change d'angle et on respire."
   },
   {
+   "type": "image",
+   "src": "images/ch05-1.webp",
+   "caption": "Trois secondes de gagnées"
+  },
+  {
    "type": "text",
    "value": "— Quatre rounds, c'est beaucoup, dis-je. Aldana aura des gens dans la salle. Tu veux vraiment lui montrer notre travail moins d'un mois avant ?"
   },
@@ -93,6 +98,11 @@
   {
    "type": "text",
    "value": "Elle a soixante-dix-huit ans, un chignon blanc, une robe à fleurs et des baskets orange achetées pour mieux esquiver. Elle me sert une assiette de soupe et sort les petits chevaux. Nous ne jouons pas d'argent, mais son honneur vaut beaucoup plus cher, et elle triche pour le défendre. Son cheval jaune avance de six cases. Le dé affiche un quatre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-2.webp",
+   "caption": "Une adversaire redoutable"
   },
   {
    "type": "text",
@@ -225,6 +235,11 @@
   {
    "type": "text",
    "value": "Firmin n'a pas besoin de plus : il décroche le cadre et le couche sur le banc. C'est un vieux cadre en bois, si lourd qu'il pourrait servir de porte. L'affiche de notre premier gala y est restée coincée depuis l'ouverture du Phare. Firmin soulève les petites pattes de métal l'une après l'autre. Je retire le carton du fond, de la main gauche."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-3.webp",
+   "caption": "Le vieux cadre de l'entrée"
   },
   {
    "type": "text",

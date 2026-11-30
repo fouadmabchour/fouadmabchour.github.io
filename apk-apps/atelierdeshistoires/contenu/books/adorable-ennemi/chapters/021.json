@@ -31,6 +31,11 @@
    "value": "Il a préparé son propre document, avec des colonnes et une légende. Il coche « respecté », le relit, puis me regarde par-dessus sa barbe rousse. Il sourit. Chez Yann, c'est une fanfare."
   },
   {
+   "type": "image",
+   "src": "images/ch21-1.webp",
+   "caption": "La fanfare de Yann"
+  },
+  {
    "type": "text",
    "value": "— Trente sur trente. Tu peux être fier de toi."
   },
@@ -93,6 +98,11 @@
   {
    "type": "text",
    "value": "Le lendemain matin, la Dre Belkacem prend son temps. Elle me fait bouger le bras, compare les deux côtés, étudie les nouvelles images, revient aux anciennes."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-2.webp",
+   "caption": "Le rendez-vous du matin"
   },
   {
    "type": "text",
@@ -225,6 +235,11 @@
   {
    "type": "text",
    "value": "Je n'ouvre ni ses tiroirs ni ses classeurs de comptes. Sur l'étagère, chaque boxeur a sa chemise cartonnée. Je prends celle où mon nom est écrit au feutre : *Kerval, S.* Elle est à moi. Le reste ne me regarde pas."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-3.webp",
+   "caption": "La chemise cartonnée"
   },
   {
    "type": "text",

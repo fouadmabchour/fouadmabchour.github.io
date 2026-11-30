@@ -91,6 +91,11 @@
    "value": "— Je confirme, il m'a appelé au moment où mes pâtes étaient cuites. Pour les pâtes, c'était irrattrapable."
   },
   {
+   "type": "image",
+   "src": "images/ch27-1.webp",
+   "caption": "Une histoire de pâtes"
+  },
+  {
    "type": "text",
    "value": "Nouveau rire. Puis son visage devient sérieux."
   },
@@ -209,6 +214,11 @@
   {
    "type": "text",
    "value": "Les lumières du quai s'allument. Je regarde la première, puis la deuxième. J'ai besoin de quelques secondes pour que ma voix m'obéisse."
+  },
+  {
+   "type": "image",
+   "src": "images/ch27-2.webp",
+   "caption": "Face au port"
   },
   {
    "type": "text",
@@ -341,6 +351,11 @@
   {
    "type": "text",
    "value": "Le couloir du fond est presque éteint. Victor se tient près d'une fenêtre, seul, sa veste noire posée sur l'avant-bras. Sans public, il paraît plus petit. Je ralentis. Il a entendu mes pas, mais il continue de fixer la nuit."
+  },
+  {
+   "type": "image",
+   "src": "images/ch27-3.webp",
+   "caption": "Près de la fenêtre"
   },
   {
    "type": "text",

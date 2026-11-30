@@ -19,6 +19,11 @@
    "value": "— C'est exactement l'effet que je cherchais."
   },
   {
+   "type": "image",
+   "src": "images/ch20-1.webp",
+   "caption": "Prêt pour la mer"
+  },
+  {
    "type": "text",
    "value": "Sa main tremble sur la poignée de son sac. Je passe mon bras sous le sien. Il n'a pas remis les pieds à Port-Clairval depuis six ans. Quand nous approchons du quai des Cordiers, il ralentit, mais je l'emmène par l'autre rive. Une porte à la fois."
   },
@@ -105,6 +110,11 @@
   {
    "type": "text",
    "value": "Sa voix part au-dessus de l'eau. Mon père ne se défend pas. Son visage se creuse, et il laisse la phrase arriver jusqu'à lui."
+  },
+  {
+   "type": "image",
+   "src": "images/ch20-2.webp",
+   "caption": "Face à face sur le ponton"
   },
   {
    "type": "text",
@@ -209,6 +219,11 @@
   {
    "type": "text",
    "value": "La maison de Bernard Colin se trouve tout au bout. Des camélias longent le mur, roses, blancs, rouge sombre, certains si lourds que leurs branches se penchent vers les pavés. Derrière un portail vert, un homme maigre, en tablier, ramasse des pétales tombés."
+  },
+  {
+   "type": "image",
+   "src": "images/ch20-3.webp",
+   "caption": "La maison aux camélias"
   },
   {
    "type": "text",

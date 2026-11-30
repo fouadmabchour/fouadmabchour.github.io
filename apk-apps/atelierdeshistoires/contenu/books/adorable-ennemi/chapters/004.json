@@ -35,6 +35,11 @@
    "value": "— Vos dents vont très bien. C'est votre tendon qui m'inquiète."
   },
   {
+   "type": "image",
+   "src": "images/ch04-1.webp",
+   "caption": "L'avis de la docteure"
+  },
+  {
    "type": "text",
    "value": "Je plaque une main sur ma bouche. Cette femme est formidable."
   },
@@ -109,6 +114,11 @@
   {
    "type": "text",
    "value": "— C'est votre nouveau partenaire d'entraînement."
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-2.webp",
+   "caption": "Le nouveau partenaire"
   },
   {
    "type": "text",
@@ -289,6 +299,11 @@
   {
    "type": "text",
    "value": "— Vous êtes venu jusque dans la cour pour des conseils de chant ?"
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-3.webp",
+   "caption": "Conseils de chant"
   },
   {
    "type": "text",

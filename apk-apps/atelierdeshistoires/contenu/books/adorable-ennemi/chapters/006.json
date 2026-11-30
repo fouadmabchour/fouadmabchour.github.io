@@ -19,6 +19,11 @@
    "value": "Il n'a pas son sourire habituel, celui qui annonce une bêtise trois secondes avant qu'elle sorte. Ses épaules sont remontées, sa mâchoire est serrée, et il garde la main gauche à plat contre son bomber, comme s'il cachait un oiseau dessous."
   },
   {
+   "type": "image",
+   "src": "images/ch06-1.webp",
+   "caption": "En avance"
+  },
+  {
    "type": "text",
    "value": "Je regarde son bras droit par réflexe. Il s'en aperçoit."
   },
@@ -121,6 +126,11 @@
   {
    "type": "text",
    "value": "Il a lâché ça comme on laisse tomber une pièce, sans se baisser pour la ramasser. Je ne la ramasse pas non plus. Je tire seulement le deuxième tabouret vers lui. Il s'assoit à un mètre de moi, les coudes sur les genoux."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-2.webp",
+   "caption": "À un mètre l'un de l'autre"
   },
   {
    "type": "text",
@@ -329,6 +339,11 @@
   {
    "type": "text",
    "value": "Derrière sa voix, une roue de vélo tourne dans le vide, avec son cliquetis régulier."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-3.webp",
+   "caption": "Le cliquetis d'une roue"
   },
   {
    "type": "text",

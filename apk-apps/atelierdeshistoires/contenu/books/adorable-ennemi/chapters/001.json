@@ -47,6 +47,11 @@
    "value": "Je connaissais l'adresse : quai des Cordiers. Je savais que l'ancien club de mon père se trouvait dans le quartier. Je me suis répété qu'il avait fermé, qu'il n'y avait plus que des hangars vides, et qu'une grande fille sait contourner un pâté de maisons. Ce matin, sous la pluie, j'ai d'ailleurs longé le quai la tête baissée, jusqu'à la bonne porte, sans regarder une seule façade."
   },
   {
+   "type": "image",
+   "src": "images/ch01-1.webp",
+   "caption": "Tête baissée, jusqu'à la bonne porte"
+  },
+  {
    "type": "text",
    "value": "Boum. Boum. Silence."
   },
@@ -141,6 +146,11 @@
   {
    "type": "text",
    "value": "Sous la peinture bleue, en bas de la porte, il reste une longue rayure en forme d'éclair. Je la connais. C'est moi qui l'ai faite à neuf ans, avec le guidon d'un vélo trop grand. Mon père avait dit : « Maintenant, au moins, on reconnaîtra notre porte. »"
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-2.webp",
+   "caption": "La rayure en forme d'éclair"
   },
   {
    "type": "text",
@@ -269,6 +279,11 @@
   {
    "type": "text",
    "value": "Nous nous regardons par-dessus le paillasson. C'est agaçant, il a de la repartie. Je croise les bras et je passe en revue ce que je peux lui proposer sans perdre la face : des horaires. Tout se règle avec des horaires."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-3.webp",
+   "caption": "Négociations sur le paillasson"
   },
   {
    "type": "text",

@@ -75,6 +75,11 @@
    "value": "Il serre la mâchoire. Il a des gouttes d'eau dans les cils et l'air de quelqu'un qui s'entraîne depuis des années pour cette discussion, seul, contre un mur."
   },
   {
+   "type": "image",
+   "src": "images/ch02-1.webp",
+   "caption": "Sous l'auvent"
+  },
+  {
    "type": "text",
    "value": "— Il s'est défendu, au moins, devant vous ? demande-t-il. Parce que devant la Ligue, il n'a pas ouvert la bouche."
   },
@@ -141,6 +146,11 @@
   {
    "type": "text",
    "value": "Victor Marsan traverse la cour sans se soucier des flaques et me prend les deux mains. Les siennes sont chaudes. Il a vieilli, il s'est un peu voûté, mais il sent toujours le savon à la menthe. Ma gorge se noue. Après le scandale, quand plus personne ne prononçait notre nom, il a téléphoné. À Noël, à mes examens, le jour de mon diplôme. Pendant six ans, il a été notre seul lien avec l'ancien monde."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-2.webp",
+   "caption": "Une voix d'autrefois"
   },
   {
    "type": "text",
@@ -273,6 +283,11 @@
   {
    "type": "text",
    "value": "À vingt heures passées, je suis encore au comptoir, à classer les fiches du lendemain. Au-dessus, mon studio sent la peinture et la solitude, je ne suis pas pressée. La pluie a cessé. Dans la cour, une porte de métal grince et se referme."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-3.webp",
+   "caption": "Le cabinet après la fermeture"
   },
   {
    "type": "text",
