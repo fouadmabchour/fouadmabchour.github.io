@@ -1,0 +1,302 @@
+{
+ "number": 19,
+ "title": "Les pompes",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Elle s'arrête ! crie Irène dans le téléphone. Vous l'entendez s'arrêter ?"
+  },
+  {
+   "type": "text",
+   "value": "Il est 4 h 10, lundi matin. Je suis en chaussettes devant mon écran, le casque sur une seule oreille. La pulsation ralentit, racle, puis disparaît. Il ne reste que le courant."
+  },
+  {
+   "type": "text",
+   "value": "— Oui. 4 h 10 et douze secondes."
+  },
+  {
+   "type": "text",
+   "value": "— Parfait. Noam ?"
+  },
+  {
+   "type": "text",
+   "value": "— Noté, répond-il sur l'autre ligne."
+  },
+  {
+   "type": "text",
+   "value": "Sa voix est enrouée. Hier soir, après avoir prévenu la capitaine, il est rentré chez lui et il a surveillé les courbes d'Irène jusqu'à maintenant. Aucun de nous n'a dormi. À côté de moi, ma mère tient une tasse de thé qu'elle a préparée pour moi et qu'elle boit elle-même."
+  },
+  {
+   "type": "text",
+   "value": "À 4 h 50, la machine repart. Je donne l'heure. Cinq minutes plus tard, Irène pousse un juron de géologue, où il est question de grès et de la mère du grès."
+  },
+  {
+   "type": "text",
+   "value": "— La fuite accélère. La machine tourne, la fuite accélère. Elle s'arrête, la fuite ralentit. Nous avons sept cycles depuis hier soir, et les sept disent la même chose."
+  },
+  {
+   "type": "text",
+   "value": "— Une coïncidence est possible ? demande Noam."
+  },
+  {
+   "type": "text",
+   "value": "— Avec deux cycles, j'aurais accepté d'en discuter. Avec sept, je mets mes bottes."
+  },
+  {
+   "type": "text",
+   "value": "À 8 heures, nous sommes à la salle des fêtes avec la capitaine Diop et deux ingénieurs envoyés par la préfecture. Je leur fais écouter les sept arrêts. Irène montre ses courbes. Les ingénieurs posent des questions courtes et précises, et l'un d'eux garde pour lui la moitié de son croissant sans qu'elle essaie de la prendre. La situation est grave."
+  },
+  {
+   "type": "text",
+   "value": "— Il nous faut l'origine du bruit, dit la capitaine. Et une preuve dans l'eau elle-même."
+  },
+  {
+   "type": "text",
+   "value": "Noam ouvre son carnet, puis un autre, beaucoup plus abîmé."
+  },
+  {
+   "type": "text",
+   "value": "— Pour l'eau, j'ai peut-être quelque chose. Les Sources Serrel rejettent dans la rivière l'eau qui sert à rincer leurs filtres. Le parc en prend un échantillon tous les mois. C'est l'une de mes tâches les moins passionnantes."
+  },
+  {
+   "type": "text",
+   "value": "Il fait glisser les pages vers Irène. Quatre ans de dates, de lieux, de petites notes bien droites. Elle parcourt les lignes et s'arrête."
+  },
+  {
+   "type": "text",
+   "value": "— « Eau trouble, poudre grise. » « Eau trouble. » « Dépôt plus épais. » Vous avez gardé ces échantillons ?"
+  },
+  {
+   "type": "text",
+   "value": "— Tous étiquetés, dans une armoire. Théo l'appelle mon musée de la boue."
+  },
+  {
+   "type": "text",
+   "value": "— Jeune homme, si vous n'étiez pas si clairement réservé, je vous demanderais en mariage."
+  },
+  {
+   "type": "text",
+   "value": "J'avale mon thé de travers. La capitaine Diop regarde mon visage, celui de Noam, puis la carte, avec la discrétion d'une femme qui vient de classer une information."
+  },
+  {
+   "type": "text",
+   "value": "Théo arrive une demi-heure plus tard, deux caisses de flacons dans les bras. Irène en verse un peu sous son microscope et invite les ingénieurs à regarder. Ce sont des grains de quartz et des morceaux minuscules de la couche qui remplit les fentes du Verrou. Dans les flacons les plus anciens, il y en a une pincée. Dans celui du mois dernier, le fond entier est couvert."
+  },
+  {
+   "type": "text",
+   "value": "— Voilà ce qui tenait les gros rochers ensemble, dit-elle. Le pompage l'aspire depuis des années. Chaque grain emporté agrandit un passage. Chaque passage fait entrer davantage d'eau. La fuite existait peut-être avant eux, mais les pompes l'aggravent. Pour l'arrêt, vous n'avez plus besoin de moi."
+  },
+  {
+   "type": "text",
+   "value": "À 11 heures, nous sommes dans la cour des Sources Serrel, avec l'arrêté de la préfecture. Deux gendarmes attendent près de la grille. La capitaine m'a proposé de rester dehors. Ma mère aussi veut venir, et on l'a prévenue que nous pouvions toutes les deux partir à n'importe quel moment."
+  },
+  {
+   "type": "text",
+   "value": "Ici, le bruit n'a plus besoin de micro. Je le sens sous mes semelles. Adrien descend les marches de son bureau, suivi d'une trentaine d'employés en blouse claire. Il voit Marianne et s'arrête."
+  },
+  {
+   "type": "text",
+   "value": "— Tu es revenue."
+  },
+  {
+   "type": "text",
+   "value": "— Tu aurais pu venir aux fleurs, dit-elle."
+  },
+  {
+   "type": "text",
+   "value": "Il cherche une réponse, mais l'ingénieur lui tend le document. Adrien le lit jusqu'au bout. Il lit même le verso, qui est blanc."
+  },
+  {
+   "type": "text",
+   "value": "— Vous me demandez de tout arrêter ?"
+  },
+  {
+   "type": "text",
+   "value": "— Nous vous l'ordonnons, monsieur. Immédiatement."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai quarante personnes ici. Vous savez ce que représente un mois sans production ? Nadège a racheté la maison de ses parents. Le fils de Bernard commence ses études. Si je perds mes commandes, elles ne reviendront pas. Je veux bien baisser le débit, faire venir mes propres experts, passer la nuit dessus avec vous…"
+  },
+  {
+   "type": "text",
+   "value": "— Adrien, dis-je. Tu pompes sous le Verrou."
+  },
+  {
+   "type": "text",
+   "value": "— Avec une autorisation. Au pied, pas dessous."
+  },
+  {
+   "type": "text",
+   "value": "— Votre dernier forage va plus loin que l'autorisation, répond l'ingénieur. Ce matin, votre responsable technique nous a remis les plans."
+  },
+  {
+   "type": "text",
+   "value": "Parmi les employés, un homme aux cheveux ras retire sa charlotte. Adrien ne lui fait aucun reproche. Il se tourne vers ses salariés et les regarde un par un. Il les connaît tous, et je le sais. Quand j'avais dix ans, il me faisait apprendre leurs prénoms, parce qu'un patron qui oublie un prénom, disait-il, devrait changer de métier."
+  },
+  {
+   "type": "text",
+   "value": "— Si le Verrou cède, où vont-ils habiter ? demande Marianne. Nadège et sa maison, elles sont où ?"
+  },
+  {
+   "type": "text",
+   "value": "Adrien ferme les yeux."
+  },
+  {
+   "type": "text",
+   "value": "— Rue basse, dit une femme dans le groupe. À côté de la rivière."
+  },
+  {
+   "type": "text",
+   "value": "Personne ne parle plus. Enfin, Adrien fait signe à son responsable."
+  },
+  {
+   "type": "text",
+   "value": "— Coupe tout."
+  },
+  {
+   "type": "text",
+   "value": "L'homme part en courant. Nous attendons dans la cour. Le bourdonnement baisse d'un ton, puis de deux. Sur le rebord d'une fenêtre, une cuillère vibrait dans une tasse. Elle se tait. La dernière pompe s'éteint à 11 h 26, et mes oreilles gardent quelque temps un creux à la place du son."
+  },
+  {
+   "type": "text",
+   "value": "La capitaine demande aux employés de rejoindre l'atelier, où l'on va leur expliquer les consignes d'évacuation. Ils passent devant Adrien. Plusieurs lui touchent l'épaule. Lui reste droit, les bras le long du corps, jusqu'à ce qu'il n'y ait plus personne à rassurer."
+  },
+  {
+   "type": "text",
+   "value": "Alors il parle sans nous regarder."
+  },
+  {
+   "type": "text",
+   "value": "— Le rapport était sérieux."
+  },
+  {
+   "type": "text",
+   "value": "L'un des gendarmes s'avance."
+  },
+  {
+   "type": "text",
+   "value": "— Monsieur Serrel, vous n'êtes pas obligé de répondre ici. Nous avons rendez-vous cet après-midi."
+  },
+  {
+   "type": "text",
+   "value": "— Je le redirai cet après-midi. Elles ont le droit de l'entendre maintenant."
+  },
+  {
+   "type": "text",
+   "value": "Cette fois, sa voix n'est plus plate. Elle est abîmée, inégale, pleine d'air. J'aurais préféré m'être trompée samedi."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai tout lu, le soir même. Deux fois. Elias avait mesuré le courant et la pression. Il demandait qu'on envoie des spécialistes et qu'on prévienne la commune. J'ai tout de suite compris qu'ils commenceraient par arrêter nos pompes. Nous venions de signer un emprunt. Trois semaines d'arrêt, et l'entreprise coulait. Je me suis dit que j'allais faire vérifier, sans bruit, et qu'il serait bien temps ensuite. Puis il a disparu. Les pluies ont cessé, les mesures ont baissé. J'ai choisi de croire que le danger était passé."
+  },
+  {
+   "type": "text",
+   "value": "— Tu m'as dit que ses mesures étaient fausses, dis-je. Samedi. Avec sa photo derrière toi."
+  },
+  {
+   "type": "text",
+   "value": "— Oui."
+  },
+  {
+   "type": "text",
+   "value": "— Pour lui, tu étais le vrai adulte, celui qui a une cravate. Il était soulagé, Adrien. Il souriait en disant ton nom, je l'ai entendu."
+  },
+  {
+   "type": "text",
+   "value": "Adrien porte une main à sa bouche. Je voudrais avoir dit quelque chose de plus dur, et aussi ne pas l'avoir dit."
+  },
+  {
+   "type": "text",
+   "value": "— Où est-il, ce rapport ? demande Marianne."
+  },
+  {
+   "type": "text",
+   "value": "— Dans un tiroir de mon bureau, fermé à clé. Je n'ai jamais réussi à le détruire."
+  },
+  {
+   "type": "text",
+   "value": "— Douze ans, dit-elle. Tu m'as écoutée douter de tout, de lui, de moi, des courants. Je t'ai demandé si Elias avait des soucis. Tu m'as répondu qu'il était heureux. Tu avais son rapport dans ton tiroir."
+  },
+  {
+   "type": "text",
+   "value": "Elle n'a pas haussé le ton. Il recule quand même d'un pas."
+  },
+  {
+   "type": "text",
+   "value": "— Je vous demande pardon. À toutes les deux. Je donnerai tout aux enquêteurs, les comptes, les plans du forage. Je les aiderai à réparer. C'est la moindre des choses."
+  },
+  {
+   "type": "text",
+   "value": "Il pense ce qu'il dit, je l'entends sans effort. Pourtant une question me suit depuis le dîner chez lui, et elle remonte avant que je puisse la trier."
+  },
+  {
+   "type": "text",
+   "value": "— Et le lendemain de sa disparition, Adrien ? Gaston a vu la barque à quai. Elle était sèche, avec des feuilles au fond. Tu as dit que tu l'avais retrouvée à la dérive."
+  },
+  {
+   "type": "text",
+   "value": "Sa respiration se bloque. Une seconde. Puis il prend de l'air. Une réserve."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai dit aux gendarmes ce que j'avais à dire, à l'époque."
+  },
+  {
+   "type": "text",
+   "value": "— Ce n'est pas une réponse."
+  },
+  {
+   "type": "text",
+   "value": "— C'est la seule que j'ai."
+  },
+  {
+   "type": "text",
+   "value": "Noam s'est approché de moi. Il ne touche pas mon bras, mais je sais qu'il est là. Le gendarme a relevé la tête et écrit quelques mots."
+  },
+  {
+   "type": "text",
+   "value": "— Cette question sera posée, me dit-il. Dans les règles."
+  },
+  {
+   "type": "text",
+   "value": "Adrien les suit jusqu'au bureau. Il ouvre lui-même le tiroir. Quand les gendarmes ressortent, l'un d'eux porte une pochette scellée. À travers le plastique, je distingue une chemise cartonnée et, dans le coin, une tache ronde, brun pâle."
+  },
+  {
+   "type": "text",
+   "value": "La soupe."
+  },
+  {
+   "type": "text",
+   "value": "Marianne la voit aussi, car je la lui ai racontée. Elle pose sa tête contre la mienne. L'enquête est officiellement ouverte. Adrien reste libre, avec l'obligation de répondre aux convocations. Il promet de venir chaque jour au poste de secours pour aider les ingénieurs. Avant de partir, il me regarde comme s'il attendait que je lui dise à demain. Je monte dans la voiture."
+  },
+  {
+   "type": "text",
+   "value": "L'après-midi, la capitaine nous fait parvenir une copie des tableaux d'Elias. Irène met des gants pour les feuilleter, même s'il s'agit de photocopies. Elle recopie chaque colonne avec un respect que je ne lui ai vu pour aucun gâteau."
+  },
+  {
+   "type": "text",
+   "value": "— Toute une série de relevés, dit-elle. Votre frère a travaillé proprement. Grâce à lui, je peux faire une prévision correcte."
+  },
+  {
+   "type": "text",
+   "value": "À l'écran, la fuite a ralenti depuis 11 h 26. Clara applaudit, Théo l'imite. Gaston lance son bonnet en l'air et doit le récupérer sur une armoire avec un balai. Moi aussi, j'ai envie d'y croire. Nous avons trouvé la machine et nous l'avons arrêtée."
+  },
+  {
+   "type": "text",
+   "value": "Irène ne participe pas à la fête. Elle ouvre un autre graphique, celui des capteurs placés dans la roche. Elle actualise la page. Elle attend une minute et recommence."
+  },
+  {
+   "type": "text",
+   "value": "— Baissez le bras, Gaston, dit-elle doucement."
+  },
+  {
+   "type": "text",
+   "value": "Nous nous groupons derrière elle. La ligne rouge aurait dû s'aplatir. Elle a dépassé le point de 11 h 26 sans même fléchir."
+  },
+  {
+   "type": "text",
+   "value": "— Les pompes sont arrêtées depuis cinq heures, dit Irène. Et la pression continue de monter."
+  }
+ ]
+}

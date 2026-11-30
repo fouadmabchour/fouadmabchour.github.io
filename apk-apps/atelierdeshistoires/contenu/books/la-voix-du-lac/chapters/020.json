@@ -1,0 +1,306 @@
+{
+ "number": 20,
+ "title": "La chambre basse",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Les archives de la mairie tiennent dans une pièce sans fenêtre, derrière les chaises pliantes et un renne de Noël en bois. Mardi matin, Irène m'y entraîne avec une lampe et une boîte de sablés. La secrétaire nous a fait promettre de ne rien manger près des documents. Irène a promis. Elle mange donc dans le couloir et revient toutes les six minutes."
+  },
+  {
+   "type": "text",
+   "value": "— Pourquoi êtes-vous si sûre qu'il y a quelque chose ? dis-je en ouvrant mon neuvième carton."
+  },
+  {
+   "type": "text",
+   "value": "— À cause de 1902. La montagne tombe, l'eau monte, elle noie un hameau. Les gens ont eu peur. Que faites-vous, quand un lac que personne n'a invité s'installe au-dessus de votre village ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je déménage."
+  },
+  {
+   "type": "text",
+   "value": "— Les autres ont dû réclamer une sortie de secours. Pour l'eau, j'entends. Je cherche une facture de pioches."
+  },
+  {
+   "type": "text",
+   "value": "Nous trouvons des menus de banquet, une querelle de trois ans au sujet d'une fontaine et les papiers d'un âne communal nommé Ministre. Vers 11 heures, je tire un long tube en carton coincé contre le mur. Le couvercle résiste, puis cède. Irène, qui revenait du couloir, pose son sablé sur la tête du renne."
+  },
+  {
+   "type": "text",
+   "value": "À l'intérieur, trois grandes feuilles ont pris la forme du tube. Nous les portons à la salle des fêtes et les déroulons sur les tables, avec un dictionnaire ou une chaussure de Théo à chaque coin. L'encre a bruni. Sur la première feuille, je lis : *Galerie de décharge du lac de Valsombre*."
+  },
+  {
+   "type": "text",
+   "value": "Irène pose ses deux mains à plat sur la table, au bord du papier."
+  },
+  {
+   "type": "text",
+   "value": "— Bonjour, toi, dit-elle."
+  },
+  {
+   "type": "text",
+   "value": "Le trait part sous le niveau du lac, traverse le Verrou et sort dans un ravin. Près du milieu, un petit carré porte deux mots à la plume : *chambre basse*. Dans ce carré, quelqu'un a dessiné une roue."
+  },
+  {
+   "type": "text",
+   "value": "— Une vanne manuelle, dit Irène. La galerie est fermée par cette vanne. Si on l'ouvre doucement, une partie du lac descend dans le ravin. Le niveau baisse, la pression aussi. Elle se vide sans emporter le Verrou."
+  },
+  {
+   "type": "text",
+   "value": "— Elle fonctionne encore ? demande la capitaine Diop."
+  },
+  {
+   "type": "text",
+   "value": "— Pas encore vérifié, ce qui vaut mieux que « non »."
+  },
+  {
+   "type": "text",
+   "value": "Théo se penche, son casque blanc sous le bras."
+  },
+  {
+   "type": "text",
+   "value": "— Je connais une grotte de ce côté-là. Enfin, son entrée. Elle est fermée par une vieille grille. Je n'ai jamais eu le droit d'y mettre un pied, et j'ai demandé onze fois."
+  },
+  {
+   "type": "text",
+   "value": "— Douze, dit Noam. Tu m'as redemandé à mon anniversaire."
+  },
+  {
+   "type": "text",
+   "value": "La secrétaire de mairie revient avec un quatrième document, plus petit, rangé ailleurs : un relevé de la grotte, avec l'entrée sur le flanc sec, un couloir et la chambre basse. Elle ne possède que cet exemplaire. Elle le prête à la capitaine pour quelques jours et lui fait signer un reçu. Noam l'approuve du regard. Il ne résiste pas à un reçu."
+  },
+  {
+   "type": "text",
+   "value": "La porte s'ouvre. Adrien entre, son manteau boutonné jusqu'au col. Il apporte les plans de son forage, comme prévu. Depuis hier, les conversations baissent quand il passe. Il pose le dossier devant un ingénieur, donne deux explications claires, puis aperçoit les feuilles brunes."
+  },
+  {
+   "type": "text",
+   "value": "Je regarde ses yeux suivre le trait. Ils s'arrêtent sur le petit carré."
+  },
+  {
+   "type": "text",
+   "value": "— Qu'est-ce que c'est ? demande-t-il."
+  },
+  {
+   "type": "text",
+   "value": "— Peut-être notre solution, répond Irène. La vanne est là, dans la chambre basse."
+  },
+  {
+   "type": "text",
+   "value": "Son souffle se coince, puis repart très doucement par le nez. S'il avait été sous l'eau, il n'aurait pas laissé échapper une bulle."
+  },
+  {
+   "type": "text",
+   "value": "— Vous connaissiez cet endroit, monsieur Serrel ? demande la capitaine."
+  },
+  {
+   "type": "text",
+   "value": "— La grotte, oui. De nom. L'usine entretenait l'accès autrefois. J'ai posé un cadenas sur la grille pour éviter les imprudences."
+  },
+  {
+   "type": "text",
+   "value": "— Il me faut la clé."
+  },
+  {
+   "type": "text",
+   "value": "— Elle est quelque part au bureau. Je vous l'apporterai demain."
+  },
+  {
+   "type": "text",
+   "value": "— Aujourd'hui, si possible."
+  },
+  {
+   "type": "text",
+   "value": "— Je vais chercher."
+  },
+  {
+   "type": "text",
+   "value": "Trois réponses. Aucune n'est vraiment plate, aucune ne coule. Je n'arrive pas à les classer. Est-ce de la fatigue ? De la honte ? Après ce qu'il a avoué, n'importe quel homme aurait du mal à parler dans cette pièce."
+  },
+  {
+   "type": "text",
+   "value": "— Qui ira tourner la roue ? demande-t-il."
+  },
+  {
+   "type": "text",
+   "value": "— Personne pour le moment, dit la capitaine. Le versant est instable. Je n'enverrai pas une équipe sous ces rochers sans étude."
+  },
+  {
+   "type": "text",
+   "value": "— Mais si la vanne sauve le village, chaque heure compte."
+  },
+  {
+   "type": "text",
+   "value": "— Elle compte aussi pour les gens que j'enverrais là-dedans."
+  },
+  {
+   "type": "text",
+   "value": "— Bien sûr."
+  },
+  {
+   "type": "text",
+   "value": "Son téléphone vibre. Il s'excuse et sort pour répondre. Par la porte entrouverte, je l'entends rassurer une employée au sujet de son salaire. Là, oui, sa voix est naturelle. Il connaît le prénom de son fils. Il lui demande si elle a pensé aux médicaments de sa mère."
+  },
+  {
+   "type": "text",
+   "value": "Pendant ce temps, Irène déroule la dernière feuille et suit le ravin jusqu'à la rivière. Son doigt s'arrête net."
+  },
+  {
+   "type": "text",
+   "value": "— Capitaine. Il y a une condition. Regardez où arrive l'eau."
+  },
+  {
+   "type": "text",
+   "value": "Noam vient se placer à côté d'elle et pâlit un peu."
+  },
+  {
+   "type": "text",
+   "value": "— Le camping, dit-il."
+  },
+  {
+   "type": "text",
+   "value": "— Avec une ouverture lente, la rivière peut absorber l'eau, explique Irène. Le point critique se trouve ici, à la sortie du ravin. Au début, l'eau poussera des branches et des pierres devant elle. Si quelqu'un est encore au camping, il est sur son chemin."
+  },
+  {
+   "type": "text",
+   "value": "La capitaine trace un cercle rouge sur sa carte moderne."
+  },
+  {
+   "type": "text",
+   "value": "— Alors la règle est simple. On n'ouvre rien tant que cette zone n'est pas vide. Rien, pour aucune raison. Je veux que chaque chef d'équipe l'ait par écrit."
+  },
+  {
+   "type": "text",
+   "value": "Quand je me retourne vers la porte, le couloir est vide. Adrien est reparti avec son téléphone."
+  },
+  {
+   "type": "text",
+   "value": "L'après-midi, la salle des fêtes devient une ruche. La capitaine affiche son programme : Saint-Orme sera évacué vendredi 22. Les premières voitures partiront le matin, les dernières maisons devront être vides à 18 heures. Les experts pensent que le Verrou tiendra jusque-là. Il est surveillé en permanence. Si un seul capteur dépasse la limite, les sirènes sonneront et tout le monde quittera la vallée aussitôt. Jusqu'au départ, les personnes les plus fragiles seront emmenées en priorité."
+  },
+  {
+   "type": "text",
+   "value": "Judith a pris trois jours de congé pour aider. Elle visite les habitants qui ne peuvent pas se déplacer seuls et dresse la liste de leurs traitements. En fin de journée, je lui donne la copie de la quatrième cassette. Elle la garde longtemps dans la poche de son caban avant d'oser l'écouter. Quand elle revient vers moi, elle a les yeux rouges."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'avait vraiment pas de bonnet, dit-elle. Et je l'ai vraiment grondé."
+  },
+  {
+   "type": "text",
+   "value": "— Il avait l'air assez fier d'avoir été grondé."
+  },
+  {
+   "type": "text",
+   "value": "Elle rit, me serre brièvement le bras et repart avec ses listes. Clara, elle, prépare des paniers pour la route. Elle écrit le contenu sur chaque couvercle, plus un encouragement. J'en attrape un au hasard : « Jambon, pommes, vous allez vous en sortir, pas de cornichons, désolée. »"
+  },
+  {
+   "type": "text",
+   "value": "Dans un coin, ma mère répond au téléphone aux habitants inquiets. Elle qui ne voulait plus entendre parler de Valsombre indique les arrêts de car à ses anciens voisins. Entre deux appels, elle me fait signe d'aller m'asseoir. Je m'assois. Noam me met aussitôt une assiette dans les mains."
+  },
+  {
+   "type": "text",
+   "value": "— C'est un complot, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Votre fille est assise, annonce-t-il à ma mère."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai vu, répond-elle. Continuez."
+  },
+  {
+   "type": "text",
+   "value": "Le soir, il m'accompagne jusqu'à la voiture. Sous l'auvent, il replie ma main dans la sienne et pose un baiser sur mes doigts, juste avant que Théo sorte avec une pile de cônes de signalisation si haute qu'il ne voit rien. Il nous souhaite quand même bonne nuit à tous les deux."
+  },
+  {
+   "type": "text",
+   "value": "Mercredi, il pleut par à-coups. Les panneaux d'évacuation sont prêts, les cars réservés. Adrien passe en début d'après-midi, les cheveux plaqués par l'averse. Je ne l'ai jamais vu décoiffé. Il dit qu'il n'a pas encore trouvé la clé. La capitaine lui donne jusqu'au soir. Après quoi elle fera couper le cadenas, mais uniquement si les experts l'autorisent à envoyer quelqu'un devant la grille."
+  },
+  {
+   "type": "text",
+   "value": "Il me rejoint près de la machine à café."
+  },
+  {
+   "type": "text",
+   "value": "— Maya. Si quelqu'un pouvait réparer ce que j'ai fait, tu crois que ça changerait quelque chose ?"
+  },
+  {
+   "type": "text",
+   "value": "— Commence par répondre aux gendarmes. À toutes leurs questions. C'est comme ça qu'on répare."
+  },
+  {
+   "type": "text",
+   "value": "— Et si ça prend trop de temps ?"
+  },
+  {
+   "type": "text",
+   "value": "— Il y a des gens ici dont c'est le métier. Laisse-les travailler."
+  },
+  {
+   "type": "text",
+   "value": "Il acquiesce. Il tend la main vers ma joue, se ravise et remet son gant."
+  },
+  {
+   "type": "text",
+   "value": "— J'aimerais qu'un jour tu reviennes dîner chez moi. Même si le gratin brûle."
+  },
+  {
+   "type": "text",
+   "value": "Je cherche quoi lui répondre sans lui offrir un pardon que je n'ai pas. Quand je trouve enfin, il est déjà près des cartes, en train de saluer l'ingénieur. Un expert m'appelle pour vérifier un son. Je le suis."
+  },
+  {
+   "type": "text",
+   "value": "Un peu avant 18 heures, Irène revient avec un numériseur emprunté au collège. Elle a déjà copié les plans de la galerie. Elle me montre, agacée, une ligne très fine qui part de la vanne et monte vers la surface. Le papier est déchiré à cet endroit et le trait s'interrompt au bord."
+  },
+  {
+   "type": "text",
+   "value": "— Une tige, un conduit, un coup de crayon distrait ? Impossible de savoir. Le relevé de la grotte nous aidera peut-être. Passez-le-moi, je le copie."
+  },
+  {
+   "type": "text",
+   "value": "Je vais jusqu'à la table. Le dictionnaire est là, et les crayons. Je soulève les cartes une par une. Noam regarde dessous, derrière, dans les cartons. Théo se met à quatre pattes, et son casque cogne contre un pied de table."
+  },
+  {
+   "type": "text",
+   "value": "— Il était à côté de la carte à 14 heures, dit Noam en vérifiant son carnet. J'avais pointé tous les documents."
+  },
+  {
+   "type": "text",
+   "value": "— Personne ne l'a rangé ? demande la capitaine."
+  },
+  {
+   "type": "text",
+   "value": "Autour de nous, les gens font non de la tête. Elle sort son reçu signé, comme si le papier pouvait faire revenir l'autre."
+  },
+  {
+   "type": "text",
+   "value": "Je pense au gant, à la main qui se ravise, à Adrien devant les cartes. Mon ventre se serre."
+  },
+  {
+   "type": "text",
+   "value": "— Capitaine, dis-je, il faut appeler mon oncle."
+  },
+  {
+   "type": "text",
+   "value": "Elle compose déjà le numéro. Elle tombe sur la messagerie. Ma mère essaie à son tour, puis moi. Sa voix enregistrée, chaleureuse et tranquille, nous réclame un mot gentil. Un gendarme part chez lui. Nous restons debout près du téléphone, sans boire le café que Clara nous a servi."
+  },
+  {
+   "type": "text",
+   "value": "L'appareil sonne à 18 h 40. La capitaine écoute, demande qu'on lui répète l'information, puis raccroche."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'est ni chez lui ni à l'usine, et son téléphone est éteint. Dans son bureau, il y a un crochet étiqueté « grotte ». Il est vide."
+  },
+  {
+   "type": "text",
+   "value": "Elle se tourne vers les cartes, vers l'espace nu à côté du cercle rouge."
+  },
+  {
+   "type": "text",
+   "value": "— Le plan de la grotte a disparu, dit-elle. Et Adrien Serrel aussi."
+  }
+ ]
+}

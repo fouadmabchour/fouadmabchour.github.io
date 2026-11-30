@@ -1,0 +1,350 @@
+{
+ "number": 26,
+ "title": "L'entrée",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Adrien !"
+  },
+  {
+   "type": "text",
+   "value": "Je parle à une ligne morte. Je rappelle le numéro. La sonnerie est grêle, celle des vieux appareils à cadran. Je l'imagine courir dans une galerie vide. Au vingtième coup, je dois admettre qu'il n'y a plus personne pour l'entendre."
+  },
+  {
+   "type": "text",
+   "value": "— Il croit que tout le monde est parti, dis-je. Il croit nous sauver."
+  },
+  {
+   "type": "text",
+   "value": "La capitaine Diop parle déjà dans deux radios. L'équipe qui garde la grotte de loin reçoit l'ordre de couper le cadenas et d'avancer dans le couloir, pas plus loin. La relève de la Cheminée doit partir tout de suite."
+  },
+  {
+   "type": "text",
+   "value": "Noam a ouvert son carnet à la page d'hier soir. Son doigt s'arrête sur deux mots."
+  },
+  {
+   "type": "text",
+   "value": "— « N'ouvre pas », lit-il. On cherchait une porte. C'est la vanne."
+  },
+  {
+   "type": "text",
+   "value": "La capitaine le regarde, puis reprend sa radio. Elle répète sa règle à l'équipe de la Cheminée : on libère le volant extérieur, mais personne n'ouvre sans son ordre direct, quoi qu'on entende."
+  },
+  {
+   "type": "text",
+   "value": "Noam se tourne vers moi. Nous nous sommes dit au revoir il y a cinq minutes, et pourtant il me prend la main."
+  },
+  {
+   "type": "text",
+   "value": "— Va, dis-je. C'est là-bas que tu seras utile."
+  },
+  {
+   "type": "text",
+   "value": "Je suis longtemps son pas inégal sur le chemin des crêtes, un fort, un faible, jusqu'à ce que le groupe électrogène l'avale."
+  },
+  {
+   "type": "text",
+   "value": "Ma mère a pris mon casque antibruit sur ses genoux. Elle en plie et déplie l'arceau, qui couine à chaque fois. Je n'ai pas le cœur de lui dire qu'il coûte une fortune."
+  },
+  {
+   "type": "text",
+   "value": "À 20 h 24, l'équipe de la grotte rappelle. Adrien est bien devant la vanne. Il refuse d'écouter. Il pense que les secours veulent seulement le faire sortir. Si un casque s'approche, il tournera le volant. Il a déjà les deux mains dessus."
+  },
+  {
+   "type": "text",
+   "value": "— Et par son tunnel ? demande la capitaine."
+  },
+  {
+   "type": "text",
+   "value": "— La voûte est en trop mauvais état. On n'y engage personne."
+  },
+  {
+   "type": "text",
+   "value": "— Il me croira, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Non."
+  },
+  {
+   "type": "text",
+   "value": "La capitaine n'a pas haussé le ton."
+  },
+  {
+   "type": "text",
+   "value": "— Je n'ai encore rien demandé."
+  },
+  {
+   "type": "text",
+   "value": "— Vous alliez demander à entrer dans le seul endroit d'où nous pensons que vous appellerez à l'aide. La réponse est non. Un enregistrement n'est pas un ordre, madame Serrel."
+  },
+  {
+   "type": "text",
+   "value": "Elle a raison. Pendant quelques secondes, c'est même un soulagement de m'entendre interdire ce qui me fait peur. Elle transmet plutôt ma voix à un haut-parleur que l'équipe a posé dans le couloir. Adrien répond qu'on l'a fabriquée. Il y a trois semaines, à sa place, j'aurais dit pareil."
+  },
+  {
+   "type": "text",
+   "value": "Ma mère prend le micro à son tour."
+  },
+  {
+   "type": "text",
+   "value": "— Adrien, c'est Marianne. Lâche ça et sors."
+  },
+  {
+   "type": "text",
+   "value": "La réponse nous revient de très loin, déformée par la pierre."
+  },
+  {
+   "type": "text",
+   "value": "— Pas toi, Marianne. Je ne peux pas te parler, à toi."
+  },
+  {
+   "type": "text",
+   "value": "Ma mère rend le micro. Elle a entendu ce que j'ai entendu : il n'a pas honte seulement du rapport."
+  },
+  {
+   "type": "text",
+   "value": "Puis l'équipe annonce un grincement de métal. Adrien force."
+  },
+  {
+   "type": "text",
+   "value": "Il est 20 h 34. Au camping, on compte encore quarante et une personnes."
+  },
+  {
+   "type": "text",
+   "value": "La capitaine appelle Irène, restée à la cabane avec Gaston et la radio."
+  },
+  {
+   "type": "text",
+   "value": "— Combien de temps peut tenir le couloir ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je ne vous donnerai pas un chiffre pour vous faire plaisir. Les capteurs sont stables depuis une heure. Le couloir est dans la meilleure roche du lot. Restez-y, ne touchez à rien, ressortez au premier signal. Et s'il ouvre, l'eau traversera la chambre avec violence. Personne ne doit se trouver sur son passage."
+  },
+  {
+   "type": "text",
+   "value": "— Même lui ?"
+  },
+  {
+   "type": "text",
+   "value": "— Surtout lui. Il connaît les chiffres de son usine, pas ce trou."
+  },
+  {
+   "type": "text",
+   "value": "La capitaine pose son crayon."
+  },
+  {
+   "type": "text",
+   "value": "— Il force toujours. Nous ne pouvons pas attendre que 21 h 17 soit passé. Voici la seule chose que je peux accepter, me dit-elle. Vous allez jusqu'au bout du couloir, à une marque jaune. Pas un pas dans la chambre. Théo vous accompagne et décide de tout. Casque, corde, radio, relais dans le couloir. Si je dis de sortir, vous sortez, même au milieu d'une phrase. La relève est en place à la Cheminée avant que vous passiez la grille. Je vous veux dehors avant 21 h 17. Si l'appel a lieu malgré tout, quelqu'un sera prêt à y répondre. Et vous avez le droit de refuser. Personne ici ne vous le reprochera."
+  },
+  {
+   "type": "text",
+   "value": "Ma mère serre les lèvres, les mains refermées sur mon casque antibruit."
+  },
+  {
+   "type": "text",
+   "value": "— Je n'ai pas envie que tu y ailles, dit-elle. Je n'ai pas envie non plus de décider à ta place."
+  },
+  {
+   "type": "text",
+   "value": "— Je vais lui parler et je reviens. Je n'ai aucune intention de faire autre chose. J'ai des projets. J'ai même un loyer."
+  },
+  {
+   "type": "text",
+   "value": "Elle rit, un petit hoquet, et m'embrasse sur la tempe."
+  },
+  {
+   "type": "text",
+   "value": "Un conducteur nous dépose, Théo et moi, sur le flanc sec du Verrou. À 20 h 57, pendant que je ferme ma jugulaire, une voix sort de la radio."
+  },
+  {
+   "type": "text",
+   "value": "— Relève Cheminée en place. Le volant est presque dégagé. On est prêts."
+  },
+  {
+   "type": "text",
+   "value": "— Noam ? Tu sais ce que je vais faire ?"
+  },
+  {
+   "type": "text",
+   "value": "— La capitaine m'a tout dit. Je ne vais pas te promettre qu'il ne se passera rien. Je te promets d'écouter, jusqu'à ce que tu sois dehors."
+  },
+  {
+   "type": "text",
+   "value": "— Même si je raconte des bêtises ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je prends des notes."
+  },
+  {
+   "type": "text",
+   "value": "— Toute la vallée aussi, coupe la capitaine. Libérez la fréquence."
+  },
+  {
+   "type": "text",
+   "value": "Nous passons la grille à 20 h 59."
+  },
+  {
+   "type": "text",
+   "value": "Théo marche derrière moi, une main sur la corde. Il y a dix jours, il aurait filé devant. Ce soir, il m'arrête tous les dix pas, écoute, regarde, annonce notre position et attend la réponse."
+  },
+  {
+   "type": "text",
+   "value": "— Tu es devenu très sage, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai glissé avec toute une pente en criant le nom de mon chef. Ça calme."
+  },
+  {
+   "type": "text",
+   "value": "Le couloir sent le fer mouillé. Sous nos semelles, le gravier crisse. Plus loin, des gouttes tombent à des rythmes différents, et dessous gronde une note très basse, celle que mon micro capte depuis des jours. Elle me remonte dans les dents."
+  },
+  {
+   "type": "text",
+   "value": "— Position : mi-couloir, annonce Théo. Roche stable."
+  },
+  {
+   "type": "text",
+   "value": "— Bien reçu, répond la capitaine. Continuez au pas."
+  },
+  {
+   "type": "text",
+   "value": "Chaque réponse me fait du bien. Derrière nous, au bout de la corde, il y a encore de l'air et des gens. Je compte mes pas pour garder la distance en tête. Si on me demande de sortir, je veux pouvoir le faire sans réfléchir."
+  },
+  {
+   "type": "text",
+   "value": "Au-delà d'un coude, la lumière d'Adrien apparaît. Théo lève la main, me montre la marque jaune, deux pas avant l'ouverture de la chambre, et reste en arrière pour garder la corde dégagée. Je m'arrête exactement sur le trait."
+  },
+  {
+   "type": "text",
+   "value": "La chambre basse est toute petite. À gauche, un mur de rochers monte jusqu'à la voûte, hérissé de blocs coincés les uns contre les autres. Au fond, un grand volant rouillé sort d'un bâti de pierre. Adrien est cramponné dessus. Son manteau gris est blanc de poussière, ses cheveux collent à son front. Il s'est déjà battu avec la rouille, il a gagné quelques centimètres. Un mince filet d'eau siffle sous le bâti."
+  },
+  {
+   "type": "text",
+   "value": "— Adrien."
+  },
+  {
+   "type": "text",
+   "value": "Il se fige."
+  },
+  {
+   "type": "text",
+   "value": "— Encore leur haut-parleur ?"
+  },
+  {
+   "type": "text",
+   "value": "— Quand j'avais dix ans, tu m'as offert un vélo rouge. Le premier jour, j'ai embouti ta boîte aux lettres. Tu as dit à tout le monde que c'était un chevreuil."
+  },
+  {
+   "type": "text",
+   "value": "Il se retourne et cligne des yeux dans ma lumière."
+  },
+  {
+   "type": "text",
+   "value": "— Maya. Sors d'ici."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis au bout du couloir et je n'irai pas plus loin. Écoute-moi. Il reste des gens au camping. Un arbre a coupé la route. Ils partent à pied, par petits groupes."
+  },
+  {
+   "type": "text",
+   "value": "— Saint-Orme est vide. Je l'ai entendu à la radio."
+  },
+  {
+   "type": "text",
+   "value": "— Saint-Orme, oui. Pas le camping. Si tu tournes ce volant, l'eau arrivera par le ravin avant leur départ. Des gens qui marchent mal, des familles. Tu ne le savais pas. Maintenant, tu le sais."
+  },
+  {
+   "type": "text",
+   "value": "Ses mains ne quittent pas le métal."
+  },
+  {
+   "type": "text",
+   "value": "— Le Verrou va lâcher, Maya. C'est à moi de le faire. Tout ça vient de moi."
+  },
+  {
+   "type": "text",
+   "value": "— Alors il y aura une enquête, un juge, et tu répondras à leurs questions. Ce sera beaucoup plus difficile que de pousser un volant tout seul dans le noir. Réparer commence par là. Pour l'eau, laisse travailler ceux qui savent."
+  },
+  {
+   "type": "text",
+   "value": "— Et s'ils arrivent trop tard ?"
+  },
+  {
+   "type": "text",
+   "value": "— Il y a une commande dehors, au-dessus de nous. Ils sont en train de la remettre en marche. Ils ouvriront quand tout le monde sera parti. Ils n'ont pas besoin de toi ici."
+  },
+  {
+   "type": "text",
+   "value": "La radio chuchote contre mon épaule : trente et une personnes au camping. Je la tourne vers lui pour qu'il entende la capitaine répéter le chiffre. Trente et une."
+  },
+  {
+   "type": "text",
+   "value": "Adrien baisse les yeux sur ses gants."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai failli les…"
+  },
+  {
+   "type": "text",
+   "value": "— Tu t'es arrêté. Ramène-le en arrière, doucement, et viens."
+  },
+  {
+   "type": "text",
+   "value": "Il tire le volant vers lui. Le filet d'eau s'amincit, devient un chuintement, puis se tait. Adrien desserre les doigts un à un et marche vers moi, la paume contre la paroi, comme un homme qui descend d'un bateau."
+  },
+  {
+   "type": "text",
+   "value": "— 21 h 14, on sort, ordonne Théo. Maintenant. Maya, demi-tour."
+  },
+  {
+   "type": "text",
+   "value": "Je me tourne vers son casque blanc. Six mètres nous séparent. Adrien atteint la marque jaune et me touche l'épaule."
+  },
+  {
+   "type": "text",
+   "value": "Je l'entends une seconde avant de la sentir : la note basse se casse en deux."
+  },
+  {
+   "type": "text",
+   "value": "La roche tressaute. Devant moi, entre le casque de Théo et ma lampe, la voûte lâche une pluie de cailloux, puis des blocs entiers. Je recule contre Adrien, les bras sur la tête, dans un fracas qui avale tous les autres bruits. La corde tire une fois à ma taille, puis se bloque."
+  },
+  {
+   "type": "text",
+   "value": "Le vacarme se défait en petits chocs espacés. De la poussière tourbillonne dans nos lampes. Je tousse."
+  },
+  {
+   "type": "text",
+   "value": "— Théo !"
+  },
+  {
+   "type": "text",
+   "value": "Trois coups résonnent de l'autre côté. Puis sa voix, amincie par les pierres :"
+  },
+  {
+   "type": "text",
+   "value": "— Je n'ai rien ! Et vous ?"
+  },
+  {
+   "type": "text",
+   "value": "— Rien non plus ! Tous les deux !"
+  },
+  {
+   "type": "text",
+   "value": "À la place du couloir, il y a un mur. Derrière nous, dans la chambre, un bouillonnement commence. L'eau sort d'une fissure neuve, s'étale sur le sol et vient noircir le trait jaune sous mes pieds. Elle touche mes bottes, les contourne et continue."
+  },
+  {
+   "type": "text",
+   "value": "J'essuie la poussière du cadran de ma montre."
+  },
+  {
+   "type": "text",
+   "value": "21 h 16."
+  }
+ ]
+}
