@@ -8,7 +8,188 @@
   "romance"
  ],
  "tags": [],
- "status": "ongoing",
- "updatedAt": "2026-11-30T17:56:45Z",
- "chapters": []
+ "status": "completed",
+ "updatedAt": "2026-11-30T18:14:52Z",
+ "chapters": [
+  {
+   "number": 1,
+   "title": "La panne",
+   "file": "chapters/001.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 2,
+   "title": "La Renarde et le Veilleur",
+   "file": "chapters/002.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 3,
+   "title": "Un étage par semaine",
+   "file": "chapters/003.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 4,
+   "title": "Le banc bleu",
+   "file": "chapters/004.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 5,
+   "title": "La moitié d'un nom",
+   "file": "chapters/005.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 6,
+   "title": "Papier et lumière",
+   "file": "chapters/006.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 7,
+   "title": "L'ombre de l'immeuble",
+   "file": "chapters/007.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 8,
+   "title": "Vingt mètres",
+   "file": "chapters/008.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 9,
+   "title": "Huit mètres",
+   "file": "chapters/009.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 10,
+   "title": "Dîner pour deux fenêtres",
+   "file": "chapters/010.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 11,
+   "title": "Qui est R. M. ?",
+   "file": "chapters/011.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 12,
+   "title": "Toute la rue s'allume",
+   "file": "chapters/012.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 13,
+   "title": "Le fils",
+   "file": "chapters/013.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 14,
+   "title": "Le troisième étage",
+   "file": "chapters/014.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 15,
+   "title": "La troupe",
+   "file": "chapters/015.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 16,
+   "title": "Dernier soir avant le mur",
+   "file": "chapters/016.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 17,
+   "title": "Le rendez-vous manqué",
+   "file": "chapters/017.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 18,
+   "title": "La signature",
+   "file": "chapters/018.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 19,
+   "title": "Rideau fermé",
+   "file": "chapters/019.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 20,
+   "title": "L'enveloppe",
+   "file": "chapters/020.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 21,
+   "title": "Non",
+   "file": "chapters/021.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 22,
+   "title": "Le quatrième étage",
+   "file": "chapters/022.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 23,
+   "title": "Sur le banc, sans ombres",
+   "file": "chapters/023.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 24,
+   "title": "La réserve",
+   "file": "chapters/024.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 25,
+   "title": "Le 1er octobre",
+   "file": "chapters/025.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 26,
+   "title": "L'après-midi chez Suzanne",
+   "file": "chapters/026.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 27,
+   "title": "Le Carré",
+   "file": "chapters/027.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 28,
+   "title": "La fin qui manque",
+   "file": "chapters/028.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 29,
+   "title": "La moitié du chemin",
+   "file": "chapters/029.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  },
+  {
+   "number": 30,
+   "title": "La fenêtre d'en face",
+   "file": "chapters/030.json",
+   "updatedAt": "2026-11-30T18:14:52Z"
+  }
+ ]
 }

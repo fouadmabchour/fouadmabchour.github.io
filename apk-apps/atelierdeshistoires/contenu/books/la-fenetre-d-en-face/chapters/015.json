@@ -1,0 +1,306 @@
+{
+ "number": 15,
+ "title": "La troupe",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "J'ai écrit ma démission au dos d'une nageoire."
+  },
+  {
+   "type": "text",
+   "value": "Ce n'était pas prévu. À sept heures, ce mardi, je n'ai pas trouvé d'autre papier que le patron d'un poisson-lune. À dix heures, toute la troupe est assise sur le plateau, et je lis à voix haute avec une queue de poisson qui dépasse entre mes doigts."
+  },
+  {
+   "type": "text",
+   "value": "— « Chers amis. Après une nuit de réflexion, moi, Alma Roussel, je quitte le spectacle. Mon nom sera retiré de l'affiche. Inès tiendra la Renarde à ma place. Vous garderez les décors et l'argent. Comme je ne serai plus là, l'entreprise n'aura aucune raison de... »"
+  },
+  {
+   "type": "text",
+   "value": "— Objection ! crie Bastien."
+  },
+  {
+   "type": "text",
+   "value": "— On n'est pas au tribunal, dit Yasmine, qui est venue pour relire le contrat. Mais continue."
+  },
+  {
+   "type": "text",
+   "value": "— Je n'ai pas fini, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Ta lettre non plus, répond Bastien. Il y manque l'essentiel. Est-ce que tu as envie de partir ?"
+  },
+  {
+   "type": "text",
+   "value": "Je baisse les yeux vers la nageoire. J'avais préparé une réponse pour l'argent, pour l'affiche et pour les billets déjà vendus. Pas pour ça."
+  },
+  {
+   "type": "text",
+   "value": "— Non."
+  },
+  {
+   "type": "text",
+   "value": "— Alors, c'est une très mauvaise lettre."
+  },
+  {
+   "type": "text",
+   "value": "Autour de moi, ils sont sept. Il y a Inès, qui raconte l'histoire et prend déjà sa voix de conteuse pour demander un café. À côté d'elle, Paulin, notre comédien, prépare la baleine et refuse de respirer par la bouche. Marthe, la régisseuse, garde toujours un tournevis derrière l'oreille. Les musiciens, deux frères et leur cousine, se partagent un sachet de noisettes. Tous vivent de ce métier. C'est pour ça que je n'ai pas dormi."
+  },
+  {
+   "type": "text",
+   "value": "— Je sais ce que vous allez dire, reprends-je. Que vous êtes solidaires. C'est beau, et je vous adore. Mais un loyer ne se paie pas avec des applaudissements. Je n'ai pas le droit de risquer vos salaires."
+  },
+  {
+   "type": "text",
+   "value": "— Enfin une phrase utile, dit Marthe. Parlons des salaires."
+  },
+  {
+   "type": "text",
+   "value": "Bastien se lève, rejette son écharpe violette sur son épaule, se la prend dans la figure et sort un cahier de comptes. J'ignorais qu'il en avait un. Il est couvert de taches de soupe, mais toutes les colonnes sont justes."
+  },
+  {
+   "type": "text",
+   "value": "— Les salaires sont payés par les billets et par la subvention du théâtre. Ils ne bougeront pas, j'ai refait mes calculs jusqu'à trois heures. L'argent de Montreval Habitat paie le reste : le tissu neuf, le matériel de lumière, le grand décor tournant et ma machine à brouillard."
+  },
+  {
+   "type": "text",
+   "value": "— Pas le brouillard ! gémit l'un des frères."
+  },
+  {
+   "type": "text",
+   "value": "— Si, mon ami. Le brouillard est mort cette nuit."
+  },
+  {
+   "type": "text",
+   "value": "Nous observons une seconde de silence. Yasmine confirme que, d'après le contrat, le théâtre peut renoncer au soutien. Il faudra rendre ce qui n'a pas encore été dépensé, et tout écrire noir sur blanc."
+  },
+  {
+   "type": "text",
+   "value": "— Si on rend l'argent, plus personne ne pourra nous dire ce qu'on a le droit de faire sur scène, ou qui a le droit d'y travailler, dit-elle. Mais c'est à vous de choisir. Tous. Pas seulement Alma, et pas seulement Bastien."
+  },
+  {
+   "type": "text",
+   "value": "— Votons, propose Inès. À bulletin secret. Sinon, Bastien va faire un discours et on aura tous envie de lui obéir pour qu'il s'arrête."
+  },
+  {
+   "type": "text",
+   "value": "On vote dans le casque de Marthe. Les bulletins sont des écailles que j'ai ratées hier. Une face dorée pour garder l'argent, une face noire pour y renoncer. Je ne vote pas. Je me cache derrière une vague, et Yasmine vient s'asseoir à côté de moi."
+  },
+  {
+   "type": "text",
+   "value": "— Tu sais que les vagues ont des trous ? On te voit."
+  },
+  {
+   "type": "text",
+   "value": "— Laisse-moi me cacher quand même."
+  },
+  {
+   "type": "text",
+   "value": "Marthe renverse le casque sur le plancher et retourne les écailles une par une. Une noire. Une autre. Encore une autre. À la cinquième, je ne vois plus très clair. À la septième, il n'y a toujours pas un seul éclat doré."
+  },
+  {
+   "type": "text",
+   "value": "— Sept sur sept, annonce Marthe. Le spectacle continue et la décoratrice reste. Quelqu'un a un mouchoir pour la vague ?"
+  },
+  {
+   "type": "text",
+   "value": "Bastien arrache la nageoire de mes mains. Il la déchire d'un geste immense, s'arrête à la moitié et l'examine de près."
+  },
+  {
+   "type": "text",
+   "value": "— Attends. Tu avais besoin de ce patron ?"
+  },
+  {
+   "type": "text",
+   "value": "— Oui."
+  },
+  {
+   "type": "text",
+   "value": "— Alors, recolle-le. Nous n'avons plus les moyens de faire du théâtre avec des lettres de démission."
+  },
+  {
+   "type": "text",
+   "value": "Toute la troupe éclate de rire, et moi aussi, en m'essuyant les joues avec ma manche. Aussitôt après, nous parlons tous en même temps. Le grand décor tournant devient deux échelles de bibliothèque sur roulettes. De vieux rideaux feront la mer. Paulin sait plier des mouettes avec des emballages de biscuits, et il en a de grandes réserves. Bastien dicte la lettre de renoncement, et Yasmine enlève les adjectifs au fur et à mesure."
+  },
+  {
+   "type": "text",
+   "value": "— « Avec une dignité farouche », répète-t-il."
+  },
+  {
+   "type": "text",
+   "value": "— Avec une signature et la date, répond-elle."
+  },
+  {
+   "type": "text",
+   "value": "Elle nous fait écrire les choses simplement : le théâtre renonce au soutien, et sa liberté n'est pas à vendre. Bastien relit. Il est très ému, sans un seul adjectif. Il signe."
+  },
+  {
+   "type": "text",
+   "value": "À quatorze heures, Suzanne arrive en taxi avec Octave, deux paniers ouverts et Monsieur Hublot. Celui-ci n'était pas invité. Il dormait dans le panier des doublures, et elle ne l'a découvert qu'au moment de payer la course. Elle inspecte les portants de la réserve des costumes."
+  },
+  {
+   "type": "text",
+   "value": "— Ce manteau est à un roi, dit Bastien."
+  },
+  {
+   "type": "text",
+   "value": "— Il était à un roi. J'ai besoin de son dos. Et de toutes ses manches."
+  },
+  {
+   "type": "text",
+   "value": "Elle choisit la grande table sous les projecteurs, parce que la lumière y est bonne. Pendant que Marthe règle les lampes pour elle, je vois Suzanne coudre un long point noir, bien droit. Elle lève les yeux vers moi, l'air de ne rien remarquer d'extraordinaire. Je file me cacher derrière la vague encore une fois."
+  },
+  {
+   "type": "text",
+   "value": "Raphaël nous rejoint vers dix-sept heures. Il a apporté des chutes de carton qu'il voulait jeter et, en cinq minutes, il trouve pourquoi nos échelles penchent. Il demande à Marthe de bloquer les roues, dessine deux pièces de bois sur le bord d'un programme et mesure tout deux fois. Marthe regarde le croquis, puis Raphaël."
+  },
+  {
+   "type": "text",
+   "value": "— Vous êtes menuisier ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non."
+  },
+  {
+   "type": "text",
+   "value": "— C'est coté comme chez les gens du bâtiment."
+  },
+  {
+   "type": "text",
+   "value": "Le crayon de Raphaël casse. Il ramasse la mine, puis cherche mes yeux."
+  },
+  {
+   "type": "text",
+   "value": "— Alma, on peut se parler un moment ?"
+  },
+  {
+   "type": "text",
+   "value": "Nous allons nous asseoir dans le fond de la salle, au dernier rang. Sur scène, Paulin essaie une mouette. Elle vole admirablement, mais vers l'arrière. Raphaël a posé ses mains à plat sur ses genoux. Ses ongles sont cernés de graphite."
+  },
+  {
+   "type": "text",
+   "value": "— Les meubles, commence-t-il. Tu crois que j'en dessine. Je t'ai laissée le croire. Ce n'est pas vrai. Je travaille dans l'architecture."
+  },
+  {
+   "type": "text",
+   "value": "Je cligne des yeux. Je repense à la maquette du pique-nique, à ses croquis partout, aux distances qu'il devine au premier regard. Toutes les pièces étaient sur la table, et moi, j'avais fabriqué une commode."
+  },
+  {
+   "type": "text",
+   "value": "— Dans l'architecture ? Mais pourquoi tu ne me l'as pas dit ? Je parle d'immeubles du matin au soir !"
+  },
+  {
+   "type": "text",
+   "value": "— C'est pour ça. Le premier jour, tu m'as parlé du chantier, et j'ai eu peur de ce que tu penserais. J'ai repoussé. Chaque jour, c'était plus difficile. Je suis désolé."
+  },
+  {
+   "type": "text",
+   "value": "Ça me fait mal, un peu. C'est comme une épingle oubliée dans un ourlet : on ne la voit pas et elle pique quand même."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne t'aurais pas jugé sur ton métier. Tu croyais que j'allais détester tous les gens qui tiennent une règle ? Tu ne travailles pas pour Montreval, au moins ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non. Pas pour eux. Le problème, c'est ce que j'ai fait."
+  },
+  {
+   "type": "text",
+   "value": "Une nouvelle mouette passe au-dessus du troisième rang et plonge dans un fauteuil."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai signé quelque chose sans le lire. On me l'avait envoyé avec un résumé. Je faisais confiance, alors j'ai signé. Il y avait une erreur grave dedans, et des gens risquent d'en souffrir. Je l'ai signalée. Mais ça ne suffit pas."
+  },
+  {
+   "type": "text",
+   "value": "Je vois qu'il a honte. Elle le voûte, elle lui prend la voix. Je pense à quelque chose de lointain : une ville où il a travaillé, un bâtiment que je ne connais pas. Je ne lui demande pas lequel. Sur le moment, la seule chose qui m'importe, c'est cet homme qui se force à parler."
+  },
+  {
+   "type": "text",
+   "value": "— Tu l'as signalée, dis-je. C'est déjà quelque chose. Il faut maintenant que tu ailles jusqu'au bout."
+  },
+  {
+   "type": "text",
+   "value": "— Même si je peux tout perdre ?"
+  },
+  {
+   "type": "text",
+   "value": "— Même. Mais tu ne seras pas tout seul pour le faire."
+  },
+  {
+   "type": "text",
+   "value": "Il se détourne. Ses yeux brillent. J'avance ma main sur l'accoudoir, la paume ouverte, et j'attends. Il la regarde longtemps, comme s'il n'avait pas le droit d'y toucher. Enfin, il y pose la sienne."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne mérite pas que tu sois si gentille."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne suis pas gentille, je suis vexée. Je suis les deux. Tu peux me demander du temps, Raphaël. Tu peux me dire : « Je ne suis pas prêt. » Mais ne me cache plus de choses importantes. C'est la seule chose que je te demande."
+  },
+  {
+   "type": "text",
+   "value": "Ses doigts se resserrent, puis deviennent tout à fait immobiles."
+  },
+  {
+   "type": "text",
+   "value": "Sur scène, Marthe pousse l'une des échelles, qui roule bien droit, et tout le monde crie de joie. Nous ne nous retournons pas. J'attends sa réponse. Elle met du temps à venir, et elle est si basse que je la lis presque sur ses lèvres."
+  },
+  {
+   "type": "text",
+   "value": "— Oui."
+  },
+  {
+   "type": "text",
+   "value": "Je souris, soulagée. Je lui tapote la main avec la mouette tombée à côté de nous. Puis une idée me fait bondir de mon siège."
+  },
+  {
+   "type": "text",
+   "value": "— Mais alors, tu sais lire des plans ! Des vrais ! Quand on aura enfin le dossier des *Terrasses*, tu pourras tout nous expliquer !"
+  },
+  {
+   "type": "text",
+   "value": "Il n'a pas le temps de répondre. Au fond, les portes battantes s'ouvrent. Octave, parti prendre l'air avec sa trompette à la demande générale, remonte l'allée en agitant son téléphone. Il est si essoufflé que sa moustache frémit."
+  },
+  {
+   "type": "text",
+   "value": "— Yasmine ! Suzanne ! Tout le monde ! La mairie vient de répondre !"
+  },
+  {
+   "type": "text",
+   "value": "— Assieds-toi d'abord, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Impossible, je préside !"
+  },
+  {
+   "type": "text",
+   "value": "Il se tient quand même à un fauteuil. Yasmine saute de la scène, lit le message par-dessus son bras et pousse un cri qui réveille Monsieur Hublot."
+  },
+  {
+   "type": "text",
+   "value": "— Ils organisent une réunion publique ce vendredi 24, à dix-huit heures ! Le promoteur sera là !"
+  },
+  {
+   "type": "text",
+   "value": "La troupe applaudit. Suzanne lève son dé comme un trophée. Dans ma main, celle de Raphaël est devenue glacée. Je la serre pour la réchauffer."
+  },
+  {
+   "type": "text",
+   "value": "— Et les plans ? dis-je."
+  },
+  {
+   "type": "text",
+   "value": "Yasmine relève la tête, rayonnante."
+  },
+  {
+   "type": "text",
+   "value": "— Tous les plans seront montrés sur grand écran. Avec les études et le nom de l'architecte. Vendredi, Alma, on saura enfin qui est R. M. !"
+  }
+ ]
+}

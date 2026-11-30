@@ -1,0 +1,346 @@
+{
+ "number": 13,
+ "title": "Le fils",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "J'ai encore une graine de pissenlit collée au pouce quand je reconnais la voiture de Carole Vannier."
+  },
+  {
+   "type": "text",
+   "value": "Elle est garée sur la place du Marché-aux-Grains, tout près du banc bleu. Je suis descendu rendre une échelle pliante au concierge du 15, puis j'ai marché pour me calmer. Alma a fait pousser un jardin sur mon île. Et moi, Raphaël, j'ai applaudi avec les autres, derrière mon drap, en pensant à ma signature."
+  },
+  {
+   "type": "text",
+   "value": "Carole arrive par le trottoir, une chemise cartonnée sous le bras. Elle s'arrête net."
+  },
+  {
+   "type": "text",
+   "value": "— Raphaël ? Que faites-vous ici à cette heure ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je regarde mon immeuble."
+  },
+  {
+   "type": "text",
+   "value": "C'est vrai, et c'est encore une façon de cacher le reste. Je deviens très fort à cet exercice. Je n'en suis pas fier."
+  },
+  {
+   "type": "text",
+   "value": "— Et vous ? Que faites-vous ici un samedi, à presque vingt-trois heures ?"
+  },
+  {
+   "type": "text",
+   "value": "— J'essaie de nous éviter des ennuis."
+  },
+  {
+   "type": "text",
+   "value": "Elle ouvre sa portière et jette son sac sur le siège, à côté d'un paquet de biscuits entamé et d'une paire de bottes. Son téléphone vibre. Elle le retourne sans regarder qui l'appelle."
+  },
+  {
+   "type": "text",
+   "value": "— Carole, j'ai comparé les dossiers. Lundi, puis mardi. Mon projet avait deux étages et il était huit mètres plus au fond. Le jardin était ouvert à tous. Qui a tout changé ?"
+  },
+  {
+   "type": "text",
+   "value": "— Le projet a évolué. C'est courant."
+  },
+  {
+   "type": "text",
+   "value": "— Et l'étude de lumière ? Ce n'est pas la mienne."
+  },
+  {
+   "type": "text",
+   "value": "Sa main s'arrête sur la portière."
+  },
+  {
+   "type": "text",
+   "value": "— Le dossier contenait les pièces nécessaires."
+  },
+  {
+   "type": "text",
+   "value": "— Elle utilise une hauteur réduite et une distance fausse. J'ai travaillé trois semaines sur la vraie. Je reconnaîtrais mon étude entre mille. Qui a mis l'autre à sa place ?"
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez reçu le dossier complet en 2026. Vous l'avez signé."
+  },
+  {
+   "type": "text",
+   "value": "Elle l'a dit tout bas, sans triomphe. J'aurais préféré qu'elle crie."
+  },
+  {
+   "type": "text",
+   "value": "— Je l'ai signé sans le lire. C'est ma faute, et je la reconnaîtrai. Je vous demande ce qui s'est passé avant."
+  },
+  {
+   "type": "text",
+   "value": "— Demandez à votre père ce que coûte un mois de retard. Moi, on me demande des solutions. Le soir, le matin, le dimanche. On ne me demande jamais comment je dors."
+  },
+  {
+   "type": "text",
+   "value": "Pendant une seconde, son visage s'ouvre. Je vois la fatigue, et derrière elle, la peur. Je crois qu'elle va parler. Puis son téléphone vibre de nouveau et elle se redresse."
+  },
+  {
+   "type": "text",
+   "value": "— De toute façon, l'opposition va se calmer. Je viens de faire une offre à leur porte-parole."
+  },
+  {
+   "type": "text",
+   "value": "Mon corps comprend avant ma tête. Le froid me prend aux mains."
+  },
+  {
+   "type": "text",
+   "value": "— Quelle offre ?"
+  },
+  {
+   "type": "text",
+   "value": "— Un atelier magnifique, gratuit pendant cinq ans. Si elle quitte le collectif et renonce. Elle est décoratrice. Elle a perdu le sien. Tout le monde y gagne."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez essayé d'acheter Alma Roussel ?"
+  },
+  {
+   "type": "text",
+   "value": "Son prénom sort trop vite. Je regarde aussitôt la serrure du coffre, une poubelle, n'importe quoi. Carole n'y voit que de la colère."
+  },
+  {
+   "type": "text",
+   "value": "— Je lui ai proposé un arrangement. Elle n'a pas répondu. Elle a seulement failli me renverser une courge sur les pieds."
+  },
+  {
+   "type": "text",
+   "value": "Malgré moi, je vois très bien la scène. Et juste après, je vois le visage d'Alma devant une verrière. Elle m'a raconté l'affiche, les cartons, son départ précipité. Carole a trouvé l'endroit exact où appuyer."
+  },
+  {
+   "type": "text",
+   "value": "— Retirez cette offre."
+  },
+  {
+   "type": "text",
+   "value": "— Vous n'êtes pas encore directeur. Parlez-en à votre père."
+  },
+  {
+   "type": "text",
+   "value": "— C'est ce que je vais faire. Et je demande une vérification indépendante. Je vous l'écrirai cette nuit."
+  },
+  {
+   "type": "text",
+   "value": "Elle monte dans sa voiture et pose les deux mains sur le volant. Avant de partir, elle baisse la vitre."
+  },
+  {
+   "type": "text",
+   "value": "— Vous étiez loin, Raphaël. Pendant trois ans. C'est facile de revenir avec les mains propres."
+  },
+  {
+   "type": "text",
+   "value": "— Elles ne le sont pas."
+  },
+  {
+   "type": "text",
+   "value": "Elle ne trouve rien à répondre. Moi non plus, une fois seul."
+  },
+  {
+   "type": "text",
+   "value": "Je rentre sans passer par la ruelle. Au quatrième étage du 12, une lumière est allumée derrière le rideau. Je détourne les yeux. Ma lampe est éteinte, et ce qui se passe chez elle ne m'appartient pas. Je voudrais l'appeler. Mais pour lui dire quoi ? « Je sais déjà, pour l'atelier » ? Elle me demanderait comment. Il faudrait répondre, et je n'en ai pas le courage. Chaque mensonge a besoin d'un mur porteur, et je passe mes nuits à en construire."
+  },
+  {
+   "type": "text",
+   "value": "À la place, j'écris."
+  },
+  {
+   "type": "text",
+   "value": "Je garde seulement les faits. Je suis l'architecte signataire. L'étude de 2026 n'est pas de moi. Ses données ne correspondent pas au bâtiment. J'ai eu tort de signer sans vérifier. Je demande l'arrêt du chantier jusqu'à ce qu'un expert indépendant ait tout contrôlé. À une heure quarante, j'envoie le courrier à la direction et au service technique de Montreval Habitat."
+  },
+  {
+   "type": "text",
+   "value": "J'attends un grondement, un éclair, une conséquence. Un camion-poubelle passe. C'est tout."
+  },
+  {
+   "type": "text",
+   "value": "Dimanche, Alma m'écrit en fin de matinée. Elle va coudre des vagues au théâtre tout l'après-midi avec Bastien, et l'une d'elles ressemble à une choucroute. « Tu viens la sauver ? » Je réponds que j'ai une affaire de famille à régler. « Alors courage », écrit-elle, avec une petite renarde. Elle ne me parle pas de Carole. Elle a le droit de garder ça pour elle aussi longtemps qu'elle veut."
+  },
+  {
+   "type": "text",
+   "value": "À quinze heures, je pousse la porte du bureau de mon père. Il travaille le dimanche depuis que je sais lire l'heure. Aujourd'hui, il a ouvert les stores et enlevé sa veste grise. Au mur, il y a la photo de son premier chantier, un garage de deux places construit avec un ami et une brouette empruntée. Dessous, on a aligné les maquettes par ordre de hauteur."
+  },
+  {
+   "type": "text",
+   "value": "Mon courrier est imprimé sur le bureau. Il a souligné deux lignes, d'un trait bien droit. C'est lui qui m'a appris à tenir une règle."
+  },
+  {
+   "type": "text",
+   "value": "— Assieds-toi."
+  },
+  {
+   "type": "text",
+   "value": "— Je préfère rester debout."
+  },
+  {
+   "type": "text",
+   "value": "— Tu m'envoies une lettre en pleine nuit. Tu aurais pu m'appeler."
+  },
+  {
+   "type": "text",
+   "value": "— Quand je t'appelle, tu me parles de planning. Je finis par dire oui et je raccroche."
+  },
+  {
+   "type": "text",
+   "value": "Il fronce les sourcils, comme si la ligne était mauvaise."
+  },
+  {
+   "type": "text",
+   "value": "— Ton projet était joli, Raphaël. Mais avec deux étages, il ne tenait pas. Le bois a augmenté, les banques ont changé d'avis. On avait une usine neuve et des commandes qui s'annulaient. J'ai demandé plus de logements, c'est vrai. Je l'ai demandé souvent. Tu sais pourquoi ? Parce que le lundi matin, quand j'entre dans l'atelier, les gens me demandent s'il y aura du travail dans six mois."
+  },
+  {
+   "type": "text",
+   "value": "Il prend un petit cube de bois et le fait tourner entre ses doigts. Son pouce a gardé une cicatrice blanche, souvenir de son premier été de chantier."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai connu des patrons qui répondaient « on verra ». Après, on ne voyait rien, sauf la porte fermée. Moi, je voulais répondre oui."
+  },
+  {
+   "type": "text",
+   "value": "— Je sais, papa. Et les emplois comptent. Mais on ne peut pas les protéger avec une étude fausse."
+  },
+  {
+   "type": "text",
+   "value": "— Rien ne prouve que c'est un faux. Ce peut être une erreur d'annexe, une mauvaise version."
+  },
+  {
+   "type": "text",
+   "value": "— As-tu demandé à Carole d'où elle venait ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je lui ai demandé une solution."
+  },
+  {
+   "type": "text",
+   "value": "— Et quand elle te l'a apportée, tu lui as demandé comment elle l'avait trouvée ?"
+  },
+  {
+   "type": "text",
+   "value": "Le cube cesse de tourner."
+  },
+  {
+   "type": "text",
+   "value": "Mon père se tourne vers la fenêtre. Je connais ses colères et ses silences de négociation. Celui-ci est nouveau. Il dure plus longtemps qu'il ne le voudrait."
+  },
+  {
+   "type": "text",
+   "value": "— Je dirige une entreprise, dit-il enfin. Je ne vérifie pas chaque page."
+  },
+  {
+   "type": "text",
+   "value": "— Moi non plus, je n'ai pas vérifié. C'est justement ce que je me reproche."
+  },
+  {
+   "type": "text",
+   "value": "Il accuse le coup. J'en profite avant de perdre courage."
+  },
+  {
+   "type": "text",
+   "value": "— Sais-tu que, hier soir, Carole a proposé un atelier gratuit à la porte-parole des voisins ? Pour qu'elle abandonne."
+  },
+  {
+   "type": "text",
+   "value": "Il se retourne d'un coup."
+  },
+  {
+   "type": "text",
+   "value": "— Quoi ?"
+  },
+  {
+   "type": "text",
+   "value": "— Pendant cinq ans. C'est Carole qui me l'a dit."
+  },
+  {
+   "type": "text",
+   "value": "— Je n'ai jamais autorisé ça."
+  },
+  {
+   "type": "text",
+   "value": "Je le crois. Son cou a rougi, et il cherche déjà ses lunettes pour vérifier quelque chose dans son agenda. Mon père aime gagner, mais il aime aussi raconter comment il a gagné. Cette histoire-là, il ne pourrait la raconter à personne."
+  },
+  {
+   "type": "text",
+   "value": "— Je verrai Carole dans la semaine. Je n'achète pas les gens. En quoi cette personne te concerne-t-elle ?"
+  },
+  {
+   "type": "text",
+   "value": "Le moment est là, juste devant moi. Je n'aurais qu'à dire : je l'aime. Mais elle ne sait pas encore qui je suis. Je refuse que mon père apprenne cela avant elle et qu'il en fasse un problème de chantier."
+  },
+  {
+   "type": "text",
+   "value": "— C'est une voisine du Carré, et on a voulu la faire taire. Cela devrait te suffire."
+  },
+  {
+   "type": "text",
+   "value": "— Cela me suffit pour l'offre. Pas pour le reste."
+  },
+  {
+   "type": "text",
+   "value": "Je pose les deux mains sur le dossier de la chaise. Je suis toujours debout, et il le remarque."
+  },
+  {
+   "type": "text",
+   "value": "— Arrête le chantier. Quelques semaines. Fais venir un expert qui ne nous doit rien. S'il me donne tort, je m'excuserai devant tout le service technique."
+  },
+  {
+   "type": "text",
+   "value": "— Quelques semaines, et on perd les premiers acheteurs. Demain, on pose le troisième étage. La grue est réservée, les équipes sont prêtes."
+  },
+  {
+   "type": "text",
+   "value": "— Papa, des gens habitent derrière."
+  },
+  {
+   "type": "text",
+   "value": "— Et des gens en vivent devant ! Tu crois que je ne pense à personne ?"
+  },
+  {
+   "type": "text",
+   "value": "Sa voix frappe les vitres. Il repose le cube trop fort et une petite maquette vacille. Nous tendons la main en même temps pour la rattraper. Nos doigts se touchent sur un toit grand comme un timbre. Pendant une seconde, j'ai huit ans, et il me montre comment coller deux murs bien droits. Puis il retire sa main."
+  },
+  {
+   "type": "text",
+   "value": "— La mairie recevra mon signalement demain, dis-je. J'assumerai ce qui me concerne."
+  },
+  {
+   "type": "text",
+   "value": "— Envoie-le. C'est ton droit. Les services mettront des semaines à l'examiner. En attendant, les travaux sont autorisés et ils continuent."
+  },
+  {
+   "type": "text",
+   "value": "Il ouvre un tiroir et en sort un document relié, qu'il fait glisser vers moi. Sur la couverture, je lis « Accord final ». Je connais ce texte. L'architecte y confirme par écrit que l'immeuble respecte les études. Avec cette signature, mon père pourra vendre les logements. Sans elle, la grue peut encore travailler quelque temps, mais les clés restent dans le tiroir."
+  },
+  {
+   "type": "text",
+   "value": "Mon nom est déjà imprimé sous la ligne vide."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne peux pas confirmer ça."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as une semaine pour te calmer et comprendre ce que tu risques de détruire. Toute ma vie, j'ai construit cette maison pour te la confier."
+  },
+  {
+   "type": "text",
+   "value": "Je pense à toutes les fois où j'ai répondu oui simplement parce qu'il avait l'air fatigué. Aujourd'hui, il a l'air fatigué. Je ne dis pas oui. Je n'arrive pas non plus à prononcer l'autre mot."
+  },
+  {
+   "type": "text",
+   "value": "Mon père remet sa veste grise, bouton après bouton. Le père s'en va, et le patron prend sa place."
+  },
+  {
+   "type": "text",
+   "value": "— Le 27, tu signes l'accord final, ou je cherche un autre successeur."
+  }
+ ]
+}

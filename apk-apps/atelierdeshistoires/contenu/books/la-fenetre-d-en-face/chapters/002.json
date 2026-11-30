@@ -1,0 +1,218 @@
+{
+ "number": 2,
+ "title": "La Renarde et le Veilleur",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Le phare éclaire la nuit d'en face, et moi, je reste plantée derrière mon drap, la bouche ouverte et une pince à linge à la main."
+  },
+  {
+   "type": "text",
+   "value": "— Alma, souffle Suzanne depuis son étage. Je crois que c'est pour toi."
+  },
+  {
+   "type": "text",
+   "value": "— Pour moi ?"
+  },
+  {
+   "type": "text",
+   "value": "— Ta renarde regarde la mer. Quelqu'un vient d'y mettre un phare. Tu veux un plan ?"
+  },
+  {
+   "type": "text",
+   "value": "Je rallume ma lampe. Mes doigts ne trouvent plus la baguette, puis la trouvent dans le mauvais sens. La renarde revient sur le drap la tête en bas. Je la retourne."
+  },
+  {
+   "type": "text",
+   "value": "— Elle faisait le poirier ! explique la voix du gratin à ceux du 12."
+  },
+  {
+   "type": "text",
+   "value": "De l'autre côté, une silhouette sort sur le balcon du phare. C'est un petit homme en long manteau, coiffé d'un bonnet, qui tient une lanterne. Il se penche, la main en visière, comme s'il avait entendu un bruit suspect. Puis il aperçoit ma renarde, sursaute et court se cacher dans sa cabine. Son bonnet reste dehors, suspendu dans l'air."
+  },
+  {
+   "type": "text",
+   "value": "La rue éclate de rire. Une main de papier sort, reprend le bonnet et claque la porte."
+  },
+  {
+   "type": "text",
+   "value": "— Il est timide ! crie Octave, qui voit parfaitement, cette fois. Enfin un spectacle du bon côté !"
+  },
+  {
+   "type": "text",
+   "value": "Ma renarde s'incline très bas. La porte s'entrouvre. Le bonhomme incline son bonnet, plus bas encore. Elle recommence. Lui aussi. Nous échangeons sept révérences, jusqu'à ce que son pied s'accroche à la rambarde. Le bonhomme se fige, secoue la jambe et finit par se redresser dignement. Cela ne peut pas être prévu. Celui qui tient la baguette doit transpirer autant que moi."
+  },
+  {
+   "type": "text",
+   "value": "— C'est un veilleur, dis-je pour le public. Il garde la lumière."
+  },
+  {
+   "type": "text",
+   "value": "En face, le bonhomme approuve de la tête. Il s'appelle donc le Veilleur, et je viens de le baptiser devant toute la rue."
+  },
+  {
+   "type": "text",
+   "value": "La Renarde lui pose sa question. Je découpe un soleil à toute vitesse et je le fais descendre derrière ma pile de livres. Elle le cherche partout, puis se tourne vers l'île et hausse les épaules. Je n'ai jamais appris à faire hausser les épaules à un renard. Cela consiste surtout à secouer le papier."
+  },
+  {
+   "type": "text",
+   "value": "Le Veilleur disparaît. Il revient avec une échelle, monte jusqu'à la lampe du phare et fouille à l'intérieur. Il en sort un poisson, puis une chaussette, puis un deuxième poisson, qui porte la première chaussette. Suzanne rit tellement qu'elle doit demander une pause. À la fin, il montre ses mains vides. Le soleil n'est pas chez lui. Il a l'air sincèrement désolé."
+  },
+  {
+   "type": "text",
+   "value": "Alors la Renarde trempe une patte dans la mer. Pour la faire reculer, je froisse une bande de papier en grosse vague. Lui tend les bras vers elle, fait un pas au bord du rocher, puis s'arrête. Un pied en avant, un pied en arrière. Son bonhomme voudrait partir, on le voit à sa façon de se pencher. Il finit par reculer contre sa tour."
+  },
+  {
+   "type": "text",
+   "value": "Personne ne rit, cette fois."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'ose pas quitter son île, murmure Suzanne."
+  },
+  {
+   "type": "text",
+   "value": "Le Veilleur soulève sa lanterne. La lumière du phare grandit, et sur le drap d'en face, une longue bande claire s'étire dans ma direction. Je comprends l'idée et je fais asseoir la Renarde juste au bord, face à elle. Puisqu'il ne peut pas venir, il l'éclaire. Puisqu'elle ne peut pas traverser, elle lui tient compagnie."
+  },
+  {
+   "type": "text",
+   "value": "Un bourdonnement monte, toutes les fenêtres clignotent, et la rue des Lanternes se rallume d'un seul coup."
+  },
+  {
+   "type": "text",
+   "value": "Mon réfrigérateur reprend son discours. Quelqu'un crie « Le gratin ! ». Les gens s'applaudissent d'une fenêtre à l'autre comme s'ils avaient réparé la ligne eux-mêmes."
+  },
+  {
+   "type": "text",
+   "value": "— Service rétabli ! annonce Octave. Merci d'avoir voyagé avec nous. Bonne nuit à tous. Madame Suzanne, si vous avez besoin de quoi que ce soit, je suis juste au-dessous de vous."
+  },
+  {
+   "type": "text",
+   "value": "— Je le sais, Octave. Je vous entends jouer."
+  },
+  {
+   "type": "text",
+   "value": "— Vous aimez ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je vous entends."
+  },
+  {
+   "type": "text",
+   "value": "Les volets se ferment un à un. Il est presque vingt-trois heures. Bientôt, il ne reste que le goutte-à-goutte des gouttières et, en face, un drap encore éclairé. Il y a une lampe électrique derrière, maintenant, blanche et nette. Je branche la mienne, dont l'ampoule ne chauffe pas. Je pourrais l'appeler. Vingt mètres, cela se traverse en criant son nom. Mais la rue se couche, et je n'ai pas envie de crier. Je n'ai pas non plus envie de savoir tout de suite à qui appartiennent ces mains. La Renarde fait signe au Veilleur, et il lui répond."
+  },
+  {
+   "type": "text",
+   "value": "Nous continuons tous les deux, sans public. Il fabrique un bateau, qui coule aussitôt. Je lui envoie un cygne, qui coule aussi, par solidarité. Il fait naître une baleine avec ses deux mains jointes. Elles sont grandes, avec des doigts souples, et le bout du pouce gauche fait l'œil. Je réponds avec mon crapaud. Le Veilleur consulte une sorte de livre, regarde le crapaud, reprend son livre, puis me montre... une moufle. Il suivait donc depuis le début."
+  },
+  {
+   "type": "text",
+   "value": "Je ris toute seule, le front contre le mur."
+  },
+  {
+   "type": "text",
+   "value": "Pourtant, je regarde le bord de mon drap, celui où j'ai enlevé une pince tout à l'heure, et je pense à l'autre côté de la vitre. Il y a là une personne que je ne connais pas. Elle vit là, elle rentre, elle dort, elle a peut-être passé une sale journée. Un drap, c'est bien pour jouer. Il nous faut aussi quelque chose pour dire quand on joue."
+  },
+  {
+   "type": "text",
+   "value": "Je prends une feuille et je découpe une petite fenêtre avec deux rideaux qui s'ouvrent vraiment. Les charnières sont deux plis. La Renarde s'assied à côté. J'ouvre les rideaux, et elle agite la patte. Je les ferme, et elle se roule en boule, la queue sur le nez, tranquille. Je les ouvre de nouveau : elle fait signe. Je les ferme : elle dort."
+  },
+  {
+   "type": "text",
+   "value": "En face, pendant quelques secondes, rien ne bouge. Puis le Veilleur ressort avec sa propre fenêtre. Elle est si bien tracée que la mienne a l'air d'avoir été mordue. Il ouvre ses rideaux, et le phare s'allume. Il les ferme, et le phare s'éteint. Il s'arrête, réfléchit et ajoute une scène. Derrière ses rideaux fermés, la Renarde approche. Il l'a découpée exprès, une toute petite renarde à la queue énorme. Elle voit les rideaux, n'essaie pas de regarder derrière et repart en trottinant. Une lune traverse le drap, puis un soleil. Elle revient, les rideaux sont ouverts, et le Veilleur la salue. Aucune fâcherie, aucune explication à donner."
+  },
+  {
+   "type": "text",
+   "value": "Un rideau ouvert veut dire « je suis là ». Un rideau fermé, « pas ce soir ». Il a tout compris, et il a même ajouté la phrase qui me manquait."
+  },
+  {
+   "type": "text",
+   "value": "Je fais oui avec toute la Renarde. Il me faut encore une fin, parce que sinon, nous serons debout à l'aube. Je coupe ma lampe, je la rallume, je la coupe et je la rallume. Deux éclats. Puis la Renarde bâille."
+  },
+  {
+   "type": "text",
+   "value": "Le phare répond. Un éclat. Deux."
+  },
+  {
+   "type": "text",
+   "value": "Bonne nuit."
+  },
+  {
+   "type": "text",
+   "value": "Je décroche le drap et je ferme mon vrai rideau, celui en velours vert bouteille, en me dépêchant comme si j'avais reçu un cadeau à mettre à l'abri. Dans le noir, je marche encore sur le nénuphar."
+  },
+  {
+   "type": "text",
+   "value": "Le dimanche, je dors jusqu'à dix heures et le pélican a toujours treize plumes et demie. Je le termine avec une énergie qui m'inquiète. Vers midi, j'appelle mes parents."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as une voix bizarre, dit ma mère."
+  },
+  {
+   "type": "text",
+   "value": "— C'est la colle."
+  },
+  {
+   "type": "text",
+   "value": "— La colle te rend joyeuse ? s'étonne mon père, sur l'autre téléphone. Mireille, il faut aérer chez elle."
+  },
+  {
+   "type": "text",
+   "value": "Je promets d'aérer. Je descends jeter mes chutes de papier en fredonnant une musique qui n'existe pas. Je ne cherche pas à savoir qui vit au quatrième du 15. Je passe devant son entrée sans regarder les sonnettes. Enfin, je regarde mes chaussures avec beaucoup d'application. S'il veut me donner son nom, il me le donnera."
+  },
+  {
+   "type": "text",
+   "value": "Suzanne est au bord de la ruelle, en gilet lavande, son chignon déjà de travers. Monsieur Hublot dort dans son panier à commissions, par-dessus les poireaux. Elle ne me demande même pas si j'ai bien dormi. Elle lève le menton vers la palissade."
+  },
+  {
+   "type": "text",
+   "value": "— Ils ont accroché ça hier matin, je crois. Avec la pluie, personne n'est venu voir. Mes lunettes sont là-haut. Lis-moi donc."
+  },
+  {
+   "type": "text",
+   "value": "Une affiche neuve est fixée sur les planches. J'ai déjà vu le grand dessin du projet, toujours le même : un immeuble flou entre des arbres très heureux. Dessous, il est écrit *Les Terrasses, par Montreval Habitat*. On nous a promis « des informations précises » tout l'été. Le collectif a demandé les plans complets à la mairie, qui a du retard et nous répond de patienter. Les voici donc, les informations précises, dans un tableau aux cases bleues."
+  },
+  {
+   "type": "text",
+   "value": "— « Construction en modules de bois, dis-je. Un étage posé chaque lundi. Premier étage : 6 septembre. »"
+  },
+  {
+   "type": "text",
+   "value": "— C'est demain, constate Suzanne."
+  },
+  {
+   "type": "text",
+   "value": "— « Deuxième étage : 13 septembre. Troisième : 20 septembre. Quatrième : 27 septembre. Cinquième et dernier étage : 4 octobre. »"
+  },
+  {
+   "type": "text",
+   "value": "Je me tais. Sous mes doigts, l'affiche fait des cloques là où la pluie est passée."
+  },
+  {
+   "type": "text",
+   "value": "J'ai déjà perdu un lieu de cette façon. C'était mon premier atelier, avec une verrière sous laquelle même mes ratés semblaient réussis. Un mardi, une affiche sur la porte : vendu. Le vendredi, j'empilais mes décors sur le trottoir. Depuis, j'ai peur des affiches bien imprimées."
+  },
+  {
+   "type": "text",
+   "value": "Je compte les étages sur la façade du 12. Le premier. Le deuxième, celui d'Octave. Le troisième, avec les tomates de Suzanne. Je lève encore les yeux, jusqu'à ma fenêtre. Je me retourne vers le 15, et je recommence jusqu'à un rideau gris, que je ne regarde pas plus longtemps."
+  },
+  {
+   "type": "text",
+   "value": "La distance entre les deux est juste là, devant moi. En plein milieu."
+  },
+  {
+   "type": "text",
+   "value": "— Alma ? dit Suzanne. Tu es toute blanche."
+  },
+  {
+   "type": "text",
+   "value": "— Le quatrième étage, dis-je. Il arrivera juste à notre hauteur. Dans moins de quatre semaines, on ne verra plus rien. Ni le ciel, ni le 15."
+  },
+  {
+   "type": "text",
+   "value": "Ni le phare."
+  }
+ ]
+}
