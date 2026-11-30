@@ -357,7 +357,25 @@
    "chapterCount": 30,
    "coverVersion": "3c677b3c90",
    "featured": false
+  },
+  {
+   "id": "la-voix-du-lac",
+   "publishedAt": "2026-11-30T15:02:56Z",
+   "order": 18,
+   "title": "La voix du lac",
+   "author": "FouLaude",
+   "cover": "books/la-voix-du-lac/cover.webp",
+   "summary": "Maya, 28 ans, écoute les lacs : c'est son métier. Pourtant, elle n'est jamais revenue à Valsombre, où son frère Elias a disparu douze ans plus tôt. Quand l'eau se met à baisser sans explication, on lui demande d'enregistrer ce qui se passe au fond. Le premier soir, sur la vieille radio d'Elias, un homme appelle au secours. Elle traverse la brume en barque pour le sauver. Mais il est chez lui, sain et sauf, et n'a appelé personne. Le lendemain, à la même minute, il tombe à l'eau et crie exactement les mêmes mots. Le lac fait entendre des appels à l'aide vingt-quatre heures avant qu'ils ne soient lancés. Avec Noam, le gardien du lac, Maya tente de sauver ceux qu'elle entend. Mais chaque vie sauvée brouille les messages suivants. Elias avait découvert ce secret, et quelqu'un de sa famille sait ce qui lui est arrivé. Puis, un soir, Maya reconnaît la voix qui appelle au secours. C'est la sienne. Que feriez-vous si vous entendiez votre propre appel à l'aide, vingt-quatre heures avant de le lancer ?",
+   "categories": [
+    "science-fiction"
+   ],
+   "tags": [],
+   "status": "ongoing",
+   "updatedAt": "2026-11-30T15:02:56Z",
+   "chapterCount": 0,
+   "coverVersion": "e1f4cdf4c4",
+   "featured": false
   }
  ],
- "updatedAt": "2026-11-30T06:55:41Z"
+ "updatedAt": "2026-11-30T15:02:56Z"
 }
