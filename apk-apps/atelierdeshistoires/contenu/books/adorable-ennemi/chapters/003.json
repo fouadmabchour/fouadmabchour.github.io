@@ -1,0 +1,338 @@
+{
+ "number": 3,
+ "title": "Trente jours",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Il est vingt heures dix, le cabinet est fermé, et cet après-midi, mon nom vous a fait reculer, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "J'ouvre pourtant la porte en grand. Le métier est un réflexe chez moi, et Sacha se tient comme quelqu'un qui n'a pas dormi du bon côté depuis des semaines. J'allume toutes les lampes de l'accueil et je lui désigne une chaise. Moi, je m'assieds derrière le comptoir. Un mètre de bois verni entre nous me paraît un minimum."
+  },
+  {
+   "type": "text",
+   "value": "— Pourquoi moi ? Vous avez Agnès. Vous avez Yann, qui ne ferait pas peur à une tourterelle."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez vu mon épaule, et vous n'avez rien dit devant Victor."
+  },
+  {
+   "type": "text",
+   "value": "— Je n'avais rien à dire."
+  },
+  {
+   "type": "text",
+   "value": "— Vous en aviez très envie. Pas à propos de mon épaule. À propos de moi. Vous auriez pu vous venger en une phrase."
+  },
+  {
+   "type": "text",
+   "value": "Je range une pile de fiches déjà rangée. Il m'observe avec une attention gênante."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne me venge pas avec la santé des gens, dis-je. Expliquez-moi ce qui vous amène, sans me faire de démonstration. Vous gardez votre blouson et vous restez assis."
+  },
+  {
+   "type": "text",
+   "value": "— Vous êtes toujours aussi accueillante ?"
+  },
+  {
+   "type": "text",
+   "value": "— Après vingt heures, je suis dans un bon jour."
+  },
+  {
+   "type": "text",
+   "value": "Il frotte son pouce contre son genou. Il raconte par petites phrases, en fixant le porte-parapluies. Une douleur qui revient depuis l'hiver. Des entraînements où il fait semblant de se concentrer sur sa gauche. Des nuits courtes, et des sourires chaque fois que Victor lui demande si tout va bien."
+  },
+  {
+   "type": "text",
+   "value": "— Depuis quand n'en parlez-vous à personne ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je vous en parle, là."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez mis du temps à choisir. Vous auriez pu trouver quelqu'un que vous détestez moins."
+  },
+  {
+   "type": "text",
+   "value": "— Justement. Vous, je suis sûr que vous n'allez pas me ménager."
+  },
+  {
+   "type": "text",
+   "value": "L'argument est stupide. Il me touche quand même, et je m'en veux aussitôt. Je prends une feuille propre, un stylo, et je retrouve ma voix de travail."
+  },
+  {
+   "type": "text",
+   "value": "— Voici comment ça se passe. Premièrement, tout ce que vous confiez ici est protégé par le secret professionnel. Je ne le répéterai ni à Victor, ni à votre famille, ni à la presse, ni à votre pire ennemi."
+  },
+  {
+   "type": "text",
+   "value": "— Ce serait vous."
+  },
+  {
+   "type": "text",
+   "value": "— Alors, ça tombe bien, je suis déjà au courant. Deuxièmement, je ne commence rien sans un avis médical. Ce soir, je ne touche pas à votre épaule et je ne devine rien. Il faut un vrai examen."
+  },
+  {
+   "type": "text",
+   "value": "Son visage se ferme."
+  },
+  {
+   "type": "text",
+   "value": "— Un médecin va me dire d'arrêter."
+  },
+  {
+   "type": "text",
+   "value": "— Un médecin va vous dire ce qu'il y a. Pour l'instant, vous négociez avec quelque chose que vous ne connaissez même pas."
+  },
+  {
+   "type": "text",
+   "value": "— Je boxe le 10 avril au Palais des Vagues, contre Ruben Aldana. Vous savez ce que ça représente ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non, et je ne veux pas le savoir."
+  },
+  {
+   "type": "text",
+   "value": "— Le meilleur poids moyen de sa génération. Si je gagne, le club est sauvé et je passe devant trois types du classement. J'ai vingt-sept ans. Des occasions comme celle-là, il n'y en a pas une tous les matins dans la boîte aux lettres."
+  },
+  {
+   "type": "text",
+   "value": "Vingt-sept ans. J'en ai vingt-cinq. Nous devrions parler de loyers et de vacances, pas d'une épaule qui décide de sa vie. Je pose mon stylo."
+  },
+  {
+   "type": "text",
+   "value": "— Écoutez-moi bien. Je ne peux pas vous promettre ce combat. Personne d'honnête ne peut vous le promettre ce soir. Si la médecin dit non, ce sera non, et je ne vous aiderai pas à contourner sa réponse. C'est clair ?"
+  },
+  {
+   "type": "text",
+   "value": "— Comme de l'eau de port."
+  },
+  {
+   "type": "text",
+   "value": "— C'est-à-dire ?"
+  },
+  {
+   "type": "text",
+   "value": "— Pas très clair, mais on sait que c'est froid."
+  },
+  {
+   "type": "text",
+   "value": "Je me mords la joue pour ne pas rire. J'envoie un message à Agnès, sans donner de nom. Elle me répond en moins d'une minute avec le numéro de la Dre Samira Belkacem, médecin du sport indépendante. Elle précise : « Elle se lève avant les mouettes, et elle réserve toujours des créneaux urgents. » J'écris les coordonnées et je pousse le papier vers Sacha."
+  },
+  {
+   "type": "text",
+   "value": "— C'est vous qui appelez. C'est votre épaule."
+  },
+  {
+   "type": "text",
+   "value": "Il sort son téléphone, le repose, le reprend. Puis il se lève et téléphone près de la fenêtre, d'une voix que je ne lui connais pas, presque timide. Quand il raccroche, il a un rendez-vous pour le lendemain, à huit heures trente."
+  },
+  {
+   "type": "text",
+   "value": "— Voilà. Vous êtes contente ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je suis rassurée. Un kiné content, c'est un kiné qui s'en va déjeuner à l'heure."
+  },
+  {
+   "type": "text",
+   "value": "Il reste planté devant la vitre. Dans la cour obscure, l'enseigne au phare répand un rond de lumière sur les pavés. Je garde les yeux sur lui pour ne pas la regarder."
+  },
+  {
+   "type": "text",
+   "value": "— De toute façon, je ne tiendrai pas, dit-il."
+  },
+  {
+   "type": "text",
+   "value": "— Vous ne tiendrez pas quoi ?"
+  },
+  {
+   "type": "text",
+   "value": "— Les consignes. « Reposez-vous, ne faites pas ci, évitez ça. » Je connais mon caractère. Trois jours, et je recommence."
+  },
+  {
+   "type": "text",
+   "value": "— Au moins, vous êtes franc."
+  },
+  {
+   "type": "text",
+   "value": "— Je vous gagne du temps."
+  },
+  {
+   "type": "text",
+   "value": "— Vous vous trouvez des excuses avant même d'avoir des consignes. C'est assez rapide, je dois le reconnaître."
+  },
+  {
+   "type": "text",
+   "value": "Il se retourne, piqué. J'ai trouvé le bouton, et je n'ai pas eu besoin d'une chaîne stéréo."
+  },
+  {
+   "type": "text",
+   "value": "— Je peux tenir aussi longtemps que je veux, dit-il."
+  },
+  {
+   "type": "text",
+   "value": "— Trois jours, d'après un expert que je viens d'entendre."
+  },
+  {
+   "type": "text",
+   "value": "— Un mois."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne vous crois pas."
+  },
+  {
+   "type": "text",
+   "value": "— On parie ?"
+  },
+  {
+   "type": "text",
+   "value": "Je devrais répondre que nous ne sommes pas à la récréation. Mais il a la même lueur dans l'œil qu'au moment où nous négocions les horaires, et pour la première fois depuis qu'il est entré, il se tient droit. J'ai vu des patients suivre des mois de rééducation pour danser au mariage de leur fille, d'autres pour cueillir eux-mêmes leurs cerises. Chacun a besoin de son cerisier."
+  },
+  {
+   "type": "text",
+   "value": "— Pas d'argent, dis-je. Pas de gage ridicule."
+  },
+  {
+   "type": "text",
+   "value": "— Dommage, j'avais déjà choisi votre trombone."
+  },
+  {
+   "type": "text",
+   "value": "— Et surtout, ce pari n'a rien à voir avec vos soins. Que vous gagniez, que vous perdiez ou que vous déchiriez la feuille ce soir, vous serez soigné de la même manière. Et vous pouvez l'arrêter quand vous voulez."
+  },
+  {
+   "type": "text",
+   "value": "— D'accord. Trente jours ?"
+  },
+  {
+   "type": "text",
+   "value": "Je consulte le calendrier mural offert par la boulangerie. Mars y est illustré par une brioche à l'air mélancolique."
+  },
+  {
+   "type": "text",
+   "value": "— Du 1er au 30 mars, aujourd'hui compris. Vous ne vous êtes plus entraîné depuis cet après-midi ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je n'ai pas touché un sac depuis la fanfare. Vous m'avez coupé l'envie."
+  },
+  {
+   "type": "text",
+   "value": "— Alors, ce soir compte comme le jour 1, sous réserve de l'examen de demain. S'il change quoi que ce soit, on recommence cette feuille ou on la jette. Pendant trente jours, vous respectez toutes les consignes de la médecin. Toutes, même celles qui vous semblent idiotes."
+  },
+  {
+   "type": "text",
+   "value": "— Et si je triche une seule fois ?"
+  },
+  {
+   "type": "text",
+   "value": "Il a posé la question avec légèreté, mais ses doigts se sont immobilisés."
+  },
+  {
+   "type": "text",
+   "value": "— Qu'est-ce qui vous ferait assez peur pour vous en empêcher ? dis-je."
+  },
+  {
+   "type": "text",
+   "value": "Il ne répond pas tout de suite. À l'étage, un tuyau se met à chanter, puis renonce."
+  },
+  {
+   "type": "text",
+   "value": "— Le dire aux miens, lâche-t-il. Si je triche, je dis tout à mon équipe. Moi-même. En face."
+  },
+  {
+   "type": "text",
+   "value": "— Vous êtes certain ? C'est à vous de le proposer, je ne l'aurais pas demandé."
+  },
+  {
+   "type": "text",
+   "value": "— Certain."
+  },
+  {
+   "type": "text",
+   "value": "— Dans ce cas, comprenez bien une chose. Cet engagement, vous le prenez envers vous-même. Si vous trichez et que vous vous taisez, je me tairai aussi. Je ne parlerai jamais à votre place, quoi qu'il arrive. Vous n'aurez jamais à vous méfier de moi."
+  },
+  {
+   "type": "text",
+   "value": "Il m'étudie longuement. Il cherche le piège, je le vois faire, il tourne autour de ma phrase pour en trouver la faille. Je le laisse tourner. Elle est solide de tous les côtés."
+  },
+  {
+   "type": "text",
+   "value": "— Et moi, demande-t-il enfin, qu'est-ce que je gagne ?"
+  },
+  {
+   "type": "text",
+   "value": "— Un corps qu'on écoute enfin. C'est beaucoup."
+  },
+  {
+   "type": "text",
+   "value": "— C'est ce que je gagne avec la médecin. Je parle du pari. Qu'est-ce qui vous ferait peur, à vous ?"
+  },
+  {
+   "type": "text",
+   "value": "Je n'aurais pas dû lui apprendre cette question. Je regarde la brioche, les stylos, le porte-parapluies. Je sens mon pouls au creux du poignet."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne suis pas entrée dans une salle de boxe depuis six ans, dis-je. Je n'ai pas regardé un seul combat, même à la télévision."
+  },
+  {
+   "type": "text",
+   "value": "Il ne se moque pas. Je lui en suis reconnaissante, ce qui ne m'arrange pas du tout."
+  },
+  {
+   "type": "text",
+   "value": "— Vous n'avez pas à jouer ça, dit-il. Prenez autre chose. On a dit pas de gage gênant."
+  },
+  {
+   "type": "text",
+   "value": "S'il avait insisté, j'aurais refusé. Il vient de m'ouvrir une porte pour que je puisse sortir. Je pense à la rayure en forme d'éclair, au chemin que je fais depuis six ans, la tête baissée, pour éviter des affiches. Il a mis sa peur sur la table. J'aimerais, rien qu'une fois, être capable de poser la mienne à côté."
+  },
+  {
+   "type": "text",
+   "value": "— Si vous tenez trente jours, dis-je, et si le combat a bien lieu avec l'accord des médecins, j'irai vous voir boxer le 10 avril. Mais si je vous dis que je ne peux pas, vous n'insisterez pas."
+  },
+  {
+   "type": "text",
+   "value": "— Je n'insisterai pas. Parole."
+  },
+  {
+   "type": "text",
+   "value": "J'écris les phrases en deux exemplaires. Aucun mot sur son épaule, aucun détail médical : deux noms, des dates, le mot « consignes » et nos deux engagements. Il exige d'ajouter « sans fanfare ». J'exige « sans mauvaise foi ». Nous barrons les deux, faute de pouvoir les tenir. Je détache le mois de mars du calendrier de la boulangerie et je lui tends la brioche triste."
+  },
+  {
+   "type": "text",
+   "value": "— Vous cocherez vous-même, chaque soir. Personne ne le fera à votre place."
+  },
+  {
+   "type": "text",
+   "value": "— Et si je mens à la brioche ?"
+  },
+  {
+   "type": "text",
+   "value": "— Regardez-la. Vous oseriez ?"
+  },
+  {
+   "type": "text",
+   "value": "Il prend le stylo de la main gauche et signe avec application, en tirant un peu la langue. C'est affreux, on dirait un sismographe. Je signe à mon tour. Kerval et Vidal, l'un sous l'autre, sur la même feuille. Il y a six heures, j'aurais juré que c'était impossible."
+  },
+  {
+   "type": "text",
+   "value": "Je plie mon exemplaire pour le ranger dans mon carnet. Sacha glisse le sien dans son bomber, avec le calendrier. Sur le seuil, il se retourne. La lumière du phare découpe ses cheveux en bataille et, pour la première fois de la soirée, il sourit franchement."
+  },
+  {
+   "type": "text",
+   "value": "— Au fait, Vidal. Pas de place tout en haut, cachée derrière un poteau. Vous viendrez au bord du ring. Au premier rang."
+  }
+ ]
+}

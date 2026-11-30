@@ -1,0 +1,366 @@
+{
+ "number": 8,
+ "title": "Respirer",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Vidal, je suis là. Je ne m'approche pas."
+  },
+  {
+   "type": "text",
+   "value": "La voix de Sacha arrive de loin, pourtant il n'est qu'à trois pas. Mes mains refusent de descendre. Je suis kinésithérapeute, j'apprends chaque jour aux gens à desserrer leurs épaules, et les miennes viennent de se changer en béton."
+  },
+  {
+   "type": "text",
+   "value": "— Firmin, on ne touche plus à la cloche, s'il te plaît ! Et ferme la porte !"
+  },
+  {
+   "type": "text",
+   "value": "Le seau racle le sol, le battant se referme. Le triangle d'ombre disparaît."
+  },
+  {
+   "type": "text",
+   "value": "— Est-ce que je peux vous aider ? demande Sacha."
+  },
+  {
+   "type": "text",
+   "value": "Je réussis à hocher la tête."
+  },
+  {
+   "type": "text",
+   "value": "— Vous voulez que les autres restent ?"
+  },
+  {
+   "type": "text",
+   "value": "Je la secoue."
+  },
+  {
+   "type": "text",
+   "value": "Il ne se retourne même pas. Rose a déjà compris."
+  },
+  {
+   "type": "text",
+   "value": "— Les enfants, le thermos part dans la salle d'attente d'Agnès, déclare-t-elle. Le dernier arrivé lave les tasses."
+  },
+  {
+   "type": "text",
+   "value": "Leurs pas s'éloignent sans qu'aucun d'eux me dévisage. En passant, elle pose mes gants sur le banc, à portée de ma main. La cour se vide. Sacha s'accroupit là où il est, pour que je n'aie pas à lever la tête."
+  },
+  {
+   "type": "text",
+   "value": "— Je peux vous parler, ou me taire. Je suis meilleur pour parler, mais je peux essayer l'autre."
+  },
+  {
+   "type": "text",
+   "value": "— Parlez, dis-je dans un souffle."
+  },
+  {
+   "type": "text",
+   "value": "— Il y a trois pots de géraniums. Le plus petit est mort, mais Firmin refuse de l'admettre. Il l'arrose tous les mardis. Il lui a même acheté un tuteur."
+  },
+  {
+   "type": "text",
+   "value": "Je cherche le petit pot. Une tige brune, droite comme un soldat, est attachée à une baguette. L'air entre un peu plus bas."
+  },
+  {
+   "type": "text",
+   "value": "— Il l'a appelé comment ? demandé-je."
+  },
+  {
+   "type": "text",
+   "value": "— Patience. C'est le seul membre du club qui n'a jamais manqué un entraînement."
+  },
+  {
+   "type": "text",
+   "value": "Quelque chose qui ressemble à un rire m'échappe, puis à un sanglot. Je m'assois sur le banc. Je sens le bois froid à travers mon manteau et les pavés sous mes semelles. Peu à peu, mes mains redeviennent des mains. Elles tremblent encore, mais elles m'obéissent."
+  },
+  {
+   "type": "text",
+   "value": "Sacha n'a pas bougé."
+  },
+  {
+   "type": "text",
+   "value": "— Vous allez avoir des crampes, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— J'en ai depuis le deuxième géranium."
+  },
+  {
+   "type": "text",
+   "value": "— Alors levez-vous, imbécile."
+  },
+  {
+   "type": "text",
+   "value": "Il se redresse avec une grimace théâtrale et montre l'autre extrémité du banc. J'acquiesce. Il s'assoit tout au bord, une place vide entre nous."
+  },
+  {
+   "type": "text",
+   "value": "La porte du cabinet s'entrouvre sur les lunettes rouges d'Agnès."
+  },
+  {
+   "type": "text",
+   "value": "— Yann prend ton patient de onze heures, dit-elle. Tu veux que je reste ?"
+  },
+  {
+   "type": "text",
+   "value": "— Ça va aller. Merci."
+  },
+  {
+   "type": "text",
+   "value": "— Je laisse la porte ouverte. Je suis juste derrière."
+  },
+  {
+   "type": "text",
+   "value": "Elle rentre. J'enfile mes gants, pour leur donner quelque chose à faire."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis désolée d'avoir interrompu votre cours."
+  },
+  {
+   "type": "text",
+   "value": "— Gaston cherchait une excuse depuis vingt minutes. Vous êtes son héroïne."
+  },
+  {
+   "type": "text",
+   "value": "Il attend. Il ne demande pas ce qui m'arrive, alors je le lui dis."
+  },
+  {
+   "type": "text",
+   "value": "— C'est la cloche. Depuis six ans, dès que j'en entends une, j'ai la gorge qui se serre. D'habitude, je quitte la pièce avant. J'ai organisé ma vie comme ça. Je ne regarde pas le sport à la télévision. Pendant un stage, on m'a proposé une équipe de boxeurs et j'ai choisi le service d'à côté. Je disais que les horaires étaient meilleurs. C'était faux."
+  },
+  {
+   "type": "text",
+   "value": "— C'était celle des Docks, dit-il. Victor l'a gardée. Il la trouvait trop belle pour la jeter."
+  },
+  {
+   "type": "text",
+   "value": "— Elle est fêlée."
+  },
+  {
+   "type": "text",
+   "value": "— Juste à la fin. Vous avez entendu ça ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je l'ai entendue toute mon enfance. Je faisais mes devoirs sous la table des chronomètres. Trois minutes pour les maths, une minute pour le goûter. C'était le plus beau son du monde, il voulait dire que papa allait descendre du ring."
+  },
+  {
+   "type": "text",
+   "value": "Je dois m'arrêter. Le vent pousse une feuille contre la roue du vélo de Firmin. J'attends qu'elle se détache."
+  },
+  {
+   "type": "text",
+   "value": "— Le samedi d'après la finale, j'étais à la fac, je révisais. J'ai reçu un message d'une amie : « C'est vrai, pour ton père ? » J'ai pris le premier train. Quand je suis arrivée, il y avait du monde partout dans la salle. Deux personnes de la Ligue, des parents, des gens que je connaissais depuis toujours. Certains criaient. Papa était debout dans le ring, au milieu. Tout seul. On aurait dit qu'on l'y avait oublié."
+  },
+  {
+   "type": "text",
+   "value": "— J'étais chez Rose ce jour-là, avec de la fièvre, dit Sacha. J'ai tout appris par téléphone."
+  },
+  {
+   "type": "text",
+   "value": "— Je me suis faufilée jusqu'aux cordes. Je lui ai crié : « Dis-leur que c'est faux ! » Tout le monde parlait en même temps. Alors quelqu'un a tapé sur la cloche pour obtenir le silence, et ça a marché. D'un seul coup, il n'y a plus eu un bruit. Ils le regardaient tous, moi aussi. C'était à lui de parler."
+  },
+  {
+   "type": "text",
+   "value": "Je serre les doigts dans la laine."
+  },
+  {
+   "type": "text",
+   "value": "— Il a baissé les yeux. Le soir, dans la cuisine, je lui ai reposé la question. Il m'a répondu : « Ma puce, il faut qu'on avance », et il est allé ranger des cartons. Mais c'est là, dans la salle, que j'ai compris. Pour moi, cette cloche, c'est le moment juste après. Celui où il aurait dû répondre."
+  },
+  {
+   "type": "text",
+   "value": "Je n'avais jamais raconté cette scène en entier. Je m'attendais à ce qu'elle prenne toute la place, mais elle tient dans une cour, entre deux murs et un géranium mort."
+  },
+  {
+   "type": "text",
+   "value": "Sacha regarde ses chaussures."
+  },
+  {
+   "type": "text",
+   "value": "— Le premier jour, je vous ai jeté son nom à la figure. Comme si vous aviez fait quelque chose."
+  },
+  {
+   "type": "text",
+   "value": "— Oui."
+  },
+  {
+   "type": "text",
+   "value": "— Je pensais que vous aviez gardé votre père et que, nous, on avait tout perdu. Je n'ai pas réfléchi plus loin. Je vous demande pardon, Lina."
+  },
+  {
+   "type": "text",
+   "value": "C'est la première fois qu'il m'appelle par mon prénom. Il semble s'en apercevoir en même temps que moi."
+  },
+  {
+   "type": "text",
+   "value": "— Pour les excuses, j'ai pensé que « Vidal » manquait de tenue, marmonne-t-il."
+  },
+  {
+   "type": "text",
+   "value": "— Elles sont acceptées. Vous pourrez reprendre « Vidal » à midi."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez quelqu'un à qui parler de ça ? Quelqu'un dont c'est le métier, je veux dire. Moi, je ne connais que le coup des géraniums."
+  },
+  {
+   "type": "text",
+   "value": "J'ouvre la bouche pour répondre que je m'en sors très bien, mais mes gants de laine tremblent encore un peu sur mes genoux."
+  },
+  {
+   "type": "text",
+   "value": "— Non. J'ai toujours dit à mes patients de ne pas attendre, et j'ai attendu six ans. Je vais chercher quelqu'un."
+  },
+  {
+   "type": "text",
+   "value": "Il ne me félicite pas. Il hoche la tête comme si je venais de choisir un bon itinéraire."
+  },
+  {
+   "type": "text",
+   "value": "De l'autre côté de la cour, la porte grince. Firmin passe la tête, sa casquette serrée contre lui."
+  },
+  {
+   "type": "text",
+   "value": "— Mademoiselle Lina, je suis navré. Je voulais seulement la faire briller. Si j'avais su…"
+  },
+  {
+   "type": "text",
+   "value": "— Vous ne pouviez pas savoir, Firmin. Elle brille bien ?"
+  },
+  {
+   "type": "text",
+   "value": "— Comme une casserole neuve, répond-il, malheureux. Je l'ai enveloppée dans mon gilet. Elle ne dira plus rien."
+  },
+  {
+   "type": "text",
+   "value": "Il referme la porte avec d'infinies précautions. Cette fois, mon rire ne tourne pas au sanglot."
+  },
+  {
+   "type": "text",
+   "value": "Je sors mon carnet de ma poche. La photo est entre deux pages, avec ses cartons de céréales. J'ai repassé le visage de mon père dans ma tête depuis samedi. Ce matin, je regarde plutôt l'homme à l'autre bout."
+  },
+  {
+   "type": "text",
+   "value": "— Papa ne dira rien, et je ne veux pas le harceler. Mais ils étaient quatre. Vous ne saviez pas ce que cette phrase signifiait. Victor non plus ?"
+  },
+  {
+   "type": "text",
+   "value": "— J'ai essayé de lui parler de cette époque, il change tout de suite de sujet. Il a horreur de remuer tout ça. Je ne lui ai pas montré la photo."
+  },
+  {
+   "type": "text",
+   "value": "— Je comprends. Il a perdu son meilleur ami, lui aussi. Après le scandale, il a été le seul à m'appeler pour savoir si je mangeais correctement. Je n'ai pas envie de lui faire de la peine pour une phrase."
+  },
+  {
+   "type": "text",
+   "value": "— Reste Malik."
+  },
+  {
+   "type": "text",
+   "value": "Nous fixons tous les deux ses pieds, tournés vers la sortie."
+  },
+  {
+   "type": "text",
+   "value": "— La dernière fois que j'ai eu de ses nouvelles, il préparait un long voyage en mer, dit Sacha. Sept mois. Ensuite, il a travaillé je ne sais où. J'ai perdu son numéro, ou j'ai fait en sorte de le perdre. Je ne savais pas quoi lui dire."
+  },
+  {
+   "type": "text",
+   "value": "— Moi non plus. Il m'a appris à jongler avec des oranges. J'aurais pu lui écrire, et je ne l'ai jamais fait. J'avais trop honte."
+  },
+  {
+   "type": "text",
+   "value": "Un bruit de pas nous interrompt. Lucien revient chercher son écharpe, coiffé d'un chapeau en papier."
+  },
+  {
+   "type": "text",
+   "value": "— Odette en fabrique pour tout le monde, explique-t-il. Ne riez pas, il me tient chaud."
+  },
+  {
+   "type": "text",
+   "value": "Je ne ris pas, car je lis. Sur le côté du chapeau, entre deux plis, un ciré jaune dépasse d'une voile blanche. « École de voile des Goélands. Reprise des stages adultes. Votre nouveau moniteur… » La suite disparaît dans un rabat."
+  },
+  {
+   "type": "text",
+   "value": "— Lucien, je peux emprunter votre couvre-chef ?"
+  },
+  {
+   "type": "text",
+   "value": "Il me le tend comme une couronne. Je le déplie sur mes genoux. Dans le pli, un homme noir aux cheveux très courts sourit, une main sur la barre. Il a six ans de plus, mais je connais ce sourire."
+  },
+  {
+   "type": "text",
+   "value": "« … Malik Renaud. »"
+  },
+  {
+   "type": "text",
+   "value": "— On les distribue au marché depuis dix jours, dit Lucien. Je peux récupérer mon chapeau ?"
+  },
+  {
+   "type": "text",
+   "value": "Sacha le lui replie du mieux qu'il peut. Le résultat ressemble à une chauve-souris."
+  },
+  {
+   "type": "text",
+   "value": "— L'école ferme à dix-neuf heures, dit-il tout bas quand Lucien est reparti. Si votre planning le permet, on décale la séance de ce soir à demain, huit heures. Je peux y aller seul. Vous avez déjà eu une grosse journée."
+  },
+  {
+   "type": "text",
+   "value": "— Demain huit heures, c'est possible. Et il n'est même pas midi."
+  },
+  {
+   "type": "text",
+   "value": "— C'est bien ce que je dis."
+  },
+  {
+   "type": "text",
+   "value": "Je prends la question au sérieux. Mon corps est vidé, comme après une fièvre, mais ma tête est claire. Il n'y aura là-bas ni salle ni cordes."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai envie d'y aller. Si ce n'est plus le cas ce soir, je vous le dirai."
+  },
+  {
+   "type": "text",
+   "value": "— Et on fera demi-tour. Sans discussion."
+  },
+  {
+   "type": "text",
+   "value": "— Vous, sans discussion ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je m'entraîne."
+  },
+  {
+   "type": "text",
+   "value": "À dix-sept heures vingt, mon dernier patient parti, j'en ai toujours envie. Nous longeons les quais jusqu'au petit port. L'école de voile est une cabane bleue, au bout d'un ponton où les mâts tintent dans le vent. Le son est léger, irrégulier, et ma gorge reste ouverte. J'ai la photo contre moi, dans mon carnet. Sacha ralentit pour marcher à mon pas et ne fait aucun commentaire."
+  },
+  {
+   "type": "text",
+   "value": "Devant la porte, il me regarde."
+  },
+  {
+   "type": "text",
+   "value": "— Demi-tour ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non. Je frappe."
+  },
+  {
+   "type": "text",
+   "value": "Je frappe trois fois. Derrière la cloison, quelqu'un sifflote, faux, l'air que Malik massacrait déjà dans les couloirs des Docks. La chanson s'arrête et la porte s'ouvre. Un ciré jaune remplit l'embrasure."
+  },
+  {
+   "type": "text",
+   "value": "Malik regarde Sacha. Puis il me regarde, et le sourire du prospectus s'éteint."
+  },
+  {
+   "type": "text",
+   "value": "— Une Vidal et un Kerval, dit-il. C'est une blague ?"
+  }
+ ]
+}

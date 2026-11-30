@@ -1,0 +1,334 @@
+{
+ "number": 4,
+ "title": "Ennemi",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Au premier rang. J'y ai pensé une bonne partie de la nuit, et le mardi matin, quand mon téléphone sonne entre deux patients, j'ai des cernes jusqu'au menton."
+  },
+  {
+   "type": "text",
+   "value": "— Lina Vidal ? Samira Belkacem. J'ai monsieur Kerval en face de moi. Il aimerait que vous entendiez mes conclusions en même temps que lui. Je passe en haut-parleur, s'il vous le confirme lui-même."
+  },
+  {
+   "type": "text",
+   "value": "— Je confirme, dit la voix de Sacha, plus loin. Comme ça, elle ne dira pas que j'ai mal écouté."
+  },
+  {
+   "type": "text",
+   "value": "Je ferme la porte de ma salle et je m'assieds. La docteure m'explique qu'ils ont rempli ensemble une autorisation écrite. Elle pourra échanger avec Agnès, Yann et moi pour organiser les soins. Cela restera entre nous quatre et lui. Puis elle s'adresse à lui. Sa voix ne change pas, et ne cherche ni à l'effrayer ni à lui plaire."
+  },
+  {
+   "type": "text",
+   "value": "— Les images sont nettes, monsieur Kerval. Vous avez une lésion partielle d'un tendon de l'épaule droite. Partielle, cela signifie qu'elle peut guérir avec du repos et des soins. Cela signifie aussi qu'un combat pourrait provoquer une rupture."
+  },
+  {
+   "type": "text",
+   "value": "Silence. J'entends un fauteuil craquer."
+  },
+  {
+   "type": "text",
+   "value": "— Je peux m'entraîner en serrant les dents, dit-il."
+  },
+  {
+   "type": "text",
+   "value": "— Vos dents vont très bien. C'est votre tendon qui m'inquiète."
+  },
+  {
+   "type": "text",
+   "value": "Je plaque une main sur ma bouche. Cette femme est formidable."
+  },
+  {
+   "type": "text",
+   "value": "— Donc, jusqu'à nouvel ordre, reprend-elle, aucun sparring et aucun coup du bras droit. Ni fort, ni doucement, ni « juste pour voir ». Vous pouvez travailler vos jambes, votre cardio, et votre technique à vide du bras gauche. Les exercices de rééducation se feront au cabinet. Nous nous revoyons le 31 mars pour un nouvel examen."
+  },
+  {
+   "type": "text",
+   "value": "— Et le combat du 10 avril ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je ne vous y autorise pas aujourd'hui. Le 31, je vous dirai honnêtement ce que je vois. Ne bâtissez pas votre mois sur la réponse que vous espérez."
+  },
+  {
+   "type": "text",
+   "value": "— Un médecin m'avait déjà vu en janvier. On m'a dit que ce n'était rien de grave."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne connais pas son avis. Le mien repose sur ce que j'ai sous les yeux ce matin. Avez-vous une question ?"
+  },
+  {
+   "type": "text",
+   "value": "Il met du temps à répondre."
+  },
+  {
+   "type": "text",
+   "value": "— Si j'avais continué jusqu'au combat ?"
+  },
+  {
+   "type": "text",
+   "value": "— Vous auriez pris un très gros risque. Vous avez bien fait de venir."
+  },
+  {
+   "type": "text",
+   "value": "Quand elle raccroche, je reste un moment assise devant l'affiche de la colonne vertébrale. J'imagine Sacha dans le couloir de cette clinique, son bomber sur le dos, sans personne pour marcher à côté de lui. Il m'a coûté une nuit de sommeil et il se moque de mes trombones. Cela ne m'empêche pas d'être soulagée qu'il ait appelé."
+  },
+  {
+   "type": "text",
+   "value": "Il arrive à dix-neuf heures, par la porte du quai. C'est le seul créneau libre, et Agnès reste pour nous conseiller. Elle pose son plâtre sur un coussin, remonte ses lunettes rouges et prévient qu'elle ne touchera à rien."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis là en qualité de bibliothèque, annonce-t-elle. On me consulte, mais on ne m'emprunte pas."
+  },
+  {
+   "type": "text",
+   "value": "Yann passe la tête par la porte. Il a préparé un tableau de suivi, avec une colonne « fait », une colonne « pas fait » et une troisième baptisée « à peu près »."
+  },
+  {
+   "type": "text",
+   "value": "— Non, dis-je. Pas de « à peu près » avec lui."
+  },
+  {
+   "type": "text",
+   "value": "— J'allais justement m'en servir, proteste Sacha."
+  },
+  {
+   "type": "text",
+   "value": "Yann biffe la colonne avec un regret visible. Je relis les consignes, j'explique chaque étape et je demande à Sacha son accord avant de commencer. Puis j'ouvre un tiroir et j'en sors un élastique rose bonbon."
+  },
+  {
+   "type": "text",
+   "value": "Sacha le regarde comme s'il s'agissait d'un serpent."
+  },
+  {
+   "type": "text",
+   "value": "— C'est une blague ?"
+  },
+  {
+   "type": "text",
+   "value": "— C'est votre nouveau partenaire d'entraînement."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'y en a pas un bleu ? Un noir ? Un gris orage ?"
+  },
+  {
+   "type": "text",
+   "value": "— Il y en avait. Agnès a commandé les roses, ils étaient en promotion."
+  },
+  {
+   "type": "text",
+   "value": "— Moins trente pour cent, précise la bibliothèque."
+  },
+  {
+   "type": "text",
+   "value": "L'exercice, choisi avec la Dre Belkacem, est minuscule : un mouvement très lent, dans les limites qu'elle a fixées. Un enfant trouverait cela facile. Sacha, qui traverse les pièces comme s'il avait un train à prendre, n'a aucune patience pour la lenteur. Il termine sa première série avant que j'aie fini de compter jusqu'à deux."
+  },
+  {
+   "type": "text",
+   "value": "— Trop vite. On reprend."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis un sportif de haut niveau."
+  },
+  {
+   "type": "text",
+   "value": "— Vous venez de perdre contre un élastique en promotion."
+  },
+  {
+   "type": "text",
+   "value": "Agnès s'étrangle avec son thé. Sacha me fusille des yeux, recommence, et, cette fois, ralentit. Je corrige sa position avec des mots, debout à deux pas. Son visage change dès qu'il cesse de vouloir gagner. Il écoute. Il comprend vite et ajuste un détail avant même que je le signale. Quel que soit l'homme, le sportif a quelque chose de rare. Je n'écris rien de tel dans le tableau. Je coche « fait »."
+  },
+  {
+   "type": "text",
+   "value": "À la fin, je lui demande ce qu'il ressent. Il lève déjà un sourcil moqueur, puis se ravise."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis furieux, dit-il. Je peux encaisser beaucoup de choses. Mais rester là, à ne rien faire, c'est une torture."
+  },
+  {
+   "type": "text",
+   "value": "— Vous n'avez pas rien fait. Vous avez respecté une limite pendant vingt minutes. Pour quelqu'un comme vous, c'est un exploit."
+  },
+  {
+   "type": "text",
+   "value": "— « Quelqu'un comme moi », c'est un diagnostic ?"
+  },
+  {
+   "type": "text",
+   "value": "— Une observation."
+  },
+  {
+   "type": "text",
+   "value": "Il ramasse son bomber. J'ai préparé son nouveau rendez-vous, mais les créneaux du soir changent sans arrêt. Nous échangeons nos numéros, pour les horaires uniquement. J'insiste sur le mot. Rien de médical par message."
+  },
+  {
+   "type": "text",
+   "value": "— Uniquement les horaires, répète-t-il. Moi qui comptais vous envoyer des poèmes sur votre élastique."
+  },
+  {
+   "type": "text",
+   "value": "Après son départ, Agnès examine ses ongles avec une innocence suspecte."
+  },
+  {
+   "type": "text",
+   "value": "— Il est difficile, dit-elle."
+  },
+  {
+   "type": "text",
+   "value": "— Il est insupportable."
+  },
+  {
+   "type": "text",
+   "value": "— Et tu ne l'as pas épargné."
+  },
+  {
+   "type": "text",
+   "value": "— C'est ce qu'il demande."
+  },
+  {
+   "type": "text",
+   "value": "— Je te le dis parce que c'est mon rôle : votre pari me rend prudente. Tu as bien fait de le séparer des soins. Continue. Si un jour la frontière te paraît moins nette, viens me voir avant de te raconter que tout va bien."
+  },
+  {
+   "type": "text",
+   "value": "— Agnès, il déteste ma famille et il insulte mes fournitures. La frontière est un mur. J'entends même ce qu'il y a derrière."
+  },
+  {
+   "type": "text",
+   "value": "Elle sourit sans répondre. Elle a toujours eu des silences très bavards."
+  },
+  {
+   "type": "text",
+   "value": "Le soir, dans le studio, je mange des pâtes à même la casserole, assise par terre contre mon carton de carnets. Mon téléphone vibre. Un numéro que je n'ai pas encore enregistré m'envoie la photo du calendrier : deux cases cochées d'une croix énorme. Sous la brioche, il a dessiné une bulle où elle dit : « Je vous surveille. »"
+  },
+  {
+   "type": "text",
+   "value": "Un second message suit aussitôt."
+  },
+  {
+   "type": "text",
+   "value": "« Je sais, ce n'est pas un horaire. C'est une date. »"
+  },
+  {
+   "type": "text",
+   "value": "Je tape : « Défense irrecevable. Jeudi, 18 h 30. » Je relis et j'envoie. Puis j'ouvre la fiche du contact pour l'enregistrer. Je pourrais écrire Sacha. Ou monsieur Kerval. À son prénom, il faudrait une confiance que je n'ai pas. Derrière son nom de famille, il y a déjà toute une foule. Je revois son pas en arrière, la lecture de ma tunique lettre après lettre, et mon pouce tape tout seul."
+  },
+  {
+   "type": "text",
+   "value": "Ennemi."
+  },
+  {
+   "type": "text",
+   "value": "Six lettres. C'est simple, c'est clair, et ça rappelle à tout le monde où est le mur. J'appuie sur « Enregistrer » et je termine mes pâtes avec le sentiment du devoir accompli."
+  },
+  {
+   "type": "text",
+   "value": "Mercredi, Ennemi m'écrit : « Jour 3. La brioche a l'air déçue que je réussisse. » Je ne réponds pas. Je passe tout de même une minute à chercher ce que j'aurais pu répondre, ce qui est contraire à mes principes d'économie."
+  },
+  {
+   "type": "text",
+   "value": "Jeudi, la deuxième séance se passe mieux, enfin presque. Il arrive avec dix minutes d'avance et de la farine sur la manche. Il a voulu faire des crêpes pour ses élèves du matin. Je découvre ainsi qu'il a des élèves, mais il refuse d'en dire plus."
+  },
+  {
+   "type": "text",
+   "value": "— Elles étaient bonnes, vos crêpes ?"
+  },
+  {
+   "type": "text",
+   "value": "— On s'en est servi pour caler une table."
+  },
+  {
+   "type": "text",
+   "value": "Il reprend l'élastique rose sans protester. Je compte, il me suit. Au bout de dix minutes, il me demande si j'ai baptisé l'objet."
+  },
+  {
+   "type": "text",
+   "value": "— Non, pourquoi ?"
+  },
+  {
+   "type": "text",
+   "value": "— Vous parlez de lui avec plus d'affection que de moi."
+  },
+  {
+   "type": "text",
+   "value": "— Il ne discute pas les consignes."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'a pas de personnalité."
+  },
+  {
+   "type": "text",
+   "value": "— Voilà ce que j'apprécie chez lui."
+  },
+  {
+   "type": "text",
+   "value": "Il tient jusqu'au bout, à la bonne vitesse, en grimaçant comme un acteur de cinéma muet. Je ris avant d'avoir pu m'en empêcher. Il se tait aussitôt, l'air plus étonné que fier. Je me tourne vers le tableau pour remplir la bonne colonne, en m'appliquant beaucoup."
+  },
+  {
+   "type": "text",
+   "value": "Il est un peu plus de dix-neuf heures quand je sors dans la cour avec la poubelle de papier. Sacha, ressorti par le quai, a fait le tour du bâtiment pour rejoindre le club. Il s'arrête près de l'auvent, les mains dans les poches."
+  },
+  {
+   "type": "text",
+   "value": "— Ce matin, vous aviez un monsieur qui chantait, dit-il. On l'entend de l'autre côté. Il chante faux."
+  },
+  {
+   "type": "text",
+   "value": "— C'est Monsieur Le Bihan. Son genou va mieux, il fête ça."
+  },
+  {
+   "type": "text",
+   "value": "— Dites-lui de monter d'un demi-ton."
+  },
+  {
+   "type": "text",
+   "value": "— Vous êtes venu jusque dans la cour pour des conseils de chant ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je suis venu dans la cour parce que j'y habite. Enfin, presque."
+  },
+  {
+   "type": "text",
+   "value": "La porte bleue s'ouvre. Victor paraît, une chemise cartonnée sous le bras et le téléphone à la main. Il rayonne. En me voyant, il m'adresse un grand signe."
+  },
+  {
+   "type": "text",
+   "value": "— Lina ! Reste une minute, ça te donnera une idée de ce qu'on construit ici. Sacha, je te cherchais. Tu étais passé où ?"
+  },
+  {
+   "type": "text",
+   "value": "Sacha hausse les épaules, ou plutôt la gauche."
+  },
+  {
+   "type": "text",
+   "value": "— Je prenais l'air."
+  },
+  {
+   "type": "text",
+   "value": "— Eh bien, respire un grand coup. J'ai eu les journalistes, la mairie, et surtout notre investisseur. Tout le monde est d'accord. On ouvre les portes du club, on installe des caméras, et on leur montre ce que tu sais faire."
+  },
+  {
+   "type": "text",
+   "value": "Je serre la poubelle contre mon manteau. Je n'ai pas le droit de dire un mot. Je n'ai même pas le droit de pâlir."
+  },
+  {
+   "type": "text",
+   "value": "— Comment ça, ce que je sais faire ? demande Sacha."
+  },
+  {
+   "type": "text",
+   "value": "Victor lui donne une tape amicale dans le dos, la mine réjouie."
+  },
+  {
+   "type": "text",
+   "value": "— Un sparring public, mon grand. Quatre rounds devant toute la ville, le lundi 15 mars !"
+  }
+ ]
+}

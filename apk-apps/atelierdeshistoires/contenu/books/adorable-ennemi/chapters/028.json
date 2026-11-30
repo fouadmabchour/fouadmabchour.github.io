@@ -1,0 +1,262 @@
+{
+ "number": 28,
+ "title": "La parole de Paul",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Samedi 10 avril, neuf heures moins cinq. Je vérifie pour la onzième fois que mon ticket de parking est dans sa pochette transparente, et mon père vérifie pour la douzième fois que je ne l'ai pas perdu."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'a pas bougé, papa."
+  },
+  {
+   "type": "text",
+   "value": "— Je sais. Je regardais la pochette."
+  },
+  {
+   "type": "text",
+   "value": "Il porte sa veste de travail verte, brossée avec soin. Malik lui a proposé un blazer. Mon père a répondu qu'il voulait venir avec ses propres coudes."
+  },
+  {
+   "type": "text",
+   "value": "La salle de réunion de la Ligue des Rivages ne ressemble pas à un tribunal. Une longue table claire, des gobelets en carton, une plante verte qui aurait besoin d'un rendez-vous. Dans un coin, un distributeur de sucre en panne."
+  },
+  {
+   "type": "text",
+   "value": "Solène Marchal nous accueille debout. La présidente de séance a cinquante ans, un carnet ouvert et un stylo sans capuchon. Elle serre la main de tout le monde avec la même attention, Victor compris."
+  },
+  {
+   "type": "text",
+   "value": "— Nous allons prendre le temps nécessaire, annonce-t-elle. Chacun parlera, et personne ne coupera la parole aux autres. Si quelqu'un a besoin d'une pause, il le dit."
+  },
+  {
+   "type": "text",
+   "value": "Je m'assieds entre mon père et Malik. Firmin s'est installé au bout, un carton plat sur les genoux, sa casquette repassée posée dessus. En face, Victor a choisi la chaise la plus proche de la fenêtre. Une place vide le sépare de Bernard Colin, qui tient son chapeau à deux mains. Dans le couloir, sa sœur tient son livre à l'envers."
+  },
+  {
+   "type": "text",
+   "value": "Sacha arrive en dernier, une enveloppe sous le bras gauche. Nous nous sommes téléphoné hier soir. Vingt minutes sur nos peurs, quarante sur la cuisson des œufs. Il me salue d'un léger mouvement de tête et prend une chaise près de Firmin. Victor le suit des yeux. Sacha ne fuit pas son regard, mais il ne s'y attarde pas."
+  },
+  {
+   "type": "text",
+   "value": "— Mademoiselle Vidal, dit Mme Marchal. Vous voulez bien commencer ?"
+  },
+  {
+   "type": "text",
+   "value": "Je pose ma pochette devant elle. J'ai les mains moites. Au moins, je connais mon sujet."
+  },
+  {
+   "type": "text",
+   "value": "— Le dossier de 2021 indique que l'argent a été retiré le 13 mai, avec le code de mon père. C'est la seule date que j'avais vue. J'ai longtemps cru qu'il n'y avait rien d'autre à chercher, parce qu'il était bien au club ce jour-là."
+  },
+  {
+   "type": "text",
+   "value": "Elle fait signe qu'elle a la pièce sous les yeux."
+  },
+  {
+   "type": "text",
+   "value": "— Le 12 mai, mon père m'a conduite à Montrelais, à trois cents kilomètres d'ici. Je passais l'oral de mon école de kiné. Voici le mail qui me convoquait à 16 h 30. Et voici notre ticket de parking, imprimé à 18 h 02, avec la date, la ville et la plaque de sa voiture. Voici aussi le carnet où je l'avais collé. Nous sommes montés dans la voiture ensemble juste après."
+  },
+  {
+   "type": "text",
+   "value": "Mme Marchal examine la pochette et le carnet, note l'heure et me remercie. Je m'aperçois que Malik a glissé vers moi son gobelet d'eau. J'en bois la moitié."
+  },
+  {
+   "type": "text",
+   "value": "Firmin se lève alors qu'on ne le lui a pas demandé. Il soulève le couvercle du carton. Le cahier apparaît, avec sa couverture verte aux angles mous."
+  },
+  {
+   "type": "text",
+   "value": "— Firmin Bonnet, gardien du Club des Docks autrefois, du Club du Phare aujourd'hui. Responsable des archives. En 2021, Victor m'a dit de jeter les cahiers de caisse. Le règlement dit de les conserver dix ans. J'ai suivi le règlement."
+  },
+  {
+   "type": "text",
+   "value": "— Où était rangé celui-ci ?"
+  },
+  {
+   "type": "text",
+   "value": "— À la cave, casier 17. J'ai sorti le cahier moi-même le 25 mars au soir, et je l'ai déposé chez Mme Roussel avec mademoiselle Vidal et Sacha. Voilà la feuille qui le raconte. J'ai signé. J'ai aussi mis l'heure. À mon âge, on prend des précautions."
+  },
+  {
+   "type": "text",
+   "value": "Il pose le cahier à la bonne page. Mme Marchal se penche. Je pourrais réciter cette ligne les yeux fermés, mais je regarde encore son doigt descendre le long de la feuille jaune."
+  },
+  {
+   "type": "text",
+   "value": "— « 12 mai 2021. Sortie du coffre. Deux mille euros. Motif : matériel. Code 02. » Dans la marge, 18 h 10. Au bout de la ligne, « V. M. ». C'est bien un double au carbone ?"
+  },
+  {
+   "type": "text",
+   "value": "— Oui. L'original a été arraché. Le double est resté en place."
+  },
+  {
+   "type": "text",
+   "value": "— L'argent a donc quitté le coffre le 12 au soir, résume la présidente. L'opération a été saisie dans les comptes le lendemain. À 18 h 10, M. Vidal se trouvait à trois cents kilomètres. Le cahier et le ticket l'établissent ensemble. Ils ne disent pas encore qui a remis l'argent au juge. Monsieur Colin ?"
+  },
+  {
+   "type": "text",
+   "value": "Bernard Colin se lève, puis constate que ses jambes ne sont pas d'accord."
+  },
+  {
+   "type": "text",
+   "value": "La présidente l'invite à se rasseoir. Il fixe d'abord son chapeau. Lentement, il redresse la tête, jusqu'à regarder Malik."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai reçu deux mille euros avant la finale du 15 mai 2021. Quand on a trouvé l'enveloppe, j'ai reconnu l'avoir prise. J'ai été exclu, et c'était juste. Mais on m'a demandé qui me l'avait donnée, et j'ai refusé de répondre. On a accusé M. Vidal, et je n'ai rien dit."
+  },
+  {
+   "type": "text",
+   "value": "Sa voix se casse. Personne ne le presse. Mme Marchal pose son stylo pour le laisser respirer."
+  },
+  {
+   "type": "text",
+   "value": "— Ce n'était pas M. Vidal, reprend-il. C'est Victor Marsan qui m'a remis l'enveloppe, chez moi, le 14 mai au soir. Il voulait que je favorise M. Renaud. Je n'ai jamais reçu d'argent de M. Vidal, ni de M. Renaud. M. Renaud a bien boxé. Par ma faute, il ne saura jamais ce que des juges honnêtes auraient décidé."
+  },
+  {
+   "type": "text",
+   "value": "Malik encaisse la phrase, la mâchoire serrée. Il reste silencieux, puis fait glisser la carafe jusqu'à Colin. Le vieil homme se sert. L'eau tremble dans son gobelet."
+  },
+  {
+   "type": "text",
+   "value": "— Merci, dit-il."
+  },
+  {
+   "type": "text",
+   "value": "— Ce n'est pas un pardon, répond Malik. C'est de l'eau."
+  },
+  {
+   "type": "text",
+   "value": "— Je comprends."
+  },
+  {
+   "type": "text",
+   "value": "À son tour, Sacha ouvre son enveloppe et pose une feuille sur la table."
+  },
+  {
+   "type": "text",
+   "value": "— Je vous en ai envoyé une copie mercredi. Ça ne prouve rien sur 2021, mais ça dit ce qui s'est passé cette année. En janvier, j'ai autorisé un médecin à écrire à Victor. Il recommandait du repos et des examens. J'étais en copie de la lettre, mais je ne l'ai jamais reçue. Victor m'a dit : « Rien de grave. » Je l'ai trouvée dans mon propre dossier, le 31 mars. J'ai aussi ma part : j'avais mal, et je l'ai caché. Mais j'avais le droit de savoir."
+  },
+  {
+   "type": "text",
+   "value": "— Merci, monsieur Kerval. La lettre sera examinée à part. Monsieur Marsan, vous avez entendu tout le monde. Nous vous écoutons."
+  },
+  {
+   "type": "text",
+   "value": "Victor se redresse. Il retrouve sa voix chaude, celle qui savait faire rire une salle entière."
+  },
+  {
+   "type": "text",
+   "value": "— Je suis triste pour Paul, et je l'ai toujours été. Mais des initiales, n'importe qui peut les écrire. Le code était le sien. Il a pu le confier à quelqu'un et s'éloigner exprès. Quant à M. Colin, il a menti une fois. Pourquoi le croire aujourd'hui ? Il cherche un coupable pour soulager sa conscience."
+  },
+  {
+   "type": "text",
+   "value": "Colin ferme les yeux."
+  },
+  {
+   "type": "text",
+   "value": "— Et Firmin ? demande la présidente. Lui avez-vous demandé de jeter les cahiers ?"
+  },
+  {
+   "type": "text",
+   "value": "— Le club fermait. Nous avons jeté beaucoup de choses."
+  },
+  {
+   "type": "text",
+   "value": "— Pas moi, dit Firmin."
+  },
+  {
+   "type": "text",
+   "value": "— Selon mademoiselle Vidal, vous lui avez dit que son père était absent le 12 mai. Le dossier public ne parlait que du 13. Pourquoi avoir retenu le 12 ?"
+  },
+  {
+   "type": "text",
+   "value": "— Parce que je savais que Paul n'était pas là. Je me souviens de mon club, madame. J'y ai passé ma vie."
+  },
+  {
+   "type": "text",
+   "value": "Il a réponse à tout. Je connais ces réponses, toutes un peu trop rondes. Enfant, je les trouvais rassurantes. La colère me monte aux joues. J'ai sur le bout de la langue de quoi remplir dix minutes. Mon père se tourne vers moi et me demande, tout bas :"
+  },
+  {
+   "type": "text",
+   "value": "— Je peux ?"
+  },
+  {
+   "type": "text",
+   "value": "Je referme la bouche. Cela fait six ans que j'attends qu'il prenne la parole. Je hoche la tête."
+  },
+  {
+   "type": "text",
+   "value": "— Madame, dit-il, j'aimerais parler. J'aurais dû le faire en 2021."
+  },
+  {
+   "type": "text",
+   "value": "— Nous vous écoutons, monsieur Vidal."
+  },
+  {
+   "type": "text",
+   "value": "Il se lève en prenant appui sur la table. Ses mains sont larges, marquées de petites entailles et d'un peu de cambouis que le savon n'a pas réussi à enlever. Il cherche d'abord mon regard."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne l'ai pas fait."
+  },
+  {
+   "type": "text",
+   "value": "Quatre secondes, cinq peut-être. Il n'ajoute rien. Les mots que j'ai attendus pendant toutes mes études, tous nos Noëls trop polis et tous nos appels sur la météo sont enfin posés au milieu de la table. Je me mords la lèvre. Les larmes coulent quand même, et je les laisse faire. À ma droite, Malik respire fort par le nez."
+  },
+  {
+   "type": "text",
+   "value": "— Je n'ai pas payé ce juge, reprend mon père. Je n'ai prêté mon code à personne pour le faire. Victor le connaissait, parce qu'on tenait les comptes ensemble. Quand l'affaire a éclaté, il m'a dit que c'était Malik. Il m'a dit que, si je me défendais, Malik serait banni à vie. Je l'ai cru. J'ai cru que me taire, c'était protéger mon boxeur. Je ne lui ai même pas posé la question."
+  },
+  {
+   "type": "text",
+   "value": "Il se tourne vers Malik."
+  },
+  {
+   "type": "text",
+   "value": "— Je t'en ai déjà demandé pardon. Je le refais ici, pour que ce soit écrit."
+  },
+  {
+   "type": "text",
+   "value": "— C'est noté, souffle Malik. Et un an plus tard, madame, Victor m'a conseillé de ne jamais parler à Paul. Il disait que Paul me ferait passer pour le tricheur. Moi aussi, je l'ai cru. On a perdu six ans."
+  },
+  {
+   "type": "text",
+   "value": "La plume de Mme Marchal court sur le papier. Victor regarde la fenêtre."
+  },
+  {
+   "type": "text",
+   "value": "Mon père s'assied. Maintenant, il est à la même hauteur que Victor, et sa voix devient presque tendre."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne vais pas te traiter de monstre, Victor. Je te connais. Tu venais chercher Lina à l'école quand j'étais en retard. Tu recousais toi-même les gants. Je ne te demande pas de me répondre. Je te demande une seule chose. Regarde Malik."
+  },
+  {
+   "type": "text",
+   "value": "Victor ne bouge pas."
+  },
+  {
+   "type": "text",
+   "value": "— Il avait vingt-quatre ans, dit mon père. Il nous faisait confiance, à tous les deux. Regarde-le et redis-lui que tu n'as rien fait."
+  },
+  {
+   "type": "text",
+   "value": "Le distributeur de sucre émet un cliquetis absurde. Personne ne rit. Sacha a baissé la tête. Moi, je n'ai plus envie que Victor perde, seulement que tout cela s'arrête."
+  },
+  {
+   "type": "text",
+   "value": "Alors, centimètre par centimètre, le visage de Victor se détache de la fenêtre. Malik ne l'aide pas, ne le défie pas. Il reste là, les mains à plat sur la table, avec ses trente ans et ces années qu'on ne lui rendra pas."
+  },
+  {
+   "type": "text",
+   "value": "Victor ouvre la bouche. Aucun son ne sort. Ses épaules, toujours si droites, s'affaissent d'un seul coup. Il se lève, une main sur le dossier de sa chaise, sans quitter Malik des yeux."
+  },
+  {
+   "type": "text",
+   "value": "— C'était moi."
+  }
+ ]
+}
