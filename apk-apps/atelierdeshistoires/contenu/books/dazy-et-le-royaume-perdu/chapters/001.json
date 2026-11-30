@@ -15,6 +15,11 @@
    "value": "— Grand. Un mètre vingt. On souffle dedans."
   },
   {
+   "type": "image",
+   "src": "images/ch01-1.webp",
+   "caption": "Grand ou petit modèle ?"
+  },
+  {
    "type": "text",
    "value": "Je regarde mes trois cent quarante trombones. Aucun ne fait un mètre vingt."
   },
@@ -143,6 +148,11 @@
    "value": "J'ouvre lentement. Trente-deux dents me sourient."
   },
   {
+   "type": "image",
+   "src": "images/ch01-2.webp",
+   "caption": "Le gratin a changé de tête"
+  },
+  {
    "type": "text",
    "value": "— Oh non."
   },
@@ -221,6 +231,11 @@
   {
    "type": "text",
    "value": "Tout s'arrête. La croûte craque, le cœur fond, le chocolat arrive en dernier. J'ai l'impression que quelqu'un vient d'allumer un feu de cheminée exprès pour moi. C'est la meilleure chose que j'aie mangée de ma vie, et j'ai pourtant mangé beaucoup de choses."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-3.webp",
+   "caption": "Une seule bouchée, mais une grosse"
   },
   {
    "type": "text",

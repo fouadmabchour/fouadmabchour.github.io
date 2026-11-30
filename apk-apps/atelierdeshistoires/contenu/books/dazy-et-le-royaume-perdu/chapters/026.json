@@ -95,6 +95,11 @@
    "value": "La foule explose. Un monsieur demande s'il peut être dans la même part que sa sœur. La sœur demande si c'est obligatoire. Honorin, sa casserole de travers, saute sur le banc des gens qui détestent les assemblées. Ils se lèvent tous pour protester."
   },
   {
+   "type": "image",
+   "src": "images/ch26-1.webp",
+   "caption": "Panique sur l'esplanade"
+  },
+  {
    "type": "text",
    "value": "— Ma mairie a déjà donné ! crie-t-il. Un toit, une girouette et trois pots de fleurs ! Je propose qu'on commence par la bibliothèque !"
   },
@@ -165,6 +170,11 @@
   {
    "type": "text",
    "value": "— J'étudierai la proposition."
+  },
+  {
+   "type": "image",
+   "src": "images/ch26-2.webp",
+   "caption": "Le petit déjeuner est compris"
   },
   {
    "type": "text",
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "Dans son coin, Mirabelle pousse un cri et brandit le carnet. Ses grosses lunettes violettes sont couvertes de buée. Elle s'adresse donc avec enthousiasme à un portemanteau."
+  },
+  {
+   "type": "image",
+   "src": "images/ch26-3.webp",
+   "caption": "Une grande nouvelle pour le portemanteau"
   },
   {
    "type": "text",

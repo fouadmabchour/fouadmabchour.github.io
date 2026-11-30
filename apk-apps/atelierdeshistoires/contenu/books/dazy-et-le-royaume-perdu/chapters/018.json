@@ -111,6 +111,11 @@
    "value": "— Ce pont est magnifique, dis-je en m'asseyant près de lui. Où est le reste ?"
   },
   {
+   "type": "image",
+   "src": "images/ch18-1.webp",
+   "caption": "Un pont très réussi, à moitié"
+  },
+  {
    "type": "text",
    "value": "— Je me posais justement la question. Je l'ai inauguré il y a vingt ans. Je ne suis jamais venu jusqu'au bout."
   },
@@ -181,6 +186,11 @@
   {
    "type": "text",
    "value": "Il s'arrête net et se plaque une main sur la bouche. Bérénice attend de voir s'il l'enlève. Il la laisse."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-2.webp",
+   "caption": "Royalement silencieux"
   },
   {
    "type": "text",
@@ -285,6 +295,11 @@
   {
    "type": "text",
    "value": "Un premier rayon de soleil touche la pierre. Je crois d'abord que c'est lui qui la colore. Mais une moitié de la place est encore dans l'ombre, et la fontaine y blondit aussi. La teinte dorée monte du bassin, gagne la colonne et dessine de petits trous dans le granit. Une odeur que je connais trop bien me chatouille le nez. C'est le beurre chaud."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-3.webp",
+   "caption": "Une odeur de beurre chaud"
   },
   {
    "type": "text",

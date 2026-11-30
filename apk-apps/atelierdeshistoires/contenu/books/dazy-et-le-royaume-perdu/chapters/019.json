@@ -123,6 +123,11 @@
    "value": "— Je n'en ferai rien, répond la dame au fauteuil."
   },
   {
+   "type": "image",
+   "src": "images/ch19-1.webp",
+   "caption": "Après vous. Non, après vous."
+  },
+  {
    "type": "text",
    "value": "Au bout de la rue, une gouttière prend une teinte dorée. Elle est encore loin, et les maisons autour sont vides. Mon cœur bat plus vite qu'une horloge. Mes doigts cherchent ma montre, trouvent le billet et s'y arrêtent."
   },
@@ -193,6 +198,11 @@
   {
    "type": "text",
    "value": "— Au 19, avoue-t-il. Je comptais les autres ! On ne peut pas être le compteur et le compté !"
+  },
+  {
+   "type": "image",
+   "src": "images/ch19-2.webp",
+   "caption": "Le grand distrait"
   },
   {
    "type": "text",
@@ -285,6 +295,11 @@
   {
    "type": "text",
    "value": "Elle fait rouler son échelle, grimpe en un clin d'œil, renifle trois reliures et redescend avec un carnet brun tout collant. Sur la première page, une écriture penchée annonce : « Aldegonde Froment. Ne pas lire avec les doigts sales. » Une grosse empreinte rouge couvre la moitié de la phrase."
+  },
+  {
+   "type": "image",
+   "src": "images/ch19-3.webp",
+   "caption": "Parfum : cerise sous la pluie"
   },
   {
    "type": "text",

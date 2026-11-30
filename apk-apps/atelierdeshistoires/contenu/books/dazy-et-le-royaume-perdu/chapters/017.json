@@ -39,6 +39,11 @@
    "value": "Sur la place principale, la mairie est une belle bâtisse claire, avec des colonnes, un balcon et des fenêtres arrondies. Au-dessus, il n'y a plus rien. Le haut des murs dessine une courbe nette, avec de petites vagues régulières. Je passe la langue sur mes dents. Ce sont bien elles."
   },
   {
+   "type": "image",
+   "src": "images/ch17-1.webp",
+   "caption": "Deux rangées de dents"
+  },
+  {
    "type": "text",
    "value": "Trois pierres peintes en rouge sont alignées au bord du trottoir. Sur chacune, on a écrit un prénom : Albertine, Marguerite et Gontran."
   },
@@ -215,6 +220,11 @@
    "value": "Il a prononcé cette phrase sans trembler. Je serais fière de lui si je ne marchais pas en même temps sur le bas de la toile. Les voisins tirent, je tombe assise au milieu et me voilà emballée jusqu'au menton. Honorin me regarde glisser lentement sur le parquet mouillé. Un bruit bizarre sort de sa moustache. On dirait une bouilloire qui hésite."
   },
   {
+   "type": "image",
+   "src": "images/ch17-2.webp",
+   "caption": "Emballée avec soin"
+  },
+  {
    "type": "text",
    "value": "— Vous riez ? dis-je."
   },
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Elle dépose la pile dans ses bras tendus. Il vacille, mais elle remet le dossier du dessus bien droit."
+  },
+  {
+   "type": "image",
+   "src": "images/ch17-3.webp",
+   "caption": "La fanfare était en papier"
   },
   {
    "type": "text",

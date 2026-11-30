@@ -95,6 +95,11 @@
    "value": "Dans l'armure vide, nous trouvons une troisième note. « Trop froid. Voir le gros dictionnaire, à la lettre C. » Mirabelle feuillette l'énorme volume en reniflant les pages. À la lettre C, une phrase nous attend. « Trop logique. Voir la lettre K. »"
   },
   {
+   "type": "image",
+   "src": "images/ch21-1.webp",
+   "caption": "La recherche par odeur"
+  },
+  {
    "type": "text",
    "value": "— Pourquoi K ? demande Oscar."
   },
@@ -169,6 +174,11 @@
   {
    "type": "text",
    "value": "Il grimpe sur un fauteuil pour fouiller le lustre. Quand il redescend, sa casserole y reste accrochée par le manche. La casserole tourne au plafond comme une petite lune en cuivre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-2.webp",
+   "caption": "Une petite lune en cuivre"
   },
   {
    "type": "text",
@@ -309,6 +319,11 @@
   {
    "type": "text",
    "value": "Une petite clé dorée tombe sur le marbre. Elle roule entre les pieds de la commode, contourne le livreur et s'arrête contre ma chaussure. Sur l'anneau brille une couronne minuscule. Elle est de travers, elle aussi."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-3.webp",
+   "caption": "Un très joli caillou"
   },
   {
    "type": "text",

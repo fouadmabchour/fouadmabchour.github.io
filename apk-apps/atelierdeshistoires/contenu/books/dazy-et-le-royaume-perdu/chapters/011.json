@@ -31,6 +31,11 @@
    "value": "Au bout du ponton flotte un piano à queue, couché sur le dos. Ses trois pieds dressés vers le ciel lui servent de mâts. Un grand panneau de bois verni forme le pont, et son clavier, monté sur une charnière, a été rabattu du bon côté."
   },
   {
+   "type": "image",
+   "src": "images/ch11-1.webp",
+   "caption": "Embarquement en mi majeur"
+  },
+  {
    "type": "text",
    "value": "— Un pliage sur mesure, annonce une belle voix grave. J'assure la traversée depuis vingt-deux ans. Qui d'entre vous joue ?"
   },
@@ -133,6 +138,11 @@
   {
    "type": "text",
    "value": "Gustave, qui n'a entendu que le mot « roi », retourne à sa place avec un sourire modeste. Il enchaîne une marche royale, une berceuse et un morceau de sa composition : *Mon portrait en majeur*. Nous filons. Les clés sifflent le long de la coque. Mes cheveux me fouettent la figure et j'avale autant de vent que de rires."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-2.webp",
+   "caption": "Mon portrait en majeur"
   },
   {
    "type": "text",
@@ -265,6 +275,11 @@
   {
    "type": "text",
    "value": "À chaque plainte, nos deux skis plongent ensemble. Le piano glisse tout droit. Je ne regarde plus ma rame, je regarde Oscar prendre son souffle. Son épaule avance, la mienne aussi. Au bout d'un moment, nous n'avons plus rien à reprocher au monde. Nous ramons quand même, et le rythme tient."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-3.webp",
+   "caption": "Râler en rythme"
   },
   {
    "type": "text",

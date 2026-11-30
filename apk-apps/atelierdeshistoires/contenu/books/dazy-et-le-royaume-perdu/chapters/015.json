@@ -71,6 +71,11 @@
    "value": "Entre deux signatures, j'écris mes excuses au dos d'un vieux ticket de consigne qu'on m'a donné. Oscar relit mon premier essai."
   },
   {
+   "type": "image",
+   "src": "images/ch15-1.webp",
+   "caption": "Enlève peut-être le compliment"
+  },
+  {
    "type": "text",
    "value": "— « Monsieur le maire, votre toit était délicieux. » Tu devrais enlever le compliment."
   },
@@ -153,6 +158,11 @@
   {
    "type": "text",
    "value": "Le garde soulève le couvercle et le pose sur la table, tout près de la boîte. L'odeur de beurre et de chocolat me saute aux narines. Je recule d'un mètre, les deux mains dans le dos."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-2.webp",
+   "caption": "Si petite, pour tout un royaume"
   },
   {
    "type": "text",
@@ -241,6 +251,11 @@
   {
    "type": "text",
    "value": "Nous contemplons mes deux mains, toutes les deux prises."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-3.webp",
+   "caption": "Un léger problème de mains"
   },
   {
    "type": "text",

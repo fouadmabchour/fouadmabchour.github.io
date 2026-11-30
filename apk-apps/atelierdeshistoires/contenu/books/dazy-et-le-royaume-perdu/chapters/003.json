@@ -31,6 +31,11 @@
    "value": "Je traverse le bureau et je m'accroupis devant lui. Il n'a ni bouche ni yeux, mais sa bague en laiton tremble."
   },
   {
+   "type": "image",
+   "src": "images/ch03-1.webp",
+   "caption": "Un courant d'air très cultivé"
+  },
+  {
    "type": "text",
    "value": "— Je vous parle tous les soirs depuis trois ans ! Je vous ai raconté mes vacances ratées, mes repas et ma dispute avec la photocopieuse !"
   },
@@ -167,6 +172,11 @@
    "value": "Oscar ouvre le registre à la bonne page et trempe le tampon dans l'encre. Il le tient à dix centimètres de la ligne vide."
   },
   {
+   "type": "image",
+   "src": "images/ch03-2.webp",
+   "caption": "À dix centimètres du règlement"
+  },
+  {
    "type": "text",
    "value": "— Attendez ! dit Gustave. Que se passe-t-il quand vous faites pouf avec votre petit machin ?"
   },
@@ -297,6 +307,11 @@
   {
    "type": "text",
    "value": "Je m'élance et je mets le pied sur deux trombones. Je pars en grand écart jusqu'à la lettre M. Oscar me dépasse en courant, proprement, les coudes serrés. Il tend la main vers la poignée du chariot, au moment où sa chaussure rencontre tous les autres trombones. Il fait un tour complet sur lui-même et atterrit assis dans la corbeille à papier que j'ai mise sous la fuite."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-3.webp",
+   "caption": "Un atterrissage réglementaire"
   },
   {
    "type": "text",

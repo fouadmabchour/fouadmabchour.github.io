@@ -19,6 +19,11 @@
    "value": "Mes chaussures claquent sur des pavés. Non, ce sont des touches de machine à écrire, serrées les unes contre les autres. La rue en est couverte, et chacun de mes pas écrit une lettre. La boîte a déjà trente mètres d'avance. Elle roule sur la tranche, ficelle bien nouée, et frappe « zzzzzzz » tout le long de la pente."
   },
   {
+   "type": "image",
+   "src": "images/ch04-1.webp",
+   "caption": "Mon royaume descend une rue"
+  },
+  {
    "type": "text",
    "value": "— Mademoiselle Marlowe ! appelle Oscar derrière nous. Ce chariot appartient à la compagnie !"
   },
@@ -99,6 +104,11 @@
    "value": "La ville grimpe tout autour de nous, dans la nuit dorée. Elle est faite de choses perdues. Des valises grandes comme des immeubles s'empilent le long des rues, et des gens d'ici ont percé des fenêtres dans le cuir. Une théière à trois étages fume doucement par le bec. Derrière son hublot, je vois une étagère et un lit bien fait. Des ponts en bretelles relient des horloges hautes comme des tours. L'une indique midi, l'autre sept heures moins le quart et la troisième « bientôt »."
   },
   {
+   "type": "image",
+   "src": "images/ch04-2.webp",
+   "caption": "Le pays de tout ce qu'on a égaré"
+  },
+  {
    "type": "text",
    "value": "Entre les toits, des centaines de lampes de chevet servent d'étoiles. Quelques-unes clignotent. Une autre, très loin, a l'air de lire."
   },
@@ -129,6 +139,11 @@
   {
    "type": "text",
    "value": "Il se redresse à la ceinture du roi, puis glisse et se retrouve la pointe en l'air. Gustave le décroche et le tient droit, par la poignée, avec beaucoup d'égards. Sir Pépin paraît assez satisfait de ce changement."
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-3.webp",
+   "caption": "Un héros, par la poignée"
   },
   {
    "type": "text",

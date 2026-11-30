@@ -111,6 +111,11 @@
    "value": "Une moufle rouge apparaît, un minuscule képi bleu sur le bout de laine. Les deux sœurs se figent. Elles se mettent au garde-à-vous en même temps, se saluent en même temps, puis courent l'une vers l'autre. Elles se prennent le pouce et ne le lâchent plus."
   },
   {
+   "type": "image",
+   "src": "images/ch30-1.webp",
+   "caption": "Aucune question sur la famille"
+  },
+  {
    "type": "text",
    "value": "— Tu as bien rangé les tampons, hier soir, dit la capitaine, la voix étranglée."
   },
@@ -249,6 +254,11 @@
   {
    "type": "text",
    "value": "La toile tombe. Au-dessus de la mairie apparaît un toit rond, gigantesque, couleur dorée, orné de grosses tuiles brunes comme des pépites. C'est un biscuit géant. Sur le bord, il manque une seule bouchée, taillée avec une précision parfaite."
+  },
+  {
+   "type": "image",
+   "src": "images/ch30-2.webp",
+   "caption": "Une fidélité totale"
   },
   {
    "type": "text",
@@ -401,6 +411,11 @@
   {
    "type": "text",
    "value": "Le roi pose aussitôt une main fraternelle sur son épaule. Sir Pépin, lui, frémit de bonheur."
+  },
+  {
+   "type": "image",
+   "src": "images/ch30-3.webp",
+   "caption": "Un océan, avec les vagues"
   },
   {
    "type": "text",

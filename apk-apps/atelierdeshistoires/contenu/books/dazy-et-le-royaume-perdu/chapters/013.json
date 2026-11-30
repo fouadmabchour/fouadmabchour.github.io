@@ -39,6 +39,11 @@
    "value": "Madame Sans-Retour s'avance, sa longue robe émeraude glissant sur le parquet. La lampe adoucit son visage de bois clair. La plume de son grand chapeau noir se penche vers chacun de nous, comme pour nous dire bonsoir elle aussi. Je m'attendais à détester son sourire. Il est peint en une seule courbe, et pourtant, il paraît sincère."
   },
   {
+   "type": "image",
+   "src": "images/ch13-1.webp",
+   "caption": "Tout le monde peut s'asseoir, sauf là"
+  },
+  {
    "type": "text",
    "value": "— Asseyez-vous où vous voudrez, ajoute-t-elle. Sauf sur le banc."
   },
@@ -159,6 +164,11 @@
    "value": "Un hoquet métallique retentit. À côté de mon assiette, une fourchette d'apparat, longue et très astiquée, se dresse sur son manche."
   },
   {
+   "type": "image",
+   "src": "images/ch13-2.webp",
+   "caption": "Le témoin était à table"
+  },
+  {
    "type": "text",
    "value": "— Aveu spontané ! s'écrie-t-elle. À table, devant témoin ! Et le témoin, c'est moi !"
   },
@@ -233,6 +243,11 @@
   {
    "type": "text",
    "value": "Je ne trouve aucune blague. Elle est juste à côté de moi, et sous la lampe, je distingue pour la première fois le petit papier épinglé sur son cœur. Il a jauni. Son bord droit est dentelé, comme celui d'un timbre, et les autres sont lisses. Un petit trou bien rond le traverse près du bord gauche. Deux mots sont écrits dessus, à l'encre brune un peu passée : « aller simple »."
+  },
+  {
+   "type": "image",
+   "src": "images/ch13-3.webp",
+   "caption": "La main sur le cœur"
   },
   {
    "type": "text",

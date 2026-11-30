@@ -15,6 +15,11 @@
    "value": "C'est un grand hangar de planches, propre et solide, entouré de jonquilles. Près de la porte, un vieux réveil bleu, perché sur un tabouret, remplit un registre. Il a deux cloches, une aiguille un peu tordue et une rayure en forme d'éclair sur le côté. J'ai fait cette rayure à neuf ans, en voulant lui construire une fusée."
   },
   {
+   "type": "image",
+   "src": "images/ch09-1.webp",
+   "caption": "Essuie tes pieds"
+  },
+  {
    "type": "text",
    "value": "J'ai la gorge sèche."
   },
@@ -77,6 +82,11 @@
   {
    "type": "text",
    "value": "— Je suis une écharpe ! dit-il. En théorie."
+  },
+  {
+   "type": "image",
+   "src": "images/ch09-2.webp",
+   "caption": "Une écharpe, en théorie"
   },
   {
    "type": "text",
@@ -177,6 +187,11 @@
   {
    "type": "text",
    "value": "Je serre la longue-vue contre ma veste. Je m'en souviens. J'avais déjà fait mes lacets. J'avais même fait un double nœud."
+  },
+  {
+   "type": "image",
+   "src": "images/ch09-3.webp",
+   "caption": "Le double nœud était déjà fait"
   },
   {
    "type": "text",

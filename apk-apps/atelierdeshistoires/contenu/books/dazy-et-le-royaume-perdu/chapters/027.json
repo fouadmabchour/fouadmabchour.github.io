@@ -55,6 +55,11 @@
    "value": "Il faut vingt-trois minutes, deux étiquettes et une démonstration de Capitaine Moufle pour la convaincre. Solange vérifie qu'aucune ficelle ne tient la moufle. Celle-ci vérifie ensuite qu'aucune ficelle ne tient Solange. Elles s'apprécient."
   },
   {
+   "type": "image",
+   "src": "images/ch27-1.webp",
+   "caption": "Contrôle des ficelles"
+  },
+  {
    "type": "text",
    "value": "— Que vous faut-il ? demande la cheffe de gare."
   },
@@ -311,6 +316,11 @@
    "value": "Rose se tourne vers moi, ouvre son caban et en sort une grande tablette de chocolat noir."
   },
   {
+   "type": "image",
+   "src": "images/ch27-2.webp",
+   "caption": "Le dessert du dernier train"
+  },
+  {
    "type": "text",
    "value": "— Je l'avais apportée pour notre dessert. Votre demande est très jolie, monsieur Oscar. Je vous la donne."
   },
@@ -345,6 +355,11 @@
   {
    "type": "text",
    "value": "Honorin s'agenouille devant la vitre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch27-3.webp",
+   "caption": "Gardien de bâtiments menacés"
   },
   {
    "type": "text",

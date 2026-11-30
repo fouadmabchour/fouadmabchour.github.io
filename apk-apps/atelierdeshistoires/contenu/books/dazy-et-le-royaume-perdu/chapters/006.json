@@ -103,6 +103,11 @@
    "value": "Gustave montre sa couronne, qui en profite pour glisser sur son oreille. L'agrafeuse désigne la salle d'attente. Sur un banc, onze couronnes discutent du prix du cirage. L'une d'elles salue la nôtre, par politesse."
   },
   {
+   "type": "image",
+   "src": "images/ch06-1.webp",
+   "caption": "Une preuve un peu penchée"
+  },
+  {
    "type": "text",
    "value": "— Les couronnes, ici, ça ne prouve plus rien, monsieur. Votre numéro royal ?"
   },
@@ -239,6 +244,11 @@
    "value": "Nous recommençons. À la deuxième tentative, je perds le stylo. Il était attaché au comptoir par une chaîne. La chaîne est toujours là."
   },
   {
+   "type": "image",
+   "src": "images/ch06-2.webp",
+   "caption": "La chaîne, elle, est toujours là"
+  },
+  {
    "type": "text",
    "value": "— Comment avez-vous fait ? demande Oscar, presque admiratif."
   },
@@ -321,6 +331,11 @@
   {
    "type": "text",
    "value": "Elle saute dans la poche, vérifie le bouton, et seul son petit képi bleu dépasse. Une paire de gants en cuir passe devant nous, pouce contre pouce. Gustave les salue, puis se penche vers ma poche."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-3.webp",
+   "caption": "La douane voyage en poche"
   },
   {
    "type": "text",

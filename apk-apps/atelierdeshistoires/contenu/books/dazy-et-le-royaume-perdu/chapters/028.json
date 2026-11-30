@@ -91,6 +91,11 @@
    "value": "Je tourne au coin. Tout au bout, derrière une vieille dame qui tient son billet, une couronne penche sur le côté. Gustave attend, les mains croisées sur la poignée de Sir Pépin."
   },
   {
+   "type": "image",
+   "src": "images/ch28-1.webp",
+   "caption": "Le bon bout de la file"
+  },
+  {
    "type": "text",
    "value": "— Majesté ! On vous cherche partout !"
   },
@@ -221,6 +226,11 @@
   {
    "type": "text",
    "value": "Devant la porte, j'aperçois mon réveil. Il se tient très droit. Je me mets à genoux et dépose sa miette devant ses aiguilles."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-2.webp",
+   "caption": "Elle est à toi quand même"
   },
   {
    "type": "text",
@@ -377,6 +387,11 @@
   {
    "type": "text",
    "value": "C'est un bon biscuit, un peu trop salé et bien trop cuit sur un bord. Il n'a aucun goût de miracle. Il a un goût de chocolat offert par ma grand-mère, et je suis entourée de gens qui ont des miettes au menton. Personne ne parle la bouche pleine, même moi. Gustave mâche le sien très longtemps, malgré sa taille."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-3.webp",
+   "caption": "Un peu trop cuit, beaucoup trop bon"
   },
   {
    "type": "text",

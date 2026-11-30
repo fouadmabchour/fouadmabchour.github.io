@@ -71,6 +71,11 @@
    "value": "Il arrive sur un chariot à quatre roues. Le frein est mis : je vérifie deux fois. Je m'installe par terre avec une lampe de bureau qui se prête volontiers à la lecture. Dazy s'assoit en face et tourne les pages que j'ai terminées. Elle en corne une. Je la regarde et elle la lisse avec sa manche."
   },
   {
+   "type": "image",
+   "src": "images/ch05-1.webp",
+   "caption": "Une petite lecture du soir"
+  },
+  {
    "type": "text",
    "value": "— Vous deviez faire quoi, cette semaine ? me demande-t-elle."
   },
@@ -125,6 +130,11 @@
   {
    "type": "text",
    "value": "Je cherche un uniforme et je ne vois personne. Puis je baisse les yeux. Sur le comptoir se tient une moufle rouge en laine, droite sur son poignet, coiffée d'un minuscule képi bleu. Elle n'est pas plus grande qu'une main, mais je rectifie ma cravate."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-2.webp",
+   "caption": "Garde à vous !"
   },
   {
    "type": "text",
@@ -253,6 +263,11 @@
   {
    "type": "text",
    "value": "Contre elle, elle tient une boîte ronde, rouge et dorée. Elle la garde bien à plat. Une étiquette se balance au bord du couvercle : 4 417."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-3.webp",
+   "caption": "Au balcon de l'orgue"
   },
   {
    "type": "text",

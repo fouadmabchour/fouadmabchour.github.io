@@ -7,6 +7,11 @@
    "value": "Je me réveille la joue contre la vitre, mes cheveux roux pris dans un bouton de ma veste. En face de moi, Oscar dort assis, comme s'il attendait une correspondance. Notre voiture s'est arrêtée sans bruit au milieu d'un pré. Dehors, une chaussette à rayures jaunes m'observe, posée bien droite sur un escabeau."
   },
   {
+   "type": "image",
+   "src": "images/ch08-1.webp",
+   "caption": "Le comité d'accueil au complet"
+  },
+  {
    "type": "text",
    "value": "— Vous êtes combien ? demande-t-elle."
   },
@@ -93,6 +98,11 @@
   {
    "type": "text",
    "value": "Il se fait un profond silence. Gustave pose une main sur sa robe de chambre bordeaux et salue."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-2.webp",
+   "caption": "Très touché, mes amis"
   },
   {
    "type": "text",
@@ -197,6 +207,11 @@
   {
    "type": "text",
    "value": "— Elle mélange et ça va très bien ensemble ! Le lundi, j'ai des pois avec des rayures."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-3.webp",
+   "caption": "Plaidoyer pour les pois et les rayures"
   },
   {
    "type": "text",

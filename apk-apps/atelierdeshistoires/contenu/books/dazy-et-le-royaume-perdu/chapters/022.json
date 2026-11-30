@@ -23,6 +23,11 @@
    "value": "Gustave essaie encore. Le volet se referme, puis se rouvre."
   },
   {
+   "type": "image",
+   "src": "images/ch22-1.webp",
+   "caption": "Une serrure très vexante"
+  },
+  {
    "type": "text",
    "value": "— « Nous avons dit : ouvert. »"
   },
@@ -105,6 +110,11 @@
   {
    "type": "text",
    "value": "Les lettres se défont une à une. Honorin baisse sa lanterne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-2.webp",
+   "caption": "Des lumières contre le ciel rouge"
   },
   {
    "type": "text",
@@ -281,6 +291,11 @@
   {
    "type": "text",
    "value": "Je suis soulagée qu'il fasse sombre, car mes joues brûlent. Oscar laisse échapper un drôle de petit bruit, entre la toux et le sifflet de départ. Puis il se rapproche, et l'espace entre nous disparaît. Nos épaules se touchent. Je coupe mon biscuit en deux et je lui donne la plus grosse moitié. Il la regarde, stupéfait."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-3.webp",
+   "caption": "La plus grosse moitié"
   },
   {
    "type": "text",

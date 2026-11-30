@@ -55,6 +55,11 @@
    "value": "J'y trouve un arrosoir, une louche et une passoire. Oscar prend la louche, moi l'arrosoir. Gustave s'empare de la passoire et se met aussitôt à l'ouvrage. L'eau en ressort avant d'arriver au bord."
   },
   {
+   "type": "image",
+   "src": "images/ch12-1.webp",
+   "caption": "Une passoire qui passe beaucoup trop"
+  },
+  {
    "type": "text",
    "value": "— Elle fuit de partout ! s'indigne-t-il. Quel travail bâclé !"
   },
@@ -101,6 +106,11 @@
   {
    "type": "text",
    "value": "Je ne regarde pas Sir Pépin. Oscar ne le regarde pas non plus. Nous mettons tant d'application à ne pas le regarder que Capitaine Moufle sort le bout de son képi pour voir ce qu'il se passe."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-2.webp",
+   "caption": "Quels beaux nuages, n'est-ce pas ?"
   },
   {
    "type": "text",
@@ -317,6 +327,11 @@
   {
    "type": "text",
    "value": "— Vous avez eu très peur et vous l'avez fait quand même, répond le roi. Dans mon pays, c'est ainsi qu'on devient chevalier. J'en suis certain, c'est moi qui signe. Sir Pépin, relevez-vous !"
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-3.webp",
+   "caption": "Dans mon pays, c'est moi qui signe"
   },
   {
    "type": "text",

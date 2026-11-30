@@ -35,6 +35,11 @@
    "value": "L'assemblée se tient dans une immense valise ouverte, derrière la mairie. Les gradins sont faits de tiroirs. Il y a des bottes, des lunettes, des bougeoirs, des bouilloires, et même une baignoire qui prend trois places. Mes affaires se serrent au fond. Capitaine Moufle fait poser la boîte sur une table, bien à plat, et monte la garde à côté du couvercle entrouvert. La présidente de séance est une grande passoire accrochée à un pupitre."
   },
   {
+   "type": "image",
+   "src": "images/ch24-1.webp",
+   "caption": "Une assemblée bien rangée"
+  },
+  {
    "type": "text",
    "value": "— La séance est ouverte ! annonce-t-elle. Je rappelle que je laisse passer toutes les questions. C'est dans ma nature."
   },
@@ -195,6 +200,11 @@
    "value": "— Quatre : je suis courageux ! dit Sir Pépin."
   },
   {
+   "type": "image",
+   "src": "images/ch24-2.webp",
+   "caption": "Article quatre : refusé"
+  },
+  {
    "type": "text",
    "value": "— Cet article est refusé, tranche Oscar."
   },
@@ -289,6 +299,11 @@
   {
    "type": "text",
    "value": "Capitaine Moufle l'a compris aussi. Elle quitte sa place à côté de la boîte et s'interpose entre la salle et la mairesse."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-3.webp",
+   "caption": "Personne n'approche"
   },
   {
    "type": "text",

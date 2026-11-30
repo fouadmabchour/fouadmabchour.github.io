@@ -35,6 +35,11 @@
    "value": "Le juge entre sur une planche à roulettes. C'est un gros fer à repasser en fonte, coiffé d'un napperon."
   },
   {
+   "type": "image",
+   "src": "images/ch14-1.webp",
+   "caption": "Une affaire sans faux plis"
+  },
+  {
    "type": "text",
    "value": "— Je veux une affaire sans faux plis, déclare-t-il. Monsieur le procureur ?"
   },
@@ -243,6 +248,11 @@
    "value": "Quelque chose se brise en moi. Je m'appuie sur la table."
   },
   {
+   "type": "image",
+   "src": "images/ch14-2.webp",
+   "caption": "Une lettre manque au dossier"
+  },
+  {
    "type": "text",
    "value": "— Je refuse. C'est une faute dans un document officiel."
   },
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Dazy s'avance jusqu'à la barre, sans parler à toute vitesse, pour une fois."
+  },
+  {
+   "type": "image",
+   "src": "images/ch14-3.webp",
+   "caption": "La vérité, sans plaisanterie"
   },
   {
    "type": "text",

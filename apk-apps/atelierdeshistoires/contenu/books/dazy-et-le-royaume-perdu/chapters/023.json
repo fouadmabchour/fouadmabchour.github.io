@@ -99,6 +99,11 @@
    "value": "— C'est magnifique. Elle a perdu encore plus de choses que moi."
   },
   {
+   "type": "image",
+   "src": "images/ch23-1.webp",
+   "caption": "Un record royal"
+  },
+  {
    "type": "text",
    "value": "— Avec un seul royaume, Majesté, vous restez dans la course."
   },
@@ -315,6 +320,11 @@
    "value": "Il sonne si fort qu'un garde lâche son tampon. Les clés tintent et les boucles de ceinture claquent. Dazy ouvre les bras et serre le réveil contre elle. Il continue de sonner, et je crois qu'il ne pourrait pas s'arrêter. Une poussière inattendue m'entre dans les deux yeux. Cela arrive, dans les entrepôts."
   },
   {
+   "type": "image",
+   "src": "images/ch23-2.webp",
+   "caption": "Enfin au bon endroit"
+  },
+  {
    "type": "text",
    "value": "Dazy prend enfin le stylo."
   },
@@ -357,6 +367,11 @@
   {
    "type": "text",
    "value": "— Plus à gauche, ordonne-t-elle. Parfait. Ne respirez pas trop fort."
+  },
+  {
+   "type": "image",
+   "src": "images/ch23-3.webp",
+   "caption": "Ne respirez pas trop fort"
   },
   {
    "type": "text",

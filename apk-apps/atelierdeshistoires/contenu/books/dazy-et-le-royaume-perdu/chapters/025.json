@@ -63,6 +63,11 @@
    "value": "— Je connais ce système, avoue Gustave. Regardez sur le crochet."
   },
   {
+   "type": "image",
+   "src": "images/ch25-1.webp",
+   "caption": "Un classement très personnel"
+  },
+  {
    "type": "text",
    "value": "À « Quais », des panneaux se disputent pour savoir quelle voie est la plus romantique. Sir Pépin prend parti pour la voie trois."
   },
@@ -113,6 +118,11 @@
   {
    "type": "text",
    "value": "Nous bondissons tous les deux, et nous retombons assis. L'agrafeuse a attaché nos vestes."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-2.webp",
+   "caption": "Inséparables, pour le moment"
   },
   {
    "type": "text",
@@ -309,6 +319,11 @@
   {
    "type": "text",
    "value": "Je voudrais trouver une belle phrase. Il n'y en a pas. Alors j'ouvre les bras et j'attends. Elle hésite, puis fait un pas vers moi. Je la serre avec précaution. Elle est dure et légère, et elle sent la poussière des vieux théâtres. Sa main se pose sur mon dos, d'abord toute raide. Puis, une à une, ses articulations se détendent."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-3.webp",
+   "caption": "Une à une, les articulations se détendent"
   },
   {
    "type": "text",

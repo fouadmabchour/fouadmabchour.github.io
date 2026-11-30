@@ -95,6 +95,11 @@
    "value": "Croquembourg est là. Grandeur nature."
   },
   {
+   "type": "image",
+   "src": "images/ch29-1.webp",
+   "caption": "De l'autre côté de la porte"
+  },
+  {
    "type": "text",
    "value": "Gustave retire sa couronne."
   },
@@ -243,6 +248,11 @@
    "value": "Quand ils se séparent enfin, Anselmine lui prend les deux mains."
   },
   {
+   "type": "image",
+   "src": "images/ch29-2.webp",
+   "caption": "Sa chaise n'est pas pressée"
+  },
+  {
    "type": "text",
    "value": "— Tu rentres avec nous ? Seulement si tu le veux. Ta chaise n'est pas pressée."
   },
@@ -333,6 +343,11 @@
   {
    "type": "text",
    "value": "— Je t'attendais."
+  },
+  {
+   "type": "image",
+   "src": "images/ch29-3.webp",
+   "caption": "Six secondes de retard"
   },
   {
    "type": "text",

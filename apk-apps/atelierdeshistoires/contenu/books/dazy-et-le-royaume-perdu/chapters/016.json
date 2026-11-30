@@ -79,6 +79,11 @@
    "value": "C'est à droite. C'est même à droite trois fois de suite, sauf la fois où c'est un placard à balais. Le roi nous fait descendre un escalier, admirer une cascade souterraine, puis remonter le même escalier en expliquant que, dans ce sens, il est beaucoup plus intéressant. Nous passons devant une pierre en forme de botte. Puis nous repassons devant elle. Au quatrième passage, Sir Pépin la salue."
   },
   {
+   "type": "image",
+   "src": "images/ch16-1.webp",
+   "caption": "Une vieille connaissance"
+  },
+  {
    "type": "text",
    "value": "— Une vieille connaissance, dit-il. Elle, au moins, sait où elle est."
   },
@@ -147,6 +152,11 @@
    "value": "Gustave ne dit rien. Il regarde son pays, les deux mains sur la poignée de Sir Pépin. Ses yeux brillent."
   },
   {
+   "type": "image",
+   "src": "images/ch16-2.webp",
+   "caption": "Le pays qu'il avait oublié de regarder"
+  },
+  {
    "type": "text",
    "value": "— Ils vont être si soulagés de me revoir, murmure-t-il. J'espère qu'ils n'ont pas trop pleuré."
   },
@@ -193,6 +203,11 @@
   {
    "type": "text",
    "value": "Depuis le fond de la grotte, le tableau doit être magnifique. Moi au milieu, le biscuit croqué près de la bouche, la boîte rouge pleine dans l'autre main et la longue-vue qui pointe hors de ma sacoche. À gauche, près des fougères, Oscar, les lunettes de travers et la bouche grande ouverte. À droite, devant la rivière turquoise, Gustave, pâle sous sa couronne penchée, le parapluie serré dans la main. Et derrière nous, au soleil couchant, le château, les maisons et les cascades que nous sommes venus sauver."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-3.webp",
+   "caption": "Ch'est permich"
   },
   {
    "type": "text",
