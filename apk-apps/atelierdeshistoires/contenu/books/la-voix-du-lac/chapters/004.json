@@ -35,6 +35,11 @@
    "value": "— Un bon tapis. Il avait tellement plu les jours d'avant, j'ai trouvé ça drôle qu'elle soit si sèche. Et puis les bateaux de recherche sont arrivés et je n'y ai plus pensé. On cherchait un garçon, petite, pas des feuilles."
   },
   {
+   "type": "image",
+   "src": "images/ch04-1.webp",
+   "caption": "Un tapis de feuilles"
+  },
+  {
    "type": "text",
    "value": "Il me tape doucement sur l'épaule, comme pour s'excuser d'avoir parlé. J'emporte les truites, et les feuilles avec elles."
   },
@@ -89,6 +94,11 @@
   {
    "type": "text",
    "value": "Il porte la main à son cœur, blessé. Je l'aime. Je le sais en ce moment précis avec une simplicité qui me fait du bien."
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-2.webp",
+   "caption": "Seize sur vingt"
   },
   {
    "type": "text",
@@ -197,6 +207,11 @@
   {
    "type": "text",
    "value": "Cette fois, il n'y a rien d'autre dans sa voix que de l'inquiétude."
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-3.webp",
+   "caption": "L'écharpe grise"
   },
   {
    "type": "text",

@@ -27,6 +27,11 @@
    "value": "Marianne sourit, puis aperçoit entre deux toits la ligne sombre des sapins. Son sourire ne résiste pas."
   },
   {
+   "type": "image",
+   "src": "images/ch18-1.webp",
+   "caption": "Le retour de Marianne"
+  },
+  {
    "type": "text",
    "value": "Je lui ai tout raconté au téléphone, en trois soirs. Jeudi, l'appel a duré deux heures. Elle a écouté l'histoire des messages sans m'interrompre, ce qui m'a inquiétée davantage que des cris. Elle m'a demandé si j'allais bien, si d'autres gens les avaient entendus, si la capitaine savait. Vendredi, j'ai répété la dernière phrase de la cassette 6. Elle est restée si longtemps sans parler que j'ai cru la communication coupée. Hier, je lui ai dit que le Verrou était dangereux et qu'elle pouvait rester chez elle."
   },
@@ -219,6 +224,11 @@
    "value": "Le prénom glisse sur l'eau. Je le dis à mon tour. Nous posons les fleurs une par une. Elles s'écartent lentement, blanches et bleues, et certaines reviennent toucher la coque avant de partir. Ma mère laisse la dernière tremper entre ses doigts, puis elle ouvre la main."
   },
   {
+   "type": "image",
+   "src": "images/ch18-2.webp",
+   "caption": "Des fleurs sur le lac"
+  },
+  {
    "type": "text",
    "value": "Gaston nous attend au retour, son bonnet rouge serré contre son ventre. Il commence une phrase sur la boîte, sur toutes ces années, sur les vieux idiots. Marianne le prend dans ses bras avant le verbe. Il sort un mouchoir grand comme une voile. Clara arrive ensuite avec une soupe, trois tartes et l'opinion de sa cousine."
   },
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Je l'embrasse. Ses lèvres sont fraîches, sa main trouve la mienne et s'y arrête. Le baiser est doux, un peu maladroit, interrompu par son nez, puis par notre rire. Nous recommençons, plus lentement. Quand nous nous écartons, la première chouette appelle encore."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-3.webp",
+   "caption": "Au bord de l'eau"
   },
   {
    "type": "text",

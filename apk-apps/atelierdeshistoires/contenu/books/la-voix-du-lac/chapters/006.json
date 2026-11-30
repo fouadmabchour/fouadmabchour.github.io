@@ -71,6 +71,11 @@
    "value": "À sa place, j'aurais dit pire. Noam lui raconte Gaston, le ponton et les deux appels identiques. Il le fait sans insister, en donnant les heures. Clara cherche sur son visage le moment où il va rire. Comme il ne vient pas, elle se met à frotter un comptoir déjà propre."
   },
   {
+   "type": "image",
+   "src": "images/ch06-1.webp",
+   "caption": "Difficile à croire"
+  },
+  {
    "type": "text",
    "value": "— Et ce serait pour quand, ma catastrophe ?"
   },
@@ -227,6 +232,11 @@
    "value": "Les secouristes nous font tous remonter plus haut. L'un d'eux appelle aussitôt l'agent posté de l'autre côté : il va bien et personne n'est passé. Clara marche à côté de moi, une main sur la bouche. Lorsqu'elle la retire enfin, c'est pour murmurer :"
   },
   {
+   "type": "image",
+   "src": "images/ch06-2.webp",
+   "caption": "Là où la route s'arrête"
+  },
+  {
    "type": "text",
    "value": "— Je n'ai pas crié."
   },
@@ -277,6 +287,11 @@
   {
    "type": "text",
    "value": "— Vous souriez, remarque Noam."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-3.webp",
+   "caption": "Un problème technique"
   },
   {
    "type": "text",

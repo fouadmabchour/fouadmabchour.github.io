@@ -27,6 +27,11 @@
    "value": "Il pose une assiette devant moi. Il a gratté le noir au couteau et disposé les tartines côté présentable."
   },
   {
+   "type": "image",
+   "src": "images/ch30-1.webp",
+   "caption": "Un matin ordinaire"
+  },
+  {
    "type": "text",
    "value": "— Tu es sûre de vouloir y aller seule ?"
   },
@@ -155,6 +160,11 @@
    "value": "Au milieu du lac, je rentre les rames et les couche au fond de la barque. Les gouttes tombent des pelles, de plus en plus espacées. Il y a un an, au même endroit, je tendais l'oreille vers un homme en danger. Plus rien ne grésille. Le clocher est de nouveau sous l'eau, la cloche aussi. *La Loutre* tourne lentement sur elle-même, puis s'arrête."
   },
   {
+   "type": "image",
+   "src": "images/ch30-2.webp",
+   "caption": "Au milieu du lac"
+  },
+  {
    "type": "text",
    "value": "Je pose le petit lecteur sur le banc. Je branche le casque, celui dont ma mère a tordu l'arceau, et que je n'ai jamais voulu remplacer."
   },
@@ -197,6 +207,11 @@
   {
    "type": "text",
    "value": "Je retire le casque."
+  },
+  {
+   "type": "image",
+   "src": "images/ch30-3.webp",
+   "caption": "Écouter les vivants"
   },
   {
    "type": "text",

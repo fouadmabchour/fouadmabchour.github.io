@@ -15,6 +15,11 @@
    "value": "Le boîtier gris n'a rien d'effrayant. Il a un gros bouton, une grille cabossée et une rayure près de la poignée. Ce vieux boîtier a connu d'autres postes. Je me rappelle le jour où Elias l'a rayé, en descendant un escalier avec l'appareil sous un bras et un gâteau sous l'autre. Il avait sauvé le gâteau."
   },
   {
+   "type": "image",
+   "src": "images/ch13-1.webp",
+   "caption": "Débranchée"
+  },
+  {
    "type": "text",
    "value": "Je prends le marteau."
   },
@@ -163,6 +168,11 @@
    "value": "Noam signe. Je signe à mon tour. Nos deux noms se retrouvent collés au bas de la page, par manque de place."
   },
   {
+   "type": "image",
+   "src": "images/ch13-2.webp",
+   "caption": "Trois règles"
+  },
+  {
    "type": "text",
    "value": "— C'est aussi valable entre nous, dit-il."
   },
@@ -285,6 +295,11 @@
   {
    "type": "text",
    "value": "J'ouvre. Une femme d'une quarantaine d'années se tient sur le seuil, en caban marine, les cheveux bruns coupés au carré. Elle me fixe, et son visage se défait un peu. Elle regarde mes yeux gris. Je sais qu'on y retrouve ceux d'Elias."
+  },
+  {
+   "type": "image",
+   "src": "images/ch13-3.webp",
+   "caption": "Une visiteuse au crépuscule"
   },
   {
    "type": "text",

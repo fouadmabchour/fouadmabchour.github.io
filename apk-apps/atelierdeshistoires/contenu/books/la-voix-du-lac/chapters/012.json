@@ -39,6 +39,11 @@
    "value": "17 h 28. La route tourne autour d'un gros rocher. La voiture de Noam est garée devant la barrière, portière ouverte, phares allumés. L'alarme du tableau de bord répète un petit « ding » poli. De l'autre côté des planches rouges et blanches, le sentier monte entre les troncs, puis disparaît. J'aperçois un morceau de veste orange, beaucoup trop haut."
   },
   {
+   "type": "image",
+   "src": "images/ch12-1.webp",
+   "caption": "Devant la barrière"
+  },
+  {
    "type": "text",
    "value": "— Noam ! Reviens !"
   },
@@ -125,6 +130,11 @@
   {
    "type": "text",
    "value": "La voix se lève à gauche, frappe la paroi rocheuse et revient par la droite. Si je me fie à l'oreille droite, j'enverrai les sauveteurs au mauvais endroit. Je ferme les yeux. La première arrivée est le son direct. La seconde, plus molle, a perdu ses aigus contre la pierre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-2.webp",
+   "caption": "Écouter les vivants"
   },
   {
    "type": "text",
@@ -273,6 +283,11 @@
   {
    "type": "text",
    "value": "Je cherche une colère à lui donner. Je ne trouve qu'un garçon de vingt-six ans qui tremble parce qu'il a voulu protéger des promeneurs."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-3.webp",
+   "caption": "Sain et sauf"
   },
   {
    "type": "text",

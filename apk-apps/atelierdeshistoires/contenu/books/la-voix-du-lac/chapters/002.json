@@ -31,6 +31,11 @@
    "value": "L'homme est entré sans que je l'entende, ce qui m'arrive rarement. Il porte une veste orange rouille et une lampe au front. Ses cheveux noirs bouclent, humides de brume. Il essuie ses chaussures sur le paillasson, les deux, avec soin."
   },
   {
+   "type": "image",
+   "src": "images/ch02-1.webp",
+   "caption": "Le gardien du lac"
+  },
+  {
    "type": "text",
    "value": "— Elle a traversé de nuit, seule, avec une bouée, poursuit-il. C'est beaucoup d'efforts pour une farce. Cela dit, je serais curieux d'entendre cet appel. Noam Belkhir, je suis le gardien du lac."
   },
@@ -121,6 +126,11 @@
   {
    "type": "text",
    "value": "À quatorze heures, nous sommes accroupis sur les galets de la rive ouest. Depuis que l'eau a baissé, les piliers du grand ponton sont à découvert sur près d'un mètre. Les parties qui vivaient dans l'eau ont séché à l'air et le bois s'est ouvert. Noam passe le bout de son crayon dans une fente du troisième pilier. Le crayon y disparaît presque en entier."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-2.webp",
+   "caption": "Le bois s'est ouvert"
   },
   {
    "type": "text",
@@ -257,6 +267,11 @@
   {
    "type": "text",
    "value": "Elle flotte à quelques mètres, toujours attachée à son anneau. Ce bout du ponton est la seule partie encore debout."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-3.webp",
+   "caption": "Ce qui reste du ponton"
   },
   {
    "type": "text",

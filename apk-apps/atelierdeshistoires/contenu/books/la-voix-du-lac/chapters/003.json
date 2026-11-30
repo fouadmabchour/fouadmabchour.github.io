@@ -63,6 +63,11 @@
    "value": "Il regarde sa montre et écrit : « 8 h 32. Excuses à M. Serrel. » Puis il tourne le carnet vers moi pour que je vérifie. Cette fois, je ris. Cela me surprend autant que lui."
   },
   {
+   "type": "image",
+   "src": "images/ch03-1.webp",
+   "caption": "Excuses acceptées"
+  },
+  {
    "type": "text",
    "value": "L'écho tient un peu plus longtemps. C'est mon domaine, et j'aimerais que ce soit la bonne réponse. Nous sortons sur le ponton. Je frappe dans mes mains. La rive d'en face me renvoie le bruit, net, presque aussitôt. Plus au sud, le Verrou en renvoie un autre, plus sourd."
   },
@@ -171,6 +176,11 @@
    "value": "Dehors, un ouvrier lâche une planche sur les galets. Gaston sursaute. Il regarde de l'autre côté du lac, vers le toit de la cabane, et sa voix perd tout ce qu'elle avait de bougon."
   },
   {
+   "type": "image",
+   "src": "images/ch03-2.webp",
+   "caption": "De l'autre côté du lac"
+  },
+  {
    "type": "text",
    "value": "— Je l'ai laissée à sa place. Ta mère ne m'a rien demandé, alors je n'ai touché à rien. J'époussetais autour. Des fois, je lui disais bonjour, à cette machine. Tu vas me trouver bête."
   },
@@ -233,6 +243,11 @@
   {
    "type": "text",
    "value": "L'intérieur est beau. Les fils sont rangés par couleur et chaque soudure brille comme un petit grain. Je reconnais le soin d'Elias, cette façon qu'il avait de traiter le moindre objet comme un invité. Je suis chaque fil des yeux, sans rien toucher. Le quartz mène à l'antenne, l'antenne au récepteur, le récepteur au haut-parleur. Il n'y a pas de micro, de mémoire, de minuterie ni de bande."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-3.webp",
+   "caption": "Le soin d'Elias"
   },
   {
    "type": "text",

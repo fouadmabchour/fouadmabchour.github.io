@@ -51,6 +51,11 @@
    "value": "Il lève les yeux. D'habitude, il pèse ses promesses comme un épicier d'autrefois. Celle-ci prend longtemps."
   },
   {
+   "type": "image",
+   "src": "images/ch11-1.webp",
+   "caption": "Le poids d'une promesse"
+  },
+  {
    "type": "text",
    "value": "— D'accord. Demain, je reste loin des versants du lac. Je te le promets."
   },
@@ -271,6 +276,11 @@
    "value": "Il me sourit. Je pose ma main sur la table, près de la sienne, parce que l'endroit est libre. Son petit doigt touche le mien. Ni lui ni moi ne trouvons de raison de le déplacer."
   },
   {
+   "type": "image",
+   "src": "images/ch11-2.webp",
+   "caption": "Six pas de long"
+  },
+  {
    "type": "text",
    "value": "À 16 h 30, nous buvons un thé trop fort. À 17 heures, je vérifie la charge de l'enregistreur. L'équipe de la capitaine confirme qu'elle est à la base nautique. Théo ne répond plus à la radio de service, mais elle passe mal de ce côté du lac. Son dernier message, envoyé à 15 h 50, dit simplement : « Barrières posées ! »"
   },
@@ -313,6 +323,11 @@
   {
    "type": "text",
    "value": "La cabane me répond par le tic du poêle. Sa veste orange n'est plus au crochet. Dehors, un moteur démarre et des pneus écrasent le gravier. Le temps que j'ouvre la porte, les feux rouges de sa voiture disparaissent entre les sapins. Je crie son nom. Le bruit du moteur l'avale."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-3.webp",
+   "caption": "Un crochet vide"
   },
   {
    "type": "text",

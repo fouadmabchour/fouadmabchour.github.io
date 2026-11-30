@@ -15,6 +15,11 @@
    "value": "Le ressort saute sous l'établi. Je prends cela pour une réponse."
   },
   {
+   "type": "image",
+   "src": "images/ch29-1.webp",
+   "caption": "Un grille-pain têtu"
+  },
+  {
    "type": "text",
    "value": "J'ai choisi la soirée la plus ennuyeuse possible. Hier, à 22 h 05, ma propre voix est sortie du récepteur : j'étais dans la grotte, derrière les pierres. J'ai donc établi un plan d'une simplicité géniale : rester à la cabane, réparer le grille-pain et surveiller mes pâtes. Je n'ai pas raconté l'appel. Lundi soir, je dirai tout à Petite Oreille. Elle me demandera pourquoi j'ai attendu. Ma réponse est déjà prête, et elle est assez mauvaise."
   },
@@ -53,6 +58,11 @@
   {
    "type": "text",
    "value": "— Garde-moi la place, lui dis-je. Je reviens vider ton salon."
+  },
+  {
+   "type": "image",
+   "src": "images/ch29-2.webp",
+   "caption": "La Loutre à quai"
   },
   {
    "type": "text",
@@ -249,6 +259,11 @@
   {
    "type": "text",
    "value": "Alors je pense à elle. À sa manière de fermer les yeux pour écouter le lac, si sérieuse que je n'ai jamais osé bouger avant qu'elle les rouvre. Je souris tout seul."
+  },
+  {
+   "type": "image",
+   "src": "images/ch29-3.webp",
+   "caption": "Penser à Petite Oreille"
   },
   {
    "type": "text",

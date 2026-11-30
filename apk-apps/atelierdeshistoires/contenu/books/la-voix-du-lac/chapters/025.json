@@ -11,6 +11,11 @@
    "value": "Il est un peu plus de treize heures. La cassette 7 est posée sur un linge propre, au milieu de la table de la cabane. Irène l'a démontée avec un tournevis de bijoutier. Elle travaille sans parler, ce qui ne lui arrive jamais. Je tiens la lampe. La bande brune est gondolée, avec des taches blanches et des tours collés entre eux."
   },
   {
+   "type": "image",
+   "src": "images/ch25-1.webp",
+   "caption": "La septième cassette"
+  },
+  {
    "type": "text",
    "value": "— Le début de chaque face a mieux résisté, dit-elle enfin. Les tours du milieu sont en mauvais état. Si on force, ils se déchirent."
   },
@@ -81,6 +86,11 @@
   {
    "type": "text",
    "value": "— Sur le flanc du Verrou, au-dessus de l'entrée, j'ai trouvé une fente verticale. Je l'appelle la Cheminée. Cherchez trois hêtres qui ont presque le même pied. De l'air froid sort de la roche, juste derrière. Je ne l'ai vue que de dehors. Je ne sais pas par où on la rejoint à l'intérieur."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-2.webp",
+   "caption": "Les trois hêtres"
   },
   {
    "type": "text",
@@ -221,6 +231,11 @@
   {
    "type": "text",
    "value": "Noam remonte la fermeture de sa veste. Je rajuste son col, qui n'en a pas besoin."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-3.webp",
+   "caption": "Avant la relève"
   },
   {
    "type": "text",

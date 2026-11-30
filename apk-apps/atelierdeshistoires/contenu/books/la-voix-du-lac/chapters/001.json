@@ -47,6 +47,11 @@
    "value": "L'eau est vert foncé, presque noire sous les sapins de la rive d'en face. Elle s'est retirée de plusieurs mètres. Une bande de galets pâles borde la forêt, comme la marque que laisse un bain sur une baignoire. Au sud, le Verrou ferme le lac. C'est un immense tas de rochers couverts d'arbres, descendu de la montagne en 1902. En face, rive ouest, une fenêtre jaune s'allume au-dessus d'un long ponton. Gaston Pellerin dîne toujours tôt. Je passerai le voir demain, quand j'aurai trouvé quelque chose à dire à un homme qui m'a connue avec des dents en moins."
   },
   {
+   "type": "image",
+   "src": "images/ch01-1.webp",
+   "caption": "Une fenêtre sur l'autre rive"
+  },
+  {
    "type": "text",
    "value": "Au bout de notre propre ponton m'attend *La Loutre*. Gaston l'a gardée des années sous une bâche et l'a remise à l'eau pour mon arrivée. Sa coque verte brille d'une peinture neuve. Les deux rames sont rangées au fond, de chaque côté du banc central, exactement comme Elias les rangeait."
   },
@@ -65,6 +70,11 @@
   {
    "type": "text",
    "value": "C'est un récepteur gris, large comme une boîte à chaussures, avec un haut-parleur grillagé et un seul gros bouton. Elias l'avait fabriqué ici avec des pièces de récupération. L'antenne se dresse derrière, une tige de cuivre terminée par un petit éclat de quartz maintenu par du fil. Je me souviens de lui au téléphone : « Elle ne parle pas, Petite Oreille. Elle écoute. Elle est beaucoup mieux élevée que moi. »"
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-2.webp",
+   "caption": "Elle écoute"
   },
   {
    "type": "text",
@@ -168,11 +178,16 @@
   },
   {
    "type": "text",
-   "value": "Je rentre les rames et les pose au fond. *La Loutre* continue sur son élan. Je me lève lentement au milieu de la barque, les pieds bien écartés, et je cesse de bouger."
+   "value": "Je rentre les rames et les pose au fond. *La Loutre* continue sur son élan. Je reste assise au milieu de la barque, le dos bien droit, et je cesse de bouger."
   },
   {
    "type": "text",
    "value": "La brume m'entoure entièrement. Il n'y a plus de rive ni de ciel. Des gouttes tombent de mes cheveux sur le bois. Sous mes pieds, l'eau frotte le long de la coque, *chh, chh*. Je cherche un souffle, un clapotis irrégulier, une main qui frappe la surface. Le lac ne me donne rien de tout cela."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-3.webp",
+   "caption": "Au milieu du blanc"
   },
   {
    "type": "text",
@@ -184,7 +199,7 @@
   },
   {
    "type": "text",
-   "value": "Loin devant, un chien aboie. La rive ouest est droit devant, plus proche que je ne le pensais. Je me rassois, je reprends les rames et je tire jusqu'à ce que mes épaules brûlent. Une forme sombre sort enfin du blanc. C'est un pilier, puis un deuxième."
+   "value": "Loin devant, un chien aboie. La rive ouest est droit devant, plus proche que je ne le pensais. Je reprends les rames et je tire jusqu'à ce que mes épaules brûlent. Une forme sombre sort enfin du blanc. C'est un pilier, puis un deuxième."
   },
   {
    "type": "text",

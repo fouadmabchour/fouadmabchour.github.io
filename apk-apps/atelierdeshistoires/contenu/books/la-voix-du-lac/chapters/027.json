@@ -55,6 +55,11 @@
    "value": "Autour du trou, des veines de quartz renvoient ma lumière en éclats blancs. Je m'approche, les mains en porte-voix."
   },
   {
+   "type": "image",
+   "src": "images/ch27-1.webp",
+   "caption": "Un souffle dans la pierre"
+  },
+  {
    "type": "text",
    "value": "Je ne cherche pas à me rappeler l'enregistrement. Les mots arrivent parce que j'en ai besoin."
   },
@@ -203,6 +208,11 @@
    "value": "Il n'y a aucun tremblement dans sa voix, cette fois, aucune petite montée en fin de phrase. Depuis une semaine, j'y cherche le mensonge. J'aurais donné cher pour l'entendre encore."
   },
   {
+   "type": "image",
+   "src": "images/ch27-2.webp",
+   "caption": "Le début de la vérité"
+  },
+  {
    "type": "text",
    "value": "— J'étais venu enlever ses appareils de mesure, dit-il. Le samedi soir. Je ne voulais pas qu'il remette son rapport. La roche a bougé. J'ai perdu ma lampe, je ne retrouvais plus la sortie. Il était dehors. Il m'a crié de revenir. Je n'y arrivais pas. Il est entré pour m'aider."
   },
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Je lève la tête. Je ne vois que du noir. Plus de cri, soudain. Seulement le frottement d'une corde contre la roche, quelques graviers et des voix d'adultes qui s'échangent des ordres courts. Ma gorge se serre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch27-3.webp",
+   "caption": "Vers le haut"
   },
   {
    "type": "text",

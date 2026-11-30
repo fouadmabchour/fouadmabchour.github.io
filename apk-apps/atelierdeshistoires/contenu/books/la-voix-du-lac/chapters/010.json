@@ -23,6 +23,11 @@
    "value": "— J'essayais. Je suis meilleure avec les roches."
   },
   {
+   "type": "image",
+   "src": "images/ch10-1.webp",
+   "caption": "Au pied du Verrou"
+  },
+  {
    "type": "text",
    "value": "La balise a passé la nuit sur la table de la cabane. Je me suis relevée deux fois pour la regarder. Elias savait que l'eau s'échappait, et il le savait assez bien pour le graver dans du plastique. Pourtant, depuis douze ans, personne ne m'a jamais parlé d'une fuite."
   },
@@ -131,6 +136,11 @@
    "value": "Nous en approchons par un terrain plat. Entre deux racines, l'eau soulève le sol et retombe en un bouillon large comme une assiette. Elle est brune et lourde. Tout autour, une couronne de sable gris très fin s'est déposée sur les feuilles mortes. Le courant en apporte encore, grain après grain."
   },
   {
+   "type": "image",
+   "src": "images/ch10-2.webp",
+   "caption": "Le sable gris"
+  },
+  {
    "type": "text",
    "value": "Irène met un genou à terre, sans toucher au bouillon, et remplit un flacon au bord du filet d'eau. Elle le lève à la lumière. Au lieu de l'éclaircir, quelques secondes de repos font tomber au fond un bon centimètre de boue."
   },
@@ -213,6 +223,11 @@
   {
    "type": "text",
    "value": "Il rit, et son rire me surprend. Il est plus grave que sa voix et s'arrête net, comme s'il s'excusait d'avoir pris de la place. Je m'aperçois que j'aimerais l'entendre de nouveau. En cherchant une autre histoire de grille-pain, je verse du thé à côté de sa tasse."
+  },
+  {
+   "type": "image",
+   "src": "images/ch10-3.webp",
+   "caption": "L'histoire du grille-pain"
   },
   {
    "type": "text",

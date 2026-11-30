@@ -35,6 +35,11 @@
    "value": "Il ouvre les bras et attend. Je m'y réfugie. Son cœur cogne contre ma joue, presque deux fois plus vite que le tic-tac du réveil. Il me serre fort, la main à plat entre mes épaules. Il ne me dit pas que tout ira bien. Il ne promet que ce qu'il peut tenir. Dans cette cabane et à cette heure, il ne peut pas promettre grand-chose."
   },
   {
+   "type": "image",
+   "src": "images/ch23-1.webp",
+   "caption": "Ne rien cacher"
+  },
+  {
    "type": "text",
    "value": "— Je peux te promettre une chose, murmure-t-il pourtant. Cette fois, je n'irai nulle part sans prévenir. Je ne vais rien te cacher non plus."
   },
@@ -137,6 +142,11 @@
   {
    "type": "text",
    "value": "— Elle était drôlement froide, cette bouée, marmonne-t-il. Mais je n'ai jamais vu un aussi bel objet."
+  },
+  {
+   "type": "image",
+   "src": "images/ch23-2.webp",
+   "caption": "La gratitude de Gaston"
   },
   {
    "type": "text",
@@ -265,6 +275,11 @@
   {
    "type": "text",
    "value": "C'est la cloche du vieux clocher. Deux coups."
+  },
+  {
+   "type": "image",
+   "src": "images/ch23-3.webp",
+   "caption": "La note du clocher"
   },
   {
    "type": "text",

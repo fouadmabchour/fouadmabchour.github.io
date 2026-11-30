@@ -63,6 +63,11 @@
    "value": "Elle fourre un petit paquet dans les mains de ma mère, puis repart en racontant à un monsieur la vie entière de son four. Je me demande à quel moment elle respire."
   },
   {
+   "type": "image",
+   "src": "images/ch24-1.webp",
+   "caption": "L'énergie de Clara"
+  },
+  {
    "type": "text",
    "value": "Ma mère contemple le paquet. Le papier kraft est replié en pointe et tenu par un bout de ficelle. Elle passe le pouce sur le nœud. Puis elle reste là, au milieu du passage. Un chariot l'évite, puis un autre."
   },
@@ -147,6 +152,11 @@
    "value": "Depuis que l'eau a baissé, la barque repose au bout du ponton, sur une bande de vase et de galets. Nous la tirons sur la partie sèche de la rive, tous les quatre. Elle racle les pierres en grognant. Puis je m'agenouille devant le banc. La peinture verte est écaillée sur les bords. En dessous, je ne vois qu'un large caisson de bois, sans poignée ni serrure. On dirait seulement un banc un peu trop solide."
   },
   {
+   "type": "image",
+   "src": "images/ch24-2.webp",
+   "caption": "La Loutre sur la rive"
+  },
+  {
    "type": "text",
    "value": "— Il est en un seul morceau, dit Noam."
   },
@@ -213,6 +223,11 @@
   {
    "type": "text",
    "value": "C'est une boîte à biscuits, à peine plus grande que ma main. La rouille a mangé les coins et effacé presque toute l'image. On devine encore l'oreille d'un écureuil. Le ruban adhésif enroulé autour du couvercle a jauni. Une moitié s'est décollée et l'humidité s'est glissée dessous."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-3.webp",
+   "caption": "La boîte rouillée"
   },
   {
    "type": "text",

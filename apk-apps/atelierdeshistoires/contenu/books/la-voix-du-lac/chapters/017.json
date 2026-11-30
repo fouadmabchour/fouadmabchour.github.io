@@ -7,6 +7,11 @@
    "value": "Le samedi, les bureaux des Sources Serrel sont fermés, mais la voiture d'Adrien occupe sa place habituelle. Derrière les vitres de l'atelier, une chaîne de bouteilles vides attend lundi. On dirait un public qui patiente avant un spectacle."
   },
   {
+   "type": "image",
+   "src": "images/ch17-1.webp",
+   "caption": "Les Sources Serrel, un samedi"
+  },
+  {
    "type": "text",
    "value": "Noam coupe le moteur de la voiture automatique du parc. Sa cheville blessée est la gauche, et le médecin a donné son accord. J'ai demandé à voir le mot."
   },
@@ -117,6 +122,11 @@
   {
    "type": "text",
    "value": "Il baisse le front. Ses épaules, d'ordinaire si droites, disparaissent dans son manteau. Pendant quelques secondes, je vois un homme qui a perdu son neveu, et je voudrais m'arrêter là."
+  },
+  {
+   "type": "image",
+   "src": "images/ch17-2.webp",
+   "caption": "Le poids du souvenir"
   },
   {
    "type": "text",
@@ -309,6 +319,11 @@
   {
    "type": "text",
    "value": "Elle refait la dernière opération. Le résultat doit être le même, car elle souligne une seule fois et n'y touche plus."
+  },
+  {
+   "type": "image",
+   "src": "images/ch17-3.webp",
+   "caption": "Le dernier calcul"
   },
   {
    "type": "text",

@@ -19,6 +19,11 @@
    "value": "Le son sort des fenêtres étroites. Il est grave, avec un léger grincement à la fin. Une note plus haute traîne derrière la première, sans doute à cause d'une fêlure dans le bronze."
   },
   {
+   "type": "image",
+   "src": "images/ch09-1.webp",
+   "caption": "Une tour sur l'eau"
+  },
+  {
    "type": "text",
    "value": "— La cloche est restée ! s'exclame Irène. Plus de cent vingt ans sous l'eau, et elle fonctionne encore. On ne peut pas en dire autant de mes genoux."
   },
@@ -119,6 +124,11 @@
    "value": "Je m'équipe. Nous vérifions mon matériel à deux, une pièce après l'autre, sans sauter de ligne. Noam attache la corde, tire dessus et garde l'autre bout en main. Ses gestes sont sûrs. Quand il relève les yeux, il ne sourit pas."
   },
   {
+   "type": "image",
+   "src": "images/ch09-2.webp",
+   "caption": "Tout vérifier, deux fois"
+  },
+  {
    "type": "text",
    "value": "— On garde les signaux convenus, dit-il. Et si je te demande de remonter, tu remontes sans discuter."
   },
@@ -213,6 +223,11 @@
   {
    "type": "text",
    "value": "Irène a étalé une serviette sur le banc. Nous y posons la balise. À travers un petit hublot rayé, on devine des fils, une pile toute blanche et une carte électronique rongée. L'eau a fini par s'infiltrer."
+  },
+  {
+   "type": "image",
+   "src": "images/ch09-3.webp",
+   "caption": "Douze ans sous l'eau"
   },
   {
    "type": "text",

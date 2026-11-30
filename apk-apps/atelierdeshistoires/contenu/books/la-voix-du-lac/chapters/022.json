@@ -23,6 +23,11 @@
    "value": "Je pose le téléphone à côté de la vieille radio. L'un se tait, l'autre grésille. Ils forment un couple épuisant."
   },
   {
+   "type": "image",
+   "src": "images/ch22-1.webp",
+   "caption": "La radio veille"
+  },
+  {
    "type": "text",
    "value": "Noam gratte à la porte de la cabane, puis entre avec deux gobelets et un sac en papier. Il boite encore un peu, surtout le matin. Il pose le poids sur son pied gauche avec le sérieux d'un homme qui traverse un étang gelé."
   },
@@ -151,6 +156,11 @@
    "value": "Elle pose la main sur la mienne."
   },
   {
+   "type": "image",
+   "src": "images/ch22-2.webp",
+   "caption": "Sur le muret de l'école"
+  },
+  {
    "type": "text",
    "value": "— Il a payé ton école. Il m'appelait chaque dimanche. Pendant tout ce temps, il gardait ce papier dans son tiroir. Comment fait-on pour mettre les deux dans la même personne ?"
   },
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "Ma main reste en l'air."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-3.webp",
+   "caption": "Cette voix"
   },
   {
    "type": "text",

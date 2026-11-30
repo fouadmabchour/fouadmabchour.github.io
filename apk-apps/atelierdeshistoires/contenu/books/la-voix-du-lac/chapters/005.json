@@ -63,6 +63,11 @@
    "value": "Noam garde les yeux fermés encore un instant."
   },
   {
+   "type": "image",
+   "src": "images/ch05-1.webp",
+   "caption": "Une voix presque familière"
+  },
+  {
    "type": "text",
    "value": "— Quelque chose me parle. Mais je n'arrive pas à savoir quoi. J'ai peut-être entendu cette femme me dire bonjour tous les jours. Je ne l'ai jamais entendue avoir peur."
   },
@@ -199,6 +204,11 @@
    "value": "Vers seize heures, le ciel se couvre. Au cinquième ruisseau, je m'arrête net. L'eau passe sous la route et tombe de près de deux mètres sur des pierres. Je ferme les yeux, une oreille dans le casque, l'autre dans le vent."
   },
   {
+   "type": "image",
+   "src": "images/ch05-2.webp",
+   "caption": "Presque le bon ruisseau"
+  },
+  {
    "type": "text",
    "value": "— Presque, dis-je. C'est presque ça. La chute est la bonne, mais l'écho est différent."
   },
@@ -277,6 +287,11 @@
   {
    "type": "text",
    "value": "Une femme en doudoune violette descend. Quelques mèches blondes s'échappent de son chignon. Elle aperçoit Noam et lui adresse un grand signe, les bras chargés de paniers vides."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-3.webp",
+   "caption": "Sous le réverbère"
   },
   {
    "type": "text",

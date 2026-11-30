@@ -7,6 +7,11 @@
    "value": "Vendredi matin, la boîte d'Elias est ouverte sur la table de la cabane. Six cassettes debout, bien serrées, et un creux à la place de la septième."
   },
   {
+   "type": "image",
+   "src": "images/ch16-1.webp",
+   "caption": "La boîte ouverte"
+  },
+  {
    "type": "text",
    "value": "J'ai passé une partie de la nuit à chercher ce qui manque. J'ai soulevé la doublure, secoué le couvercle, éclairé chaque coin. Gaston a juré au téléphone qu'il n'avait jamais rien sorti de là. Je le crois. Sa voix grince quand il ment, en général à propos de la taille de ses truites."
   },
@@ -109,6 +114,11 @@
   {
    "type": "text",
    "value": "Le rire me prend par surprise, et les larmes passent avec. Je les laisse couler. Quand je peux de nouveau respirer sans bruit, je rembobine un peu et je relance."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-2.webp",
+   "caption": "Entre rire et larmes"
   },
   {
    "type": "text",
@@ -269,6 +279,11 @@
   {
    "type": "text",
    "value": "— Je me sens plus léger, continue Elias. Ce truc est trop gros pour moi tout seul. Il fallait un adulte. Un vrai, avec une cravate. Moi, j'ai vingt-deux ans et une chaussette de chaque couleur."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-3.webp",
+   "caption": "Un soir d'octobre 2015"
   },
   {
    "type": "text",

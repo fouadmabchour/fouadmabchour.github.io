@@ -75,6 +75,11 @@
    "value": "Elle n'a pas baissé les yeux. Une infirmière doit savoir dire les choses en face. Moi, j'ai besoin de regarder par la fenêtre."
   },
   {
+   "type": "image",
+   "src": "images/ch15-1.webp",
+   "caption": "Ce qu'elle n'avait jamais dit"
+  },
+  {
    "type": "text",
    "value": "— Vous n'êtes pas la mauvaise personne, dis-je enfin. Vous venez de me rendre un jour de sa vie que je n'avais pas."
   },
@@ -195,6 +200,11 @@
    "value": "Il ne répond pas. Dans la cheminée, une bûche s'affaisse. Il retire son bonnet, chose que je ne l'ai presque jamais vu faire, et le pose sur la table."
   },
   {
+   "type": "image",
+   "src": "images/ch15-2.webp",
+   "caption": "Une vieille promesse"
+  },
+  {
    "type": "text",
    "value": "— Tu me demandes la boîte, Maya ?"
   },
@@ -269,6 +279,11 @@
   {
    "type": "text",
    "value": "Il n'y a ni lettre ni photo. Elias a découpé une plaque de mousse avec son soin habituel, et y a taillé des emplacements pour ses cassettes. Sur chacune, un gros numéro au feutre et une date minuscule."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-3.webp",
+   "caption": "La boîte bleue"
   },
   {
    "type": "text",
