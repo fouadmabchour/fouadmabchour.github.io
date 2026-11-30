@@ -91,6 +91,11 @@
    "value": "— Il était professeur de dessin. Marc Caron. Il avait toujours du fusain sur le côté de la main et il en mettait partout, sur les nappes, sur les interrupteurs, sur mes cahiers. Le dimanche, il se lavait les mains avec une brosse, comme un chirurgien, parce que nous allions au cinéma."
   },
   {
+   "type": "image",
+   "src": "images/ch06-1.webp",
+   "caption": "Les dimanches au cinéma"
+  },
+  {
    "type": "text",
    "value": "— Tous les dimanches ?"
   },
@@ -207,6 +212,11 @@
    "value": "Il s'assied de nouveau. Moi, je quitte mon fauteuil et je m'installe sur le parquet, face à lui, du bon côté de la lumière. À cette distance, je distingue un point de reprise sur son col. Quelqu'un a recousu cette chemise avec un soin infini. Sa mère, sans doute."
   },
   {
+   "type": "image",
+   "src": "images/ch06-2.webp",
+   "caption": "Une belle équipe"
+  },
+  {
    "type": "text",
    "value": "— Nous faisons une belle équipe, dis-je. Vous ne savez pas faire les fins et je ne sais pas les regarder."
   },
@@ -317,6 +327,11 @@
   {
    "type": "text",
    "value": "Aucune bobine. Au fond du cercle de métal, il n'y a qu'un ruban de pellicule opaque, enroulé sur lui-même et long comme mon avant-bras. Une amorce. Elle a été coupée net, d'un seul coup de ciseaux. Dessous, on a glissé un papier plié en quatre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-3.webp",
+   "caption": "Au fond de la boîte"
   },
   {
    "type": "text",

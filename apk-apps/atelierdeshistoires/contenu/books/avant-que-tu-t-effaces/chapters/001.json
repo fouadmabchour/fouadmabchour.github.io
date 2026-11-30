@@ -31,6 +31,11 @@
    "value": "Elle a une cinquantaine d'années, des cheveux noirs coupés court, un tailleur bordeaux et des chaussures qui n'ont pas peur des flaques. Elle ouvre son parapluie, hésite, puis le tient au-dessus de nous deux. C'est peu de chose, mais je commence à la trouver moins effrayante."
   },
   {
+   "type": "image",
+   "src": "images/ch01-1.webp",
+   "caption": "Un parapluie pour deux"
+  },
+  {
    "type": "text",
    "value": "— L'électricité a été contrôlée la semaine dernière, ajoute-t-elle. La salle, la cabine, tout. L'escalier est solide, le balcon aussi. Le contrôleur a fait changer la batterie de secours du projecteur. Il m'a dit que c'était du beau matériel."
   },
@@ -85,6 +90,11 @@
   {
    "type": "text",
    "value": "Trois cent douze fauteuils rouges descendent en pente douce vers un grand rideau. Le balcon s'arrondit au-dessus de moi. Au plafond, un peintre patient a semé des constellations dorées sur un ciel presque noir. Certaines existent. D'autres, je crois, ont été inventées. L'une d'elles ressemble à un chat contrarié."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-2.webp",
+   "caption": "Un ciel semé d'étoiles"
   },
   {
    "type": "text",
@@ -225,6 +235,11 @@
   {
    "type": "text",
    "value": "L'écran est vide. Mais devant lui, au pied des premiers rangs, là où le faisceau s'élargit, un homme se tient debout. Il porte une chemise blanche, un gilet sombre et un nœud papillon. Un halo bleuté souligne ses épaules."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-3.webp",
+   "caption": "Devant l'écran"
   },
   {
    "type": "text",

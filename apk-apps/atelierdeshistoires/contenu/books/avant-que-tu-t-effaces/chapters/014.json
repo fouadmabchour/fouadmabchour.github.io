@@ -79,6 +79,11 @@
    "value": "La caméra est lourde, trapue, gris sombre, avec une clé de remontage sur le côté. Je n'ose pas la prendre. Gabriel l'a portée sur son épaule pendant deux ans. Tout ce que j'ai vu de *La Porte du matin*, cette ville vide, ces rues blanches, ces portes l'une après l'autre, est entré par ce petit rond de verre."
   },
   {
+   "type": "image",
+   "src": "images/ch14-1.webp",
+   "caption": "L'œil de Gabriel"
+  },
+  {
    "type": "text",
    "value": "— Elle était à la maison ce soir-là, dit Colette. Il l'avait posée sur la table de la cuisine, à côté de sa valise. La valise était bouclée. Maman avait mis une tarte dessus pour qu'il ne l'oublie pas."
   },
@@ -159,6 +164,11 @@
    "value": "Sous les lunettes rondes, le regard de Colette me pèse un moment. Puis elle hoche la tête."
   },
   {
+   "type": "image",
+   "src": "images/ch14-2.webp",
+   "caption": "Agaçant, mais bien répondu"
+  },
+  {
    "type": "text",
    "value": "— Bien répondu. Agaçant, mais bien répondu."
   },
@@ -213,6 +223,11 @@
   {
    "type": "text",
    "value": "Au beau milieu du texte, il y a un dessin. Un chat rond et furieux, aux moustaches en bataille. Dessous, deux petites empreintes de pattes ont séché dans l'encre."
+  },
+  {
+   "type": "image",
+   "src": "images/ch14-3.webp",
+   "caption": "Signé d'une patte"
   },
   {
    "type": "text",

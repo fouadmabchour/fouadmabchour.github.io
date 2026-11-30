@@ -83,6 +83,11 @@
    "value": "Je dévale les marches. Quand j'arrive, Naïm est assis par terre entre deux rangées. Sa deuxième lampe a roulé sous un siège. Gabriel s'est avancé jusqu'au bord de la lumière et s'est accroupi devant lui, l'air inquiet."
   },
   {
+   "type": "image",
+   "src": "images/ch11-1.webp",
+   "caption": "Un monsieur en nœud papillon"
+  },
+  {
    "type": "text",
    "value": "— Vous êtes tombé ? Je vous aiderais bien à vous relever, mais je dois vous prévenir : je ne suis pas très doué pour les poignées de main."
   },
@@ -267,6 +272,11 @@
    "value": "— Les interruptions ! Elle ne supportait pas qu'on arrête un film. Une fois, en plein orage, la foudre est tombée tout près et la salle s'est vidée. Un seul spectateur est resté, et il ronflait. J'ai voulu arrêter la séance. Elle m'a barré la route. « On finit, jeune homme. Ici, on finit toujours. » J'ai projeté quarante minutes pour un monsieur endormi."
   },
   {
+   "type": "image",
+   "src": "images/ch11-2.webp",
+   "caption": "Ici, on finit toujours"
+  },
+  {
    "type": "text",
    "value": "— Pourquoi ?"
   },
@@ -377,6 +387,11 @@
   {
    "type": "text",
    "value": "J'en sors un carnet bleu."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-3.webp",
+   "caption": "Derrière la plaque"
   }
  ]
 }

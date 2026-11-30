@@ -23,6 +23,11 @@
    "value": "— Colette ! Tu es là ! Je te vois, avec tes rides et ton fichu caractère !"
   },
   {
+   "type": "image",
+   "src": "images/ch25-1.webp",
+   "caption": "Je te vois"
+  },
+  {
    "type": "text",
    "value": "— Il était temps. J'ai mis mes lunettes du dimanche."
   },
@@ -97,6 +102,11 @@
   {
    "type": "text",
    "value": "La porte battante soupire. Une canne frappe la moquette, puis un pas, puis la canne. C'est un grand vieillard maigre, au manteau gris. J'attends une silhouette de vingt-six ans derrière lui. Il n'y en a pas. Il s'arrête à trois mètres de moi, et le voilà qui remonte son col de la main gauche. Armand faisait ce geste-là chaque fois que je criais « Moteur »."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-2.webp",
+   "caption": "Deux amis face à face"
   },
   {
    "type": "text",
@@ -285,6 +295,11 @@
   {
    "type": "text",
    "value": "Élise et moi rions, et je fais un pas vers elle pour lui montrer comment l'homme avancera. Un vrai pas de héros, décidé, le menton haut."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-3.webp",
+   "caption": "Un vrai pas de héros"
   },
   {
    "type": "text",

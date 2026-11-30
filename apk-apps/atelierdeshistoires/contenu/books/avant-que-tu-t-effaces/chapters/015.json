@@ -7,6 +7,11 @@
    "value": "Nous courons sous la pluie, tous les trois, sans parapluie. Colette mène la troupe, sa tresse dans le dos et son gilet moutarde grand ouvert. À soixante-huit ans, elle est la seule à ne pas être essoufflée."
   },
   {
+   "type": "image",
+   "src": "images/ch15-1.webp",
+   "caption": "Plus vite que la pluie"
+  },
+  {
    "type": "text",
    "value": "— Mademoiselle Caron, me lance-t-elle au coin de la place, je ne vais pas continuer à vous donner du « vous » alors que vous venez de ressusciter mon frère. Tu t'appelles Élise, je m'appelle Colette. Ça te va ?"
   },
@@ -267,6 +272,11 @@
    "value": "Il ferme les yeux. La lumière traverse ses paupières, ses épaules, le nœud papillon choisi par sa mère. Derrière lui, je devine la couture de l'écran. Jamais il ne m'a paru aussi fragile. Et pourtant, c'est la première fois que je le vois respirer comme quelqu'un qui en a besoin."
   },
   {
+   "type": "image",
+   "src": "images/ch15-2.webp",
+   "caption": "Dis-le encore"
+  },
+  {
    "type": "text",
    "value": "— Si je sors d'ici, murmure-t-il, tu crois que le café a toujours le même goût ?"
   },
@@ -349,6 +359,11 @@
   {
    "type": "text",
    "value": "À ses pieds, en travers du passage, quelqu'un a laissé tomber une canne en bois."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-3.webp",
+   "caption": "En travers du passage"
   }
  ]
 }

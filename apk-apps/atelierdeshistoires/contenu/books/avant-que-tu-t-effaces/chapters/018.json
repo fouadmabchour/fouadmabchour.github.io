@@ -27,6 +27,11 @@
    "value": "Colette est installée au fond de la librairie, une loupe coincée devant l'œil. Elle a ouvert le moteur à ressort de la caméra sur un torchon propre et range chaque vis dans une coupelle. Je tire une chaise en face d'elle."
   },
   {
+   "type": "image",
+   "src": "images/ch18-1.webp",
+   "caption": "La patience d'une horlogère"
+  },
+  {
    "type": "text",
    "value": "— Gabriel m'a raconté sa dernière soirée. Armand était là. Dans la cabine. Ils se disputaient quand tout est devenu noir."
   },
@@ -81,6 +86,11 @@
   {
    "type": "text",
    "value": "Le soir, je n'allume pas la lampe. Le prénom de Gabriel, perdu pendant une seconde, me coupe toute envie de tricher. Je m'assieds quand même au premier rang, dans la seule clarté d'une lampe de poche, et je mange un sandwich en regardant l'endroit où il se tient d'habitude. Je lui garde le siège de gauche. Au bout d'un moment, je me surprends à lui proposer un cornichon."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-2.webp",
+   "caption": "Le siège gardé"
   },
   {
    "type": "text",
@@ -229,6 +239,11 @@
   {
    "type": "text",
    "value": "Elle lève la tête vers les étais, puis vers la façade bleu nuit. La pluie y a laissé de longues traînées claires."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-3.webp",
+   "caption": "Négocier sous les étais"
   },
   {
    "type": "text",

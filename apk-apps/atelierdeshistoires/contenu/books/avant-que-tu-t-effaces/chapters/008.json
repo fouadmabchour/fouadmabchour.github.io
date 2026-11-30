@@ -83,6 +83,11 @@
    "value": "Sur l'écran, il est là aussi. Le Gabriel du film porte un long manteau sombre. Il marche dans une ville vide, où même les volets paraissent retenir leur respiration. Il frappe à une porte. Personne. À la suivante. Personne. Il frappe à celle d'une boulangerie, d'une école, d'un pigeonnier. Un escalier monte le long d'un mur et s'achève devant une porte accrochée dans le ciel."
   },
   {
+   "type": "image",
+   "src": "images/ch08-1.webp",
+   "caption": "Une porte dans le ciel"
+  },
+  {
    "type": "text",
    "value": "— Il n'y avait rien derrière, dit Gabriel près de moi. Deux planches et Armand. Il poussait avec son dos, parce que le vent la faisait tomber. Regarde en bas, à droite. Tu vois le bout de chaussure ?"
   },
@@ -133,6 +138,11 @@
   {
    "type": "text",
    "value": "Je tourne la tête. L'autre Gabriel, celui de ce soir, ne regarde pas l'écran. C'est moi qu'il regarde."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-2.webp",
+   "caption": "Tu rates ton film"
   },
   {
    "type": "text",
@@ -201,6 +211,11 @@
   {
    "type": "text",
    "value": "Je relève les yeux. À partir de là, je ne compte plus. Mes pieds se débrouillent sans moi. Son visage est tout près, le bleu du faisceau court dans ses cheveux noirs et les poussières d'or tournent entre nous au rythme de nos pas. Il y a quelques centimètres d'air entre ma main et la sienne. C'est tout ce que nous avons, et je n'ai envie d'être nulle part ailleurs."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-3.webp",
+   "caption": "Quelques centimètres d'air"
   },
   {
    "type": "text",

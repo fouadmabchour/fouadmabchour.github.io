@@ -27,6 +27,11 @@
    "value": "Colette l'a montée cette nuit. Elle est en bois léger, avec un cadre posé sur deux traverses, une poignée ronde et des charnières de laiton qui ne feront jamais de bruit. Elle est jaune. Un jaune franc de citron et de boutons-d'or, encore un peu frais sur la tranche."
   },
   {
+   "type": "image",
+   "src": "images/ch27-1.webp",
+   "caption": "Un jaune franc"
+  },
+  {
    "type": "text",
    "value": "— À l'image, elle sera grise, ai-je dit quand elle l'a apportée."
   },
@@ -179,6 +184,11 @@
    "value": "— Elle est jaune, souffle-t-il. Comme Colette me l'a dit."
   },
   {
+   "type": "image",
+   "src": "images/ch27-2.webp",
+   "caption": "La porte de Colette"
+  },
+  {
    "type": "text",
    "value": "— Comme la nôtre, dit Colette. Tu t'en souviens ?"
   },
@@ -297,6 +307,11 @@
   {
    "type": "text",
    "value": "— Derrière la caméra. Juste là."
+  },
+  {
+   "type": "image",
+   "src": "images/ch27-3.webp",
+   "caption": "Derrière la caméra"
   },
   {
    "type": "text",

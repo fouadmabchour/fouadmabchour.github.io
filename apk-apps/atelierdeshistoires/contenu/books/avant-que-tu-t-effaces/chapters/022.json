@@ -71,6 +71,11 @@
    "value": "Colette regarde le réveil ouvert devant elle, les roues minuscules, le mécanisme arrêté. Je vois passer sur son visage la petite fille de dix ans, puis toutes les femmes qu'elle a été ensuite. J'ai honte de lui demander quatre jours après cinquante-huit années. Elle finit par hocher la tête."
   },
   {
+   "type": "image",
+   "src": "images/ch22-1.webp",
+   "caption": "Un mécanisme arrêté"
+  },
+  {
    "type": "text",
    "value": "— Quarante ans d'horlogerie, dit-elle. Je sais attendre un mécanisme jusqu'à vendredi. Après vendredi, je le démonte."
   },
@@ -211,6 +216,11 @@
    "value": "Je ris et je pleure en même temps. Je m'essuie les yeux avec un gant de coton blanc, parce que je n'ai rien d'autre en poche. Il me regarde faire comme si c'était le geste le plus élégant du siècle."
   },
   {
+   "type": "image",
+   "src": "images/ch22-2.webp",
+   "caption": "Le geste le plus élégant du siècle"
+  },
+  {
    "type": "text",
    "value": "— D'accord, dis-je. Je ne rallume pas sans la bobine. Mais je la retrouverai. Et je dormirai, et je mangerai, parce que Naïm me surveille. C'est ma part du contrat."
   },
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "Par le hublot, il est minuscule et bleu devant l'écran. Il a mis ses mains en porte-voix."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-3.webp",
+   "caption": "Une histoire à finir"
   },
   {
    "type": "text",

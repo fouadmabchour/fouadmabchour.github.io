@@ -15,6 +15,11 @@
    "value": "Je passe le pouce au fond de l'étui. Sous le feutre râpé, quelque chose forme une épaisseur plate. Le long du bord, le fil change. Partout, la couture est régulière, sauf sur dix centimètres où les points grimpent et se chevauchent."
   },
   {
+   "type": "image",
+   "src": "images/ch24-1.webp",
+   "caption": "Une drôle de couture"
+  },
+  {
    "type": "text",
    "value": "— Qui a cousu cela ? demandé-je. Un homme pressé ?"
   },
@@ -125,6 +130,11 @@
   {
    "type": "text",
    "value": "Il baisse la tête et se tait. Elle fait le tour du tapis, les bras croisés. Personne ne lui conseille de s'asseoir, personne ne lui parle de l'âge qu'a Armand ou de sa peine. Quand elle revient, elle pleure sans s'essuyer les joues."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-2.webp",
+   "caption": "Le temps d'être furieuse"
   },
   {
    "type": "text",
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "Naïm vient se placer contre mon épaule."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-3.webp",
+   "caption": "Plus aucun secret"
   },
   {
    "type": "text",

@@ -11,6 +11,11 @@
    "value": "— Du bois, déclare-t-il. Un bout en caoutchouc usé d'un seul côté."
   },
   {
+   "type": "image",
+   "src": "images/ch16-1.webp",
+   "caption": "Une canne sur le comptoir"
+  },
+  {
    "type": "text",
    "value": "— Et tu en conclus quoi ?"
   },
@@ -247,6 +252,11 @@
    "value": "Je m'assieds au bord du premier rang, la canne sur les genoux. Je lui raconte tout, dans l'ordre : la main sur la vitre, la phrase abandonnée, le refus. Je reprends ensuite les pièces que nous possédons. Dès ma première visite, Armand a prétendu se souvenir à peine de lui. Il a acheté le cinéma en 1970 et ne l'a jamais rouvert. La bobine 5 a disparu, quelqu'un a coupé son amorce et laissé deux mots dans la boîte."
   },
   {
+   "type": "image",
+   "src": "images/ch16-2.webp",
+   "caption": "Les pièces du puzzle"
+  },
+  {
    "type": "text",
    "value": "— Le carnet est clair, dis-je. La lumière garde ce qu'on interrompt. Ton film s'est arrêté avant la fin. J'ignore comment, mais je crois qu'Armand, lui, le sait."
   },
@@ -361,6 +371,11 @@
   {
    "type": "text",
    "value": "Je lève les yeux. Au-dessus de ma tête, une goutte se détache du bord et tombe sur ma manche. Je recule jusqu'à la chaussée déserte."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-3.webp",
+   "caption": "Sous la marquise"
   },
   {
    "type": "text",

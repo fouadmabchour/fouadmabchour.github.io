@@ -35,6 +35,11 @@
    "value": "Je tourne les pages avec une spatule souple. Nous lisons à voix basse : la construction du cinéma, les peintres perchés sous les étoiles du plafond, le choix des fauteuils. Puis un dessin occupe toute une page. C'est une lentille à facettes, entourée de rayons. Je la reconnaîtrais entre mille. Voilà dix jours que je la regarde briller."
   },
   {
+   "type": "image",
+   "src": "images/ch12-1.webp",
+   "caption": "La Veilleuse"
+  },
+  {
    "type": "text",
    "value": "Naïm approche la lampe."
   },
@@ -243,6 +248,11 @@
    "value": "Un long silence s'installe. Nous le laissons durer, alors que chaque seconde nous coûte. Il me regarde comme s'il cadrait quelque chose qu'il n'a pas le droit de manquer."
   },
   {
+   "type": "image",
+   "src": "images/ch12-2.webp",
+   "caption": "Laisser durer le silence"
+  },
+  {
    "type": "text",
    "value": "— Retrouve le film, dit-il enfin. On verra ensuite ce qu'il rend. J'aime mieux une fin que je ne comprends pas qu'une image qui s'use sans rien dire. Et si j'ai peur, je te le dirai. Ça te va ?"
   },
@@ -301,6 +311,11 @@
   {
    "type": "text",
    "value": "Une femme se tient sous la marquise. Elle a une longue tresse grise sur l'épaule, des lunettes rondes couvertes de gouttes de pluie et un gilet moutarde sous son imperméable ouvert. Elle doit avoir un peu moins de soixante-dix ans. Elle a couru, elle est à bout de souffle. Ses yeux bleus vont de moi à Naïm, puis glissent vers les portes de la salle."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-3.webp",
+   "caption": "Trois coups à la porte"
   },
   {
    "type": "text",

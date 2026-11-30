@@ -19,6 +19,11 @@
    "value": "À l'aube, le négatif sèche. Il me faut encore la matinée pour le tirer image par image dans ma petite tireuse, puis l'après-midi pour traiter la copie positive. Quand elle est enfin sèche, la nuit tombe déjà. Naïm a déposé trois sandwichs devant la porte, avec des mots de plus en plus menaçants. Le troisième dit : *Mange ou j'entre avec un mégaphone.*"
   },
   {
+   "type": "image",
+   "src": "images/ch28-1.webp",
+   "caption": "Sécher à l'aube"
+  },
+  {
    "type": "text",
    "value": "J'appelle tout le monde avant de prendre la loupe. J'aurais peut-être dû vérifier seule. Mais j'ai assez longtemps cru qu'on souffrait mieux sans témoin."
   },
@@ -179,6 +184,11 @@
    "value": "Les minutes passent. Naïm les annonce par la trappe à voix basse. Je regarde Gabriel et le film. Pour la première fois, je n'ai pas à choisir entre les deux."
   },
   {
+   "type": "image",
+   "src": "images/ch28-2.webp",
+   "caption": "Le film et lui"
+  },
+  {
    "type": "text",
    "value": "— Huit minutes ! dit Naïm."
   },
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "— Pas encore, dit Armand. Comptez, mon garçon. Comptez, et je tourne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-3.webp",
+   "caption": "Un, deux, un, deux"
   },
   {
    "type": "text",

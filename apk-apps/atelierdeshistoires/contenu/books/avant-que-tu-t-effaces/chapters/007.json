@@ -87,6 +87,11 @@
    "value": "Ensuite, je déplie une table de camping contre le ruban, de mon côté. Je pose une nappe à pois, deux assiettes dépareillées et deux verres d'eau. Puis je sors la soupe de lentilles de Naïm, du pain, un fromage, une salade et une part de tarte aux poires. Je remplis une seule assiette."
   },
   {
+   "type": "image",
+   "src": "images/ch07-1.webp",
+   "caption": "Une table pour deux"
+  },
+  {
    "type": "text",
    "value": "Gabriel s'assied par terre, de l'autre côté. Son menton arrive à la hauteur de la nappe. Il a l'air d'un enfant puni, en nœud papillon."
   },
@@ -223,6 +228,11 @@
    "value": "Je ris jusqu'à en avoir mal aux côtes. Quand je reprends mon souffle, il me regarde. Il ne commente plus rien. Il y a entre nous la nappe à pois, deux verres d'eau et un ruban blanc large comme deux doigts. Son assiette est restée vide. J'ai posé une fourchette à côté, bien droite, et je me demande soudain pour qui j'ai repassé cette nappe."
   },
   {
+   "type": "image",
+   "src": "images/ch07-2.webp",
+   "caption": "Une assiette vide"
+  },
+  {
    "type": "text",
    "value": "— Le premier soir, dis-je, ma main t'a traversé."
   },
@@ -269,6 +279,11 @@
   {
    "type": "text",
    "value": "Son sourire tremble."
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-3.webp",
+   "caption": "Alors nous sommes deux"
   },
   {
    "type": "text",

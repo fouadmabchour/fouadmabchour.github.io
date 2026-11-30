@@ -23,6 +23,11 @@
    "value": "Armand a maigri en quelques jours. Ses cheveux blancs, d'habitude si bien coiffés, retombent sur son front. Son gilet gris est propre, mais tout froissé. Il se tient au chambranle et il me regarde avec des yeux rouges."
   },
   {
+   "type": "image",
+   "src": "images/ch20-1.webp",
+   "caption": "La porte s'ouvre enfin"
+  },
+  {
    "type": "text",
    "value": "— Il a vraiment demandé cela ? Si j'avais appris à nager ?"
   },
@@ -97,6 +102,11 @@
   {
    "type": "text",
    "value": "— J'ai rallumé la salle pour lui crier que c'était fini. Il n'y avait plus personne. J'ai cru qu'il se cachait pour me faire enrager. Je l'ai cherché entre les rangs, derrière le rideau et dans la rue, sous la pluie. J'ai appelé jusqu'à ne plus avoir de voix."
+  },
+  {
+   "type": "image",
+   "src": "images/ch20-2.webp",
+   "caption": "Sous la pluie de 1968"
   },
   {
    "type": "text",
@@ -273,6 +283,11 @@
   {
    "type": "text",
    "value": "Sur l'étagère du milieu, dans la pénombre, il y a une jolie boîte ronde en métal bleu, décorée d'étoiles dorées."
+  },
+  {
+   "type": "image",
+   "src": "images/ch20-3.webp",
+   "caption": "La boîte aux étoiles"
   },
   {
    "type": "text",

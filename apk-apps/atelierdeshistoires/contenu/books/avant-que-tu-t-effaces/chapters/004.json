@@ -15,6 +15,11 @@
    "value": "Il est une heure de l'après-midi. La librairie est fermée pour le déjeuner, et nous occupons la grande table des romans policiers. Naïm a relevé les manches de son pull bleu ciel. Il a de la farine dans la barbe. Nous nous sommes connus à vingt ans, en nous disputant le même livre chez un bouquiniste. Je l'ai acheté. Il me le réclame à chacun de mes anniversaires."
   },
   {
+   "type": "image",
+   "src": "images/ch04-1.webp",
+   "caption": "Des crêpes et une enquête"
+  },
+  {
    "type": "text",
    "value": "— Lis-le à voix haute, me demande-t-il. J'écoute mieux quand je mâche."
   },
@@ -195,6 +200,11 @@
    "value": "Sa main se referme sur le pommeau de la canne. Il ne dit rien."
   },
   {
+   "type": "image",
+   "src": "images/ch04-2.webp",
+   "caption": "Une lampe verte"
+  },
+  {
    "type": "text",
    "value": "— Elles ont été tournées par Gabriel Morel, dis-je. Le projectionniste."
   },
@@ -289,6 +299,11 @@
   {
    "type": "text",
    "value": "Deux jeunes hommes rient devant les portes du Miroir. Le premier est grand et maigre. Il a déjà les yeux d'Armand Delcourt. L'autre porte un gilet sombre et un nœud papillon de travers."
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-3.webp",
+   "caption": "Une photographie mal cadrée"
   },
   {
    "type": "text",

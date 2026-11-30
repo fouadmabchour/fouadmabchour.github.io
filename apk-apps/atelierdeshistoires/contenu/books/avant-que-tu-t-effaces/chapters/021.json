@@ -47,6 +47,11 @@
    "value": "Je m'assieds par terre. Elle fait de même, de l'autre côté de la frontière. Nous avons l'air de deux enfants qui pique-niquent, avec rien à manger et une très mauvaise nouvelle entre nous."
   },
   {
+   "type": "image",
+   "src": "images/ch21-1.webp",
+   "caption": "De part et d'autre de la lumière"
+  },
+  {
    "type": "text",
    "value": "— Dis-moi tout, sans l'adoucir."
   },
@@ -187,6 +192,11 @@
    "value": "— Nous n'avions qu'un parapluie, un grand machin noir avec une baleine cassée. Je joue, je frappe à la porte, je me retourne pour demander si c'est bon. Sous le parapluie, il y a la caméra, sèche comme un biscuit. À côté, sous la pluie, il y a Armand. Il avait de l'eau qui lui coulait du nez, il claquait des dents, et il m'a dit : « Recommence, tu avais l'air d'un facteur. »"
   },
   {
+   "type": "image",
+   "src": "images/ch21-2.webp",
+   "caption": "La caméra d'abord"
+  },
+  {
    "type": "text",
    "value": "— Il avait raison ?"
   },
@@ -285,6 +295,11 @@
   {
    "type": "text",
    "value": "Elle tend l'écran vers moi, au ras de la lumière. Je me penche. L'image est d'une netteté incroyable. On y voit des rayonnages, une tasse et une lampe. Au milieu, une dame aux cheveux gris tressés rit si fort que ses lunettes rondes ont glissé. Elle porte un gilet moutarde et tient un minuscule tournevis, comme un chef d'orchestre sa baguette."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-3.webp",
+   "caption": "Quelque chose de doux"
   },
   {
    "type": "text",

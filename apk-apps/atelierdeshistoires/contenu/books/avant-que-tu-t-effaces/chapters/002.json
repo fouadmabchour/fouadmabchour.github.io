@@ -55,6 +55,11 @@
    "value": "De près, il a l'air d'avoir mon âge, ou à peine plus. Il a des cheveux noirs ondulés, les joues bien rasées et des yeux très bleus, encore plissés par la lumière. Ses chaussures sont cirées. Il n'a pas une trace de poussière sur lui, alors que j'en ai jusque dans les sourcils."
   },
   {
+   "type": "image",
+   "src": "images/ch02-1.webp",
+   "caption": "Pas une trace de poussière"
+  },
+  {
    "type": "text",
    "value": "— Vous avez un parapluie, remarque-t-il. Il pleut dans la cabine ?"
   },
@@ -169,6 +174,11 @@
   {
    "type": "text",
    "value": "Je recommence, parce que moi aussi, j'ai besoin d'être sûre. Le résultat est le même. Nous restons face à face, deux adultes raisonnables qui n'arrivent pas à se serrer la main."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-2.webp",
+   "caption": "Deux adultes raisonnables"
   },
   {
    "type": "text",
@@ -289,6 +299,11 @@
   {
    "type": "text",
    "value": "Il tourne la tête à droite, à gauche. Son regard s'arrête en bas de l'écran. Juste hors du faisceau, j'ai oublié ma lampe de poche sur l'accoudoir du premier fauteuil. Elle est restée allumée et elle éclaire le sol."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-3.webp",
+   "caption": "La lampe oubliée"
   },
   {
    "type": "text",

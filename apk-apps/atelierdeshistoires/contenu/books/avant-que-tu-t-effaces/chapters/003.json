@@ -15,6 +15,11 @@
    "value": "Ce lundi soir, je pose un journal sur le bord du premier rang. À côté, j'aligne une pièce de monnaie et une bouteille d'eau. La pièce doit prouver la date. La bouteille d'eau est pour moi. J'ai envisagé d'ajouter un schéma."
   },
   {
+   "type": "image",
+   "src": "images/ch03-1.webp",
+   "caption": "Les pièces à conviction"
+  },
+  {
    "type": "text",
    "value": "Je monte, j'allume, je redescends aussi vite que possible."
   },
@@ -133,6 +138,11 @@
   {
    "type": "text",
    "value": "Je ne dis rien. Il s'assoit par terre, au milieu du faisceau, les bras autour des genoux. La lumière continue de jouer dans ses cheveux. Je m'assois moi aussi sur le plancher, de l'autre côté du bord, pour que nos visages soient à la même hauteur."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-2.webp",
+   "caption": "À la même hauteur"
   },
   {
    "type": "text",
@@ -329,6 +339,11 @@
   {
    "type": "text",
    "value": "J'enfile mes gants. Je tourne les pages lentement, comme il me l'a demandé. Novembre défile : un concours de tartes, des travaux sur le pont, la neige annoncée. Le 1er décembre, rien. Le 2, rien non plus. Je commence à espérer. Il reste peut-être une explication bête, une panne, un déménagement. Une de ces vieilles erreurs qu'on peut corriger au crayon."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-3.webp",
+   "caption": "Lentement, comme promis"
   },
   {
    "type": "text",

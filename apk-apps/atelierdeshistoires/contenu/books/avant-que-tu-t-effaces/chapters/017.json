@@ -63,6 +63,11 @@
    "value": "— Je prenais le train le lendemain, à sept heures douze. J'avais un billet, une valise prêtée et un rendez-vous avec un distributeur. Un petit, hein ! Il m'avait écrit quatre lignes, et j'avais dormi avec la lettre. Il voulait bien regarder mon film, même inachevé. S'il aimait, il m'aidait à le finir."
   },
   {
+   "type": "image",
+   "src": "images/ch17-1.webp",
+   "caption": "Une valise pour Paris"
+  },
+  {
    "type": "text",
    "value": "— Tu allais partir longtemps ?"
   },
@@ -97,6 +102,11 @@
   {
    "type": "text",
    "value": "— Après la dernière séance, les gens étaient partis. Il était vingt-trois heures quarante, par là. J'ai lancé la bobine 5 et je suis descendu ici. C'était mon habitude quand je cherchais une image. Je me plantais devant l'écran, je sentais la porte fermée projetée sur mon dos et j'attendais qu'une idée me tombe dessus."
+  },
+  {
+   "type": "image",
+   "src": "images/ch17-2.webp",
+   "caption": "Le 30 novembre 1968"
   },
   {
    "type": "text",
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "Elle regarde son manteau. Elle défait le premier bouton, s'embrouille, abandonne. Quand elle relève la tête, elle pleure et elle rit à la fois."
+  },
+  {
+   "type": "image",
+   "src": "images/ch17-3.webp",
+   "caption": "Le manteau mal boutonné"
   },
   {
    "type": "text",

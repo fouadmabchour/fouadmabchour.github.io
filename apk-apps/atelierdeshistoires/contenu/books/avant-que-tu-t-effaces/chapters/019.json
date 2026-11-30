@@ -43,6 +43,11 @@
    "value": "Je lui montre, au coin de l'enveloppe, la chatte Plume que j'ai griffonnée. On dirait une pomme de terre moustachue."
   },
   {
+   "type": "image",
+   "src": "images/ch19-1.webp",
+   "caption": "Un timbre fait maison"
+  },
+  {
    "type": "text",
    "value": "— Elle est très digne, assure-t-il."
   },
@@ -215,6 +220,11 @@
    "value": "Il se penche. Je lève le visage vers le sien, sans franchir le bord du faisceau, et le bleu de ses yeux devient tout ce que je vois. Une particule dorée flotte entre nous, hésite et se pose sur rien. Nos visages se touchent presque. Une chaleur me vient aux joues, puis aux lèvres, légère comme celle d'une lampe qu'on approche d'une lettre. Je retiens ma respiration. Nous ne sommes pas en train de nous embrasser. Entre nous, il reste l'épaisseur d'une image de film, et aucun de nous deux ne peut la traverser."
   },
   {
+   "type": "image",
+   "src": "images/ch19-2.webp",
+   "caption": "Comme le soleil à travers une vitre"
+  },
+  {
    "type": "text",
    "value": "— Tu sens ? murmure-t-il."
   },
@@ -301,6 +311,11 @@
   {
    "type": "text",
    "value": "Il rouvre les yeux. Il a peur, et pas de disparaître. Il a peur d'avoir laissé derrière lui quelque chose que personne ne retrouvera jamais."
+  },
+  {
+   "type": "image",
+   "src": "images/ch19-3.webp",
+   "caption": "Une surprise envolée"
   },
   {
    "type": "text",

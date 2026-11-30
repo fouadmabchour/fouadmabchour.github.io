@@ -7,6 +7,11 @@
    "value": "Le dossier pèse deux kilos trois cents. Naïm l'a posé sur la balance de la librairie, celle des colis, pendant que je cherchais mes chaussures."
   },
   {
+   "type": "image",
+   "src": "images/ch26-1.webp",
+   "caption": "Un dossier de poids"
+  },
+  {
    "type": "text",
    "value": "— C'est plus lourd qu'un dictionnaire, annonce-t-il. Si Inès refuse de le lire, elle pourra toujours bloquer une pelleteuse avec."
   },
@@ -65,6 +70,11 @@
   {
    "type": "text",
    "value": "Inès sort une loupe. Je sors la mienne. Nous nous regardons, et elle manque de sourire."
+  },
+  {
+   "type": "image",
+   "src": "images/ch26-2.webp",
+   "caption": "Duel de loupes"
   },
   {
    "type": "text",
@@ -225,6 +235,11 @@
   {
    "type": "text",
    "value": "Colette est assise sur la première marche de l'escalier de la cabine. Son mètre ruban s'est déroulé jusqu'au milieu de l'allée. Elle a gardé son manteau. Sur ses genoux, elle a le cordon électrique de la lampe, qu'elle a débranché et emporté. Elle en serre la fiche si fort que ses doigts ont blanchi."
+  },
+  {
+   "type": "image",
+   "src": "images/ch26-3.webp",
+   "caption": "Sur la première marche"
   },
   {
    "type": "text",

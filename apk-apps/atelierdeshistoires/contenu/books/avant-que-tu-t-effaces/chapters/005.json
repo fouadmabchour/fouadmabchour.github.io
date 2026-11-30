@@ -31,6 +31,11 @@
    "value": "Élise s'assoit par terre, à la limite de la lumière. Elle retire ses gants, les plie en deux, puis en quatre."
   },
   {
+   "type": "image",
+   "src": "images/ch05-1.webp",
+   "caption": "À la limite de la lumière"
+  },
+  {
    "type": "text",
    "value": "— J'ai promis de tout vous dire, commence-t-elle."
   },
@@ -195,6 +200,11 @@
    "value": "Elle rit de nouveau. Deux fois dans la même séance ! Cadre serré sur son visage, une goutte de pluie accrochée à ses cheveux. Si j'avais ma caméra, je ne couperais pas."
   },
   {
+   "type": "image",
+   "src": "images/ch05-2.webp",
+   "caption": "Je ne couperais pas"
+  },
+  {
    "type": "text",
    "value": "Il y a une chose que je ne lui ai pas dite. Armand et moi avons eu des mots, ce soir-là. Des mots bêtes, de ceux qu'on répare le lendemain avec un café et une tape dans le dos. Mon lendemain n'est jamais arrivé. Je ne veux pas qu'elle juge mon meilleur ami là-dessus. Je préfère lui montrer le meilleur de nous deux."
   },
@@ -289,6 +299,11 @@
   {
    "type": "text",
    "value": "La lampe éclaire son visage de côté. Une larme descend le long de sa joue, puis une autre, et elle ne les essuie pas."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-3.webp",
+   "caption": "Derrière le hublot"
   },
   {
    "type": "text",
