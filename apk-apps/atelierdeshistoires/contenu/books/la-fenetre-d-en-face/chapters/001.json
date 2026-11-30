@@ -27,6 +27,11 @@
    "value": "La grosse lampe à piles est là, derrière le rouleau de kraft. J'appuie. Un rond blanc se pose sur le plafond."
   },
   {
+   "type": "image",
+   "src": "images/ch01-1.webp",
+   "caption": "Un rond de lumière"
+  },
+  {
    "type": "text",
    "value": "J'ouvre la fenêtre. La pluie s'est arrêtée d'un coup, et l'air sent la poussière mouillée. D'habitude, à cette heure, la rue est pleine de petits carrés jaunes. Ce soir, en face, la façade du 15 ressemble à une feuille noire que personne n'aurait encore découpée. Entre nos deux immeubles, il y a la ruelle, puis la palissade qui entoure le Carré. Nous y faisions pousser des courges et des disputes sur l'arrosage. Depuis le début de l'été, il y a un rez-de-chaussée tout neuf à la place des courges. On le devine à peine. Pour une fois, l'obscurité me rend service."
   },
@@ -113,6 +118,11 @@
   {
    "type": "text",
    "value": "Sur le drap, une renarde apparaît. Elle a l'air de sortir d'un nuage d'encre, avec une queue plus large que tout le reste."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-2.webp",
+   "caption": "L'héroïne entre en scène"
   },
   {
    "type": "text",
@@ -257,6 +267,11 @@
   {
    "type": "text",
    "value": "Un rocher apparaît, posé sur une ligne de vagues. Une tour y pousse, mince, un peu penchée, coiffée d'une petite cabine. C'est un phare. Il est découpé avec une précision incroyable, jusqu'aux barreaux du balcon."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-3.webp",
+   "caption": "De l'autre côté de la rue"
   },
   {
    "type": "text",

@@ -59,6 +59,11 @@
    "value": "Quand je raccroche, il est dix-sept heures quarante-huit. J'ai mis mon pull torsadé rouille, parce qu'il est doux et que je l'aime. J'ai aussi une trace de colle sur le coude, découverte trop tard. Je frotte, et la trace accueille une peluche. Je renonce avant qu'elle fonde une famille."
   },
   {
+   "type": "image",
+   "src": "images/ch04-1.webp",
+   "caption": "En route vers l'inconnu"
+  },
+  {
    "type": "text",
    "value": "La place du Marché-aux-Grains est baignée d'un soleil oblique. La fontaine en forme d'épi lance ses jets d'eau, et les pigeons s'y lavent avec un grand sérieux. Un kiosque vend des boissons chaudes. Des gens rentrent du travail, d'autres n'ont pas l'air pressés. De l'autre côté de l'eau, je vois le banc bleu."
   },
@@ -105,6 +110,11 @@
   {
    "type": "text",
    "value": "— Vous êtes plus petit que votre phare."
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-2.webp",
+   "caption": "Un léger malentendu"
   },
   {
    "type": "text",
@@ -241,6 +251,11 @@
   {
    "type": "text",
    "value": "L'horloge de la place indique dix-huit heures. Une aiguille tout en bas, l'autre tout en haut, exactement comme sur le drap. Je sors de ma poche la Renarde, son oreille recollée, et je la lisse sur mon genou. Le soleil rase les pavés et passe au travers des petites entailles de son pelage. Elle projette sa queue immense sur les lattes bleues."
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-3.webp",
+   "caption": "La Renarde attend"
   },
   {
    "type": "text",

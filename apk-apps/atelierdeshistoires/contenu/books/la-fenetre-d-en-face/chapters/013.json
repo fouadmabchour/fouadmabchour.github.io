@@ -143,6 +143,11 @@
    "value": "Elle ne trouve rien à répondre. Moi non plus, une fois seul."
   },
   {
+   "type": "image",
+   "src": "images/ch13-1.webp",
+   "caption": "La place déserte"
+  },
+  {
    "type": "text",
    "value": "Je rentre sans passer par la ruelle. Au quatrième étage du 12, une lumière est allumée derrière le rideau. Je détourne les yeux. Ma lampe est éteinte, et ce qui se passe chez elle ne m'appartient pas. Je voudrais l'appeler. Mais pour lui dire quoi ? « Je sais déjà, pour l'atelier » ? Elle me demanderait comment. Il faudrait répondre, et je n'en ai pas le courage. Chaque mensonge a besoin d'un mur porteur, et je passe mes nuits à en construire."
   },
@@ -231,6 +236,11 @@
    "value": "Mon père se tourne vers la fenêtre. Je connais ses colères et ses silences de négociation. Celui-ci est nouveau. Il dure plus longtemps qu'il ne le voudrait."
   },
   {
+   "type": "image",
+   "src": "images/ch13-2.webp",
+   "caption": "Le silence d'un père"
+  },
+  {
    "type": "text",
    "value": "— Je dirige une entreprise, dit-il enfin. Je ne vérifie pas chaque page."
   },
@@ -309,6 +319,11 @@
   {
    "type": "text",
    "value": "— La mairie recevra mon signalement demain, dis-je. J'assumerai ce qui me concerne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch13-3.webp",
+   "caption": "Face à face"
   },
   {
    "type": "text",

@@ -131,6 +131,11 @@
    "value": "Alors il reste debout, les mains vides, et la regarde faire. Dans la lumière, un fil d'or brille au bord de la cape."
   },
   {
+   "type": "image",
+   "src": "images/ch26-1.webp",
+   "caption": "Suivre la lumière"
+  },
+  {
    "type": "text",
    "value": "Un peu plus tard, il dit :"
   },
@@ -157,6 +162,11 @@
   {
    "type": "text",
    "value": "L'ombre arrive par la gauche. Elle couvre le premier pot, puis une feuille, puis une tomate, à moitié d'abord. On croirait que quelqu'un tire une couverture. Édouard consulte sa montre, mais cette fois, je sais qu'il n'a pas d'autre rendez-vous."
+  },
+  {
+   "type": "image",
+   "src": "images/ch26-2.webp",
+   "caption": "Les dernières tomates"
   },
   {
    "type": "text",
@@ -281,6 +291,11 @@
   {
    "type": "text",
    "value": "Personne ne répond. Je baisse les yeux vers la maquette. Nora a fini de la photographier, et Jonas nous a montré comment la manipuler. Pour me calmer les nerfs, je pince le toit du petit immeuble. Clic. L'étage se détache. Je le remets. Clic. Yasmine me lance un regard. Je l'enlève une dernière fois et, faute de mieux, je le pose sur ma table, entre mes ciseaux et un pot de colle. Il y tient très bien. Rien n'est cassé. On pourrait presque y habiter."
+  },
+  {
+   "type": "image",
+   "src": "images/ch26-3.webp",
+   "caption": "Sur la table de l'atelier"
   },
   {
    "type": "text",

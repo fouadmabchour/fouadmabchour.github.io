@@ -23,6 +23,11 @@
    "value": "Nos deux draps s'éclairent. Au-dessous, le chantier n'est qu'un gros bloc noir. Pour l'instant, il s'arrête bien plus bas que nos fenêtres. Je lève la Renarde. Ce soir, elle voyage dans une théière. Je l'ai découpée dans une boîte de céréales, avec un bec qui servira de proue. Elle avance sur une mer de laine, rame avec une petite cuillère et tourne en rond."
   },
   {
+   "type": "image",
+   "src": "images/ch08-1.webp",
+   "caption": "Voyage en théière"
+  },
+  {
    "type": "text",
    "value": "En face, le Veilleur sort son phare et braque dessus une énorme fourchette. Il pêche. Il remonte une chaussure, puis un parapluie, puis une seconde chaussure qui ne va pas avec la première. Je pouffe. Ma Renarde vide sa théière par le bec et manque de couler."
   },
@@ -97,6 +102,11 @@
   {
    "type": "text",
    "value": "Il garde les mains dans ses poches. Nous suivons le canal en silence, puis il se met à parler de sa mère et du zoo qu'elle inventait les soirs de panne. Elle lui montrait comment changer ses doigts en loup, en escargot, en vieille dame."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-2.webp",
+   "caption": "Le long du canal"
   },
   {
    "type": "text",
@@ -233,6 +243,11 @@
   {
    "type": "text",
    "value": "Le deuxième étage commence à s'élever. La boîte se balance un peu et passe au-dessus de la palissade. Son ombre glisse sur la façade du 12. Elle traverse les fenêtres d'Octave, puis le balcon de Suzanne. Instinctivement, celle-ci lève la main, comme pour retenir un chapeau."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-3.webp",
+   "caption": "L'ombre passe"
   },
   {
    "type": "text",

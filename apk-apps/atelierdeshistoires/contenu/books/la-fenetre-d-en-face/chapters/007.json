@@ -103,6 +103,11 @@
    "value": "Au fromage, Octave se lève en faisant claquer ses bretelles vertes. Il cherche l'embouchure dans ses poches, dans sa casquette, puis sous le chat. Finalement, il doit se contenter d'un discours."
   },
   {
+   "type": "image",
+   "src": "images/ch07-1.webp",
+   "caption": "Le président prend la parole"
+  },
+  {
    "type": "text",
    "value": "— Mes chers amis ! Grâce à Alma, notre porte-parole, deux cents signatures en une semaine !"
   },
@@ -173,6 +178,11 @@
   {
    "type": "text",
    "value": "Le 12 est une boîte de biscuits, le 15 une boîte à chaussures. Les Terrasses, ce sont six tranches de carton, une pour le rez-de-chaussée et cinq pour les étages. Raphaël trace, je découpe. Nous n'avons presque pas besoin de nous parler : je tends la main, et il y pose la règle ; il cherche la colle, et je la lui donne. À un moment, nos deux pouces restent collés au même coin de toit. Yasmine tousse. Nous décollons nos pouces."
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-2.webp",
+   "caption": "La rue en carton"
   },
   {
    "type": "text",
@@ -305,6 +315,11 @@
   {
    "type": "text",
    "value": "Elle sort sa liste. Moi, je regarde Raphaël. Je m'attends à ce qu'il dise qu'un carton est mal coupé ou qu'un chiffre est faux. Il a encore la pince à la main. Toute couleur a quitté son visage, jusqu'aux lèvres."
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-3.webp",
+   "caption": "Quelque chose ne va pas"
   },
   {
    "type": "text",

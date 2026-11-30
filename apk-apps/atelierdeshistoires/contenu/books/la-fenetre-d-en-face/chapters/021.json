@@ -43,6 +43,11 @@
    "value": "Hier soir, j'ai appelé ma mère. Elle rentrait ses pots de géraniums, et j'entendais la terre cuite racler le sol. Je lui ai tout raconté sans rien arranger : l'étude, ma signature, la réunion publique, Alma. Puis je lui ai demandé ce qu'elle ferait à ma place. Le bruit des pots s'est arrêté."
   },
   {
+   "type": "image",
+   "src": "images/ch21-1.webp",
+   "caption": "Les géraniums"
+  },
+  {
    "type": "text",
    "value": "— Je ne suis pas à ta place, m'a-t-elle répondu. Si je choisis pour toi, tu auras seulement changé de parent à qui obéir."
   },
@@ -267,6 +272,11 @@
    "value": "Elle est grise, fatiguée, et soudain beaucoup plus vieille que soixante ans. J'ai envie de m'excuser pour tout, y compris pour la météo."
   },
   {
+   "type": "image",
+   "src": "images/ch21-2.webp",
+   "caption": "Le père et le fils"
+  },
+  {
    "type": "text",
    "value": "— Je t'aime quand même, dis-je. Je pouvais le dire avant, mais je trouvais toujours un plan à te montrer à la place."
   },
@@ -337,6 +347,11 @@
   {
    "type": "text",
    "value": "La grue tourne. Le caisson passe devant le ciel, ralentit, puis descend vers les trois étages déjà posés."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-3.webp",
+   "caption": "Au-dessus des toits"
   },
   {
    "type": "text",

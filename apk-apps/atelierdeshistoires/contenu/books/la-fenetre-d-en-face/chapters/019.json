@@ -11,6 +11,11 @@
    "value": "Puis je vois une chemise bleu nuit, des cheveux bruns en bataille, un long tube de carton. Il est debout dans l'allée, hors d'haleine, et il ne regarde que moi."
   },
   {
+   "type": "image",
+   "src": "images/ch19-1.webp",
+   "caption": "Hors d'haleine"
+  },
+  {
    "type": "text",
    "value": "Personne ne parle. Le micro capte mon souffle et l'envoie dans les haut-parleurs. Toute la salle m'entend respirer."
   },
@@ -171,6 +176,11 @@
    "value": "Ma voix rebondit contre la façade de la mairie. Deux personnes sortent prendre l'air, nous voient et rentrent aussitôt. Je m'essuie le nez avec la feuille de Yasmine. Je viens de me moucher dans « Qui est R. M. ? ». En temps normal, j'aurais ri, et il aurait ri avec moi. Cette pensée me fait encore plus mal."
   },
   {
+   "type": "image",
+   "src": "images/ch19-2.webp",
+   "caption": "Trois pas"
+  },
+  {
    "type": "text",
    "value": "— Le dîner, dis-je. C'était le 15."
   },
@@ -297,6 +307,11 @@
   {
    "type": "text",
    "value": "Je détache le drap. Je le plie en deux, en quatre, en huit, jusqu'à ce qu'il refuse de devenir plus petit. Je range la Renarde dans une chemise en carton. Ma main frôle la lampe. Deux éclats voudraient dire « bonne nuit »."
+  },
+  {
+   "type": "image",
+   "src": "images/ch19-3.webp",
+   "caption": "Le drap plié"
   },
   {
    "type": "text",

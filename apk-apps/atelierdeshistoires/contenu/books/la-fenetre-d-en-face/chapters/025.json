@@ -23,6 +23,11 @@
    "value": "Il a lavé son tablier pour l'occasion. Autour de nous, l'atelier sent la sciure et la cire. Les machines sont arrêtées. On a tiré des bancs entre deux modules en cours de montage, et les salariés s'y installent par équipes, encore en chaussures de travail. Ils se gardent des places, se racontent leurs vacances, rient trop fort. Je connais beaucoup de prénoms. J'aurais préféré en connaître moins, ce matin."
   },
   {
+   "type": "image",
+   "src": "images/ch25-1.webp",
+   "caption": "Entre deux modules"
+  },
+  {
    "type": "text",
    "value": "Dans ma poche, mon téléphone vibre. Ma mère m'envoie la photo de ses bottes couvertes de boue, sans un mot. Je comprends : les pieds par terre. Je regarde les miens. Deux chaussettes noires. C'est déjà un progrès."
   },
@@ -109,6 +114,11 @@
   {
    "type": "text",
    "value": "Je connais bien ce moment plus facile. Je l'ai attendu pendant dix-sept jours avec quelqu'un qui me faisait confiance. Il n'est jamais venu."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-2.webp",
+   "caption": "Devant les équipes"
   },
   {
    "type": "text",
@@ -225,6 +235,11 @@
   {
    "type": "text",
    "value": "Elle pose les deux mains sur ses genoux pour se redresser. Son visage est très pâle, mais plus rien n'y est surveillé. J'y vois seulement une immense fatigue et, au-dessous, une sorte de soulagement qui commence."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-3.webp",
+   "caption": "Le choix de Carole"
   },
   {
    "type": "text",

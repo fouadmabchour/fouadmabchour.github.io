@@ -35,6 +35,11 @@
    "value": "Je baisse les yeux vers la nageoire. J'avais préparé une réponse pour l'argent, pour l'affiche et pour les billets déjà vendus. Pas pour ça."
   },
   {
+   "type": "image",
+   "src": "images/ch15-1.webp",
+   "caption": "Une décision difficile"
+  },
+  {
    "type": "text",
    "value": "— Non."
   },
@@ -139,6 +144,11 @@
    "value": "À quatorze heures, Suzanne arrive en taxi avec Octave, deux paniers ouverts et Monsieur Hublot. Celui-ci n'était pas invité. Il dormait dans le panier des doublures, et elle ne l'a découvert qu'au moment de payer la course. Elle inspecte les portants de la réserve des costumes."
   },
   {
+   "type": "image",
+   "src": "images/ch15-2.webp",
+   "caption": "Le passager surprise"
+  },
+  {
    "type": "text",
    "value": "— Ce manteau est à un roi, dit Bastien."
   },
@@ -233,6 +243,11 @@
   {
    "type": "text",
    "value": "Il se détourne. Ses yeux brillent. J'avance ma main sur l'accoudoir, la paume ouverte, et j'attends. Il la regarde longtemps, comme s'il n'avait pas le droit d'y toucher. Enfin, il y pose la sienne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-3.webp",
+   "caption": "Au dernier rang"
   },
   {
    "type": "text",

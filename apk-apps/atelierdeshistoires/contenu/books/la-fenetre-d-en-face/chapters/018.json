@@ -15,6 +15,11 @@
    "value": "Je regarde encore une fois la place. Raphaël devait être là à dix-sept heures trente. Hier, c'est lui qui m'a attendue pendant que j'étais aux urgences, et je ne voulais pas rater ce deuxième rendez-vous. J'ai demandé à Yasmine de s'occuper des chaises sans moi. J'ai attendu près d'une demi-heure, d'abord debout, puis assise. Il n'est pas venu."
   },
   {
+   "type": "image",
+   "src": "images/ch18-1.webp",
+   "caption": "L'attente"
+  },
+  {
    "type": "text",
    "value": "— Il a dû avoir un problème, dis-je."
   },
@@ -73,6 +78,11 @@
   {
    "type": "text",
    "value": "C'est donc lui. Je m'attendais à quelqu'un de plus froid. Il redresse le coin d'une affiche de son projet avec le pouce, comme moi quand un décor penche. Ses yeux brillent. Il a l'air ému, et cela me gêne : on se bat mieux contre quelqu'un qui n'a pas le trac."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-2.webp",
+   "caption": "L'homme au costume gris"
   },
   {
    "type": "text",
@@ -229,6 +239,11 @@
   {
    "type": "text",
    "value": "Carole a fermé les yeux."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-3.webp",
+   "caption": "Un instant de silence"
   },
   {
    "type": "text",

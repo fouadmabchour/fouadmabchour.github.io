@@ -27,6 +27,11 @@
    "value": "Il est penché sur un petit kiosque, une pince dans chaque main. Ses boucles blondes tiennent grâce à une pince à linge, et son tablier gris a des poches jusque dans le dos."
   },
   {
+   "type": "image",
+   "src": "images/ch09-1.webp",
+   "caption": "Le maître des maquettes"
+  },
+  {
    "type": "text",
    "value": "— Là, ma belle, murmure-t-il au kiosque. Encore un petit effort. Voilà."
   },
@@ -183,6 +188,11 @@
    "value": "Ce soir-là, je ferme mon rideau. Nous sommes convenus qu'il n'y aurait jamais d'explication à donner. C'est une belle règle : elle a été inventée pour laisser chacun libre, pas pour cacher un lâche. Assis par terre avec mes plans, je calcule de tête tous les soirs où j'aurais pu parler. Mardi, au banc bleu. Jeudi, dans son atelier, quand elle m'a montré où tombait la lumière. Dimanche, au treizième pas, quand sa main a frôlé la mienne. La somme est exacte, mais le résultat ne me plaît pas."
   },
   {
+   "type": "image",
+   "src": "images/ch09-2.webp",
+   "caption": "Rideau fermé"
+  },
+  {
    "type": "text",
    "value": "Mardi matin, je retrouve Jonas à neuf heures. Il a posé deux tasses de chocolat sur un plan raté et une troisième devant le kiosque."
   },
@@ -245,6 +255,11 @@
   {
    "type": "text",
    "value": "— Cette ombre n'existe pas, dit Jonas."
+  },
+  {
+   "type": "image",
+   "src": "images/ch09-3.webp",
+   "caption": "Une étrange découverte"
   },
   {
    "type": "text",

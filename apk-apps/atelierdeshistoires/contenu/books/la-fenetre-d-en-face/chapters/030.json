@@ -59,6 +59,11 @@
    "value": "Le jardin commence là où se trouvait la palissade. Une allée claire relie le 12 au 15. Il y a des bacs assez hauts pour jardiner sans se baisser, des pommiers encore maigres et un bassin peu profond. Au centre, deux bancs courbes se font presque face. On peut s'asseoir près de quelqu'un ou à une distance convenable pour bouder. Suzanne a testé les deux positions avec Octave."
   },
   {
+   "type": "image",
+   "src": "images/ch30-1.webp",
+   "caption": "Le jardin du Carré"
+  },
+  {
    "type": "text",
    "value": "C'est l'atelier de Raphaël et Jonas qui l'a dessiné, avec nous tous. Il occupe deux petites pièces au-dessus d'un garage à vélos, indépendantes de Montreval Habitat. Sur la porte, on lit : « Meyer et Serre-Montreval ». Les deux noms, en entier. Aux réunions, Raphaël relisait tout à voix haute, jusqu'au dernier robinet. Jonas, lui, faisait approuver chaque décision par ses maquettes."
   },
@@ -263,6 +268,11 @@
    "value": "La nuit tombe. Nous rangeons les tables et les pichets de citronnade vides. Les voisins rentrent chez eux les uns après les autres. Au milieu de l'allée, Raphaël et moi nous embrassons. Il sent la menthe et encore un peu le thon."
   },
   {
+   "type": "image",
+   "src": "images/ch30-2.webp",
+   "caption": "Un soir au jardin"
+  },
+  {
    "type": "text",
    "value": "— Chez toi ou chez moi ? demande-t-il."
   },
@@ -313,6 +323,11 @@
   {
    "type": "text",
    "value": "Je décroche la vieille Renarde. Ses réparations dessinent sur la toile toutes leurs petites veines. À côté, je place ma nouvelle silhouette : deux maisons, reliées par un pont, avec une porte ouverte dans chacune."
+  },
+  {
+   "type": "image",
+   "src": "images/ch30-3.webp",
+   "caption": "La nouvelle silhouette"
   },
   {
    "type": "text",

@@ -99,6 +99,11 @@
    "value": "L'architecte mystérieux apparaît sur le mur. Il ressemble à une casserole qui aurait reçu une mauvaise nouvelle. Suzanne lui glisse une dentelle autour du cou, parce que même les suspects ont droit à un col propre. Yasmine rit si fort qu'elle doit s'asseoir. Monsieur Hublot passe devant la lampe, et le suspect a tout à coup une queue gigantesque."
   },
   {
+   "type": "image",
+   "src": "images/ch11-1.webp",
+   "caption": "De quoi faire un portrait-robot"
+  },
+  {
    "type": "text",
    "value": "— Il nous manque le nez, dis-je. Raphaël, tu me passes les petits ciseaux, derrière toi ?"
   },
@@ -187,6 +192,11 @@
    "value": "Il fait oui de la tête et noue le sac de prunes. Il fait un nœud, puis un deuxième, puis un troisième. Suzanne l'observe par-dessus ses lunettes de couture. Elle ne dit rien, elle lui tend seulement une prune sauvée du désastre."
   },
   {
+   "type": "image",
+   "src": "images/ch11-2.webp",
+   "caption": "Un regard de couturière"
+  },
+  {
    "type": "text",
    "value": "— Mangez, jeune homme. Vous êtes pâle comme une doublure."
   },
@@ -265,6 +275,11 @@
   {
    "type": "text",
    "value": "J'attends. Je remarque une tache de prune sur sa manche et une toute petite coupure sur son index. Je pense qu'il va me parler de nous, qu'hier était trop rapide, ou trop beau. Mon cœur se prépare bêtement aux deux."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-3.webp",
+   "caption": "Les mots qui manquent"
   },
   {
    "type": "text",

@@ -11,6 +11,11 @@
    "value": "À côté de moi, ma mère a les mains sur les genoux. Elle a de la terre sous un ongle, malgré la robe et le train. Elle a acheté à l'entrée la place voisine et m'a prévenu qu'elle ne me donnerait aucun conseil."
   },
   {
+   "type": "image",
+   "src": "images/ch29-1.webp",
+   "caption": "Au dernier rang"
+  },
+  {
    "type": "text",
    "value": "— Maman ?"
   },
@@ -97,6 +102,11 @@
   {
    "type": "text",
    "value": "Elle marche. Il marche aussi. Leurs ombres s'arrêtent à un souffle l'une de l'autre, au milieu exact de la scène. Derrière eux, les deux portes restent ouvertes. Dans l'espace entre eux, la troupe fait lentement monter un disque doré. La Renarde cherchait l'endroit où dormait le soleil. Le voilà qui se lève."
+  },
+  {
+   "type": "image",
+   "src": "images/ch29-2.webp",
+   "caption": "Au milieu de la mer"
   },
   {
    "type": "text",
@@ -317,6 +327,11 @@
   {
    "type": "text",
    "value": "Je l'embrasse. Ses mains se posent sur mes épaules, les miennes dans son dos, et nous restons là, au milieu de la ruelle. Dans la rue, la trompette déraille complètement."
+  },
+  {
+   "type": "image",
+   "src": "images/ch29-3.webp",
+   "caption": "Le milieu de la ruelle"
   },
   {
    "type": "text",

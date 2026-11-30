@@ -27,6 +27,11 @@
    "value": "— Suzanne l'a monté à sept heures. Elle dit que c'est un prêt et qu'il faut le rendre dans le même état."
   },
   {
+   "type": "image",
+   "src": "images/ch20-1.webp",
+   "caption": "Un chat prêté"
+  },
+  {
    "type": "text",
    "value": "Le chat bâille, une patte sur mon menton. Je me lève avec précaution et j'ouvre le rideau du salon. Il fait jour, j'ai besoin de lumière pour travailler. La règle ne concerne que nos soirées. Je garde les yeux sur ma table, où les restes de papier noir attendent en désordre."
   },
@@ -93,6 +98,11 @@
   {
    "type": "text",
    "value": "Bastien passe la tête entre deux nuages. Il porte une couronne en carton, car il répétait le rôle de la mer, qui a selon lui « une âme de souveraine ». En voyant les ciseaux, il enlève la couronne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch20-2.webp",
+   "caption": "L'âme de la mer"
   },
   {
    "type": "text",
@@ -185,6 +195,11 @@
   {
    "type": "text",
    "value": "L'enveloppe est grande, en papier brun, sans mon nom dessus. Yasmine en sort des plans, quelques pages de calculs et deux feuilles agrafées."
+  },
+  {
+   "type": "image",
+   "src": "images/ch20-3.webp",
+   "caption": "L'enveloppe brune"
   },
   {
    "type": "text",

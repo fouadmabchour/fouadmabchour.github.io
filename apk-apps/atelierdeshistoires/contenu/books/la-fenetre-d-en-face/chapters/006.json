@@ -47,6 +47,11 @@
    "value": "Mon atelier se trouve derrière la scène, au bout d'un couloir où s'entassent des chaises. C'est une grande pièce au plafond haut, avec une verrière qui donne sur la cour. À dix heures du matin, le soleil tombe droit sur ma table. Des oiseaux de papier pendent à des fils, une ville blanche occupe trois étagères et une douzaine de nuages sèchent à l'envers."
   },
   {
+   "type": "image",
+   "src": "images/ch06-1.webp",
+   "caption": "L'atelier sous la verrière"
+  },
+  {
    "type": "text",
    "value": "Raphaël s'arrête sur le seuil. Il ne dit rien pendant un bon moment."
   },
@@ -189,6 +194,11 @@
   {
    "type": "text",
    "value": "Bastien est entré dans le faisceau. Il a quarante-quatre ans, les cheveux roux attachés, une écharpe violette qui fait trois fois le tour de son cou et une pomme à la main. Il recule, les yeux levés vers la toile."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-2.webp",
+   "caption": "L'entrée du directeur"
   },
   {
    "type": "text",
@@ -341,6 +351,11 @@
   {
    "type": "text",
    "value": "Je regarde Raphaël, et il me regarde. Entre nous, la Renarde attend, si grande qu'elle remplit presque la toile. Au loin, l'île du Veilleur est toute petite."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-3.webp",
+   "caption": "Une fin à inventer"
   },
   {
    "type": "text",

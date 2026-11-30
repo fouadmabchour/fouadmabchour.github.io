@@ -11,6 +11,11 @@
    "value": "Je pose ma brosse à dents. Le module est suspendu à la grue, au-dessus du Carré. C'est une grande boîte en bois blond, percée d'ouvertures. Par l'une d'elles, j'aperçois un lavabo tout neuf. Il tourne lentement, très digne, puis descend derrière la palissade."
   },
   {
+   "type": "image",
+   "src": "images/ch03-1.webp",
+   "caption": "Une salle de bains dans le ciel"
+  },
+  {
    "type": "text",
    "value": "— Bonjour, dis-je au lavabo."
   },
@@ -89,6 +94,11 @@
   {
    "type": "text",
    "value": "Yasmine Rahal est ma meilleure amie depuis six ans, et juriste depuis toujours, je pense. Elle conseille le collectif gratuitement. Debout au milieu de l'allée, en veste jaune moutarde, elle brandit sa première liste de la soirée. Monsieur Hublot arrive par la porte restée ouverte, longe le ruban adhésif et s'installe sur la table, sur la liste numéro deux."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-2.webp",
+   "caption": "La reine des listes"
   },
   {
    "type": "text",
@@ -269,6 +279,11 @@
   {
    "type": "text",
    "value": "Sur le banc, il pose une tasse. Trois rubans de vapeur en sortent. Il laisse un grand vide à côté, juste assez large pour une queue de renarde. Il attend. Ensuite, très lentement, une dernière forme descend au-dessus de la place vide, accrochée à un fil qui tremble."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-3.webp",
+   "caption": "Une place libre"
   },
   {
    "type": "text",

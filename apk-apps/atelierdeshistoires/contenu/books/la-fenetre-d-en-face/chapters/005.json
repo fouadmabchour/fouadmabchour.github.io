@@ -43,6 +43,11 @@
    "value": "Nous éclatons de rire au même instant. Elle rit avec tout le corps, pliée en deux, puis elle hoquette. Je ne sais pas où poser mes tasses. J'en renverse sur ma chaussure, et elle rit plus fort encore."
   },
   {
+   "type": "image",
+   "src": "images/ch05-1.webp",
+   "caption": "Le même fou rire"
+  },
+  {
    "type": "text",
    "value": "— Vous pouvez vous asseoir, dit-elle. Après tout, c'est votre banc. Vous l'avez dessiné."
   },
@@ -163,6 +168,11 @@
    "value": "Je m'accroche à ce mot. Mineure."
   },
   {
+   "type": "image",
+   "src": "images/ch05-2.webp",
+   "caption": "Un doute"
+  },
+  {
    "type": "text",
    "value": "— Qui construit ? dis-je."
   },
@@ -225,6 +235,11 @@
   {
    "type": "text",
    "value": "À vingt-deux heures, son rideau est ouvert et le mien aussi. Sur mon drap, le Veilleur plante un bonnet dans un pot et l'arrose. Un arbre à bonnets pousse. Sur le sien, la Renarde en attrape un, trop grand, et continue à marcher sans rien voir. Je me surprends à rire tout haut, seul dans mon séjour. Puis viennent deux éclats, et je lui réponds. Je ferme le rideau sans regarder le chantier en dessous."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-3.webp",
+   "caption": "L'arbre à bonnets"
   },
   {
    "type": "text",

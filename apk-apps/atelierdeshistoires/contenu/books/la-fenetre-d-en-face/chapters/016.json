@@ -39,6 +39,11 @@
    "value": "— Celle-là, c'est toi qui la poses, dit Yasmine. Il y a quelqu'un derrière ces initiales. Il doit pouvoir nous expliquer ce qu'il a signé."
   },
   {
+   "type": "image",
+   "src": "images/ch16-1.webp",
+   "caption": "Les conseils de Yasmine"
+  },
+  {
    "type": "text",
    "value": "Je plie la feuille en quatre et je la glisse dans ma poche, avec un reste d'étoile. Yasmine ramasse ses dossiers, puis regarde la lampe posée derrière mon drap."
   },
@@ -73,6 +78,11 @@
   {
    "type": "text",
    "value": "Je réponds avec la mer. Mes vagues montent et descendent sur deux baguettes, en sens contraire. La Renarde arrive de la gauche dans un parapluie en carton, ouvert et renversé. Le manche fait un mât très convenable. Elle rame avec une plume de mon pélican."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-2.webp",
+   "caption": "Une traversée en parapluie"
   },
   {
    "type": "text",
@@ -205,6 +215,11 @@
   {
    "type": "text",
    "value": "Son visage n'est plus celui d'un homme amoureux. Il est pâle, comme le jour où sa règle a glissé devant la maquette."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-3.webp",
+   "caption": "Dans la ruelle, tard le soir"
   },
   {
    "type": "text",

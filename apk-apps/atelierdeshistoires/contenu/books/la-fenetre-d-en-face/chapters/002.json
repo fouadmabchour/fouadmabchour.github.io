@@ -79,6 +79,11 @@
    "value": "Un bourdonnement monte, toutes les fenêtres clignotent, et la rue des Lanternes se rallume d'un seul coup."
   },
   {
+   "type": "image",
+   "src": "images/ch02-1.webp",
+   "caption": "La rue se rallume"
+  },
+  {
    "type": "text",
    "value": "Mon réfrigérateur reprend son discours. Quelqu'un crie « Le gratin ! ». Les gens s'applaudissent d'une fenêtre à l'autre comme s'ils avaient réparé la ligne eux-mêmes."
   },
@@ -105,6 +110,11 @@
   {
    "type": "text",
    "value": "Nous continuons tous les deux, sans public. Il fabrique un bateau, qui coule aussitôt. Je lui envoie un cygne, qui coule aussi, par solidarité. Il fait naître une baleine avec ses deux mains jointes. Elles sont grandes, avec des doigts souples, et le bout du pouce gauche fait l'œil. Je réponds avec mon crapaud. Le Veilleur consulte une sorte de livre, regarde le crapaud, reprend son livre, puis me montre... une moufle. Il suivait donc depuis le début."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-2.webp",
+   "caption": "Une baleine dans la nuit"
   },
   {
    "type": "text",
@@ -165,6 +175,11 @@
   {
    "type": "text",
    "value": "Suzanne est au bord de la ruelle, en gilet lavande, son chignon déjà de travers. Monsieur Hublot dort dans son panier à commissions, par-dessus les poireaux. Elle ne me demande même pas si j'ai bien dormi. Elle lève le menton vers la palissade."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-3.webp",
+   "caption": "Un dimanche dans la ruelle"
   },
   {
    "type": "text",

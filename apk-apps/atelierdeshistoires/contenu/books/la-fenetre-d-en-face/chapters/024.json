@@ -27,6 +27,11 @@
    "value": "La réserve s'étend sous toute la scène. Des forêts roulées dorment contre une moitié de château. Une vache à roulettes porte un diadème. Douze chaises dorées regardent une treizième, beaucoup plus grande, comme si elle avait promis de parler. Au plafond pend un homard rouge qui a servi de lustre, de balançoire et, d'après Bastien, de ministre."
   },
   {
+   "type": "image",
+   "src": "images/ch24-1.webp",
+   "caption": "La réserve des merveilles"
+  },
+  {
    "type": "text",
    "value": "— Comment c'est classé ? demande Raphaël."
   },
@@ -199,6 +204,11 @@
    "value": "Les arbres sont en fil de fer et en mousse verte. Un chemin couleur de sable traverse le Carré, ouvert aux deux bouts. Il passe entre les carrés de légumes, un point d'eau et un grand arbre. De petits bancs se font face. Tout au fond, en dehors de l'axe de nos fenêtres, un immeuble de deux étages s'appuie contre un rideau d'arbres. Il est discret. On dirait qu'il a demandé s'il pouvait entrer."
   },
   {
+   "type": "image",
+   "src": "images/ch24-2.webp",
+   "caption": "Une rue miniature"
+  },
+  {
    "type": "text",
    "value": "Je m'accroupis jusqu'à avoir le nez au niveau des allées. Sur un balcon du 12, au troisième, quelqu'un a collé trois perles rouges."
   },
@@ -257,6 +267,11 @@
   {
    "type": "text",
    "value": "Il baisse la tête. Je continue avant que sa tristesse prenne toute la place."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-3.webp",
+   "caption": "Deux vérités à la fois"
   },
   {
    "type": "text",
