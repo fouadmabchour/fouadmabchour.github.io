@@ -1,0 +1,286 @@
+{
+ "number": 14,
+ "title": "L'erreur",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Je marche derrière la combinaison orange de Rosa, et chaque pas me rapproche du dernier endroit au monde où j'ai envie d'aller."
+  },
+  {
+   "type": "text",
+   "value": "Delmas est reparti il y a quelques minutes. De l'escalier, je l'ai écouté donner ses ordres. Il gardait ses hommes autour du périmètre et remontait vérifier une chose : la vidéo de son propre bureau, à 20 h 27. Il voulait être sûr de ne pas s'accrocher à une simple ligne d'encre. Rosa lui a promis toute l'histoire dès son retour. Il l'a fixée, il a grogné et il a accepté."
+  },
+  {
+   "type": "text",
+   "value": "J'ai failli sortir. Un pas, et tout était dit. Mais ses deux agents étaient là, avec leur ordre de recherche. Le message de la femme me brûlait encore les doigts à travers le chiffon. Alors je n'ai pas bougé."
+  },
+  {
+   "type": "text",
+   "value": "Il m'a au moins laissé une phrase. Il y a, dans cet aéroport, un homme têtu qui commence à croire que j'ai dit la vérité. Ce n'est pas rien."
+  },
+  {
+   "type": "text",
+   "value": "— Tu es sûr de ton idée ? chuchote Rosa sans se retourner."
+  },
+  {
+   "type": "text",
+   "value": "— Non. Mais Judith est là-haut. Elle dirige toute la salle de contrôle. Si cette femme prépare quelque chose dans la tour, Judith doit le savoir, et je ne peux l'avertir qu'en face."
+  },
+  {
+   "type": "text",
+   "value": "— Et si tu tombes sur l'autre ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je serai très poli."
+  },
+  {
+   "type": "text",
+   "value": "Elle lève les yeux au ciel. Nous suivons un couloir du tri, entre des chariots vides et des murs éraflés. Les vieilles caméras, au plafond, ne sont pas reliées au système de la femme. Je garde quand même la tête baissée. On ne se débarrasse pas en dix minutes de l'habitude d'être regardé."
+  },
+  {
+   "type": "text",
+   "value": "Rosa s'arrête devant une porte métallique et prend le badge accroché à sa poche."
+  },
+  {
+   "type": "text",
+   "value": "— C'est le mien, précise-t-elle. J'ai le droit de passer. Officiellement, je viens voir un chariot en panne de l'autre côté. Il y en a toujours un."
+  },
+  {
+   "type": "text",
+   "value": "— Merci, Rosa."
+  },
+  {
+   "type": "text",
+   "value": "— Attends avant de dire merci. Dès que je suis redescendue, je raconte tout à Victor. Le téléphone, ta sœur, le carillon, la tour. Tout. Je lui ai promis la vérité, il l'aura."
+  },
+  {
+   "type": "text",
+   "value": "— En face, loin d'un poste fixe. Et dis-lui de ne pas envoyer d'uniformes vers l'avion de Livia. Le complice est à côté d'elle. S'il panique…"
+  },
+  {
+   "type": "text",
+   "value": "— Je lui dirai. Mais c'est lui qui décidera."
+  },
+  {
+   "type": "text",
+   "value": "— Je sais."
+  },
+  {
+   "type": "text",
+   "value": "Elle passe son badge. La porte s'ouvre sans bruit. Rosa me regarde un moment, puis elle redresse ma cravate, d'un geste sec, comme si j'allais à un entretien d'embauche."
+  },
+  {
+   "type": "text",
+   "value": "— Tu me dois au moins dix cafés, dit-elle. Alors reviens."
+  },
+  {
+   "type": "text",
+   "value": "Elle repart aussitôt. J'attends que le bruit de ses pas disparaisse, puis je franchis le seuil."
+  },
+  {
+   "type": "text",
+   "value": "Il est 22 h 46, et je suis au rez-de-chaussée de la tour."
+  },
+  {
+   "type": "text",
+   "value": "Rien n'a changé. C'est la première chose qui me fait mal. Le couloir de service a toujours ses murs vert pâle et son odeur de cire. Le même extincteur est accroché trop bas, celui où tout le monde se cogne. Au bout, une porte vitrée donne sur le hall et sur l'ascenseur. Au-dessus de ce hall, il doit y avoir des caméras. Je reste donc de ce côté, dos au mur."
+  },
+  {
+   "type": "text",
+   "value": "Sur ma gauche, un homme pousse un chariot de ménage. Il lave le sol devant une rangée de salles de réunion. Il me fait un petit signe de tête, et je lui réponds. Ma chemise grise suffit encore : ici, la nuit, un agent qui passe n'étonne personne."
+  },
+  {
+   "type": "text",
+   "value": "Je fais deux pas et mes jambes refusent le troisième."
+  },
+  {
+   "type": "text",
+   "value": "C'est ici que tout s'est arrêté, il y a quatre ans. Juste après l'erreur, j'étais descendu par cet escalier, là-bas. Je m'étais assis par terre, sous l'extincteur. J'avais retiré mon badge d'élève et je l'avais gardé dans la main jusqu'à ce que le plastique me coupe la paume."
+  },
+  {
+   "type": "text",
+   "value": "Avant, il y avait eu deux avions."
+  },
+  {
+   "type": "text",
+   "value": "Je les connais comme on connaît une chanson qu'on déteste. Le 457 et le 486. Un après-midi d'août, un peu après 17 heures. L'orage tournait depuis le matin et venait de tomber d'un coup sur l'aéroport. Judith était debout derrière moi, à côté de son écran. Elle me supervisait, mais elle me laissait parler. J'étais bon. C'est ridicule, mais je m'en souviens : à 17 h 08, j'étais encore certain d'être bon."
+  },
+  {
+   "type": "text",
+   "value": "Sur mon écran, il y avait deux points blancs avec un nom à côté de chacun. Le 457 arrivait par le nord, et la voie était libre devant lui. Le 486 attendait plus à l'est, plus haut. En dessous du 486, un troisième avion passait. Il fallait faire descendre le 457, et surtout pas l'autre."
+  },
+  {
+   "type": "text",
+   "value": "J'ai regardé, j'ai vérifié, puis j'ai vérifié encore. J'ai appuyé sur le bouton et j'ai dit :"
+  },
+  {
+   "type": "text",
+   "value": "— Vol 457, descendez."
+  },
+  {
+   "type": "text",
+   "value": "Le pilote a répété mon ordre, calmement. Mais ce n'est pas le bon point qui a commencé à descendre. C'est l'autre, celui de l'est. Il descendait droit vers l'avion du dessous."
+  },
+  {
+   "type": "text",
+   "value": "J'ai cligné des yeux. Quand je les ai rouverts, le nom du 457 était à côté du point de l'est, comme s'il n'en avait jamais bougé. Celui du 486 était au nord. Je m'étais trompé. J'avais lu l'un pour l'autre. J'avais demandé à un avion de descendre sur un autre."
+  },
+  {
+   "type": "text",
+   "value": "Je ne pouvais plus parler. Judith, elle, n'a pas perdu une seconde. Elle a pris le micro et lui a ordonné de remonter. Elle avait exactement la même voix que pour annoncer la météo. L'avion est remonté. Les passagers ont sans doute senti une petite secousse et renversé un peu de jus d'orange. Personne n'a été blessé. Personne, en bas, n'a su à quel point c'était passé près."
+  },
+  {
+   "type": "text",
+   "value": "Moi, je le savais."
+  },
+  {
+   "type": "text",
+   "value": "Plus tard, on m'a montré l'enregistrement. Les noms étaient à la bonne place du début à la fin. J'ai expliqué que, pendant quelques secondes, je les avais vus ailleurs. Autour de la table, les gens ont baissé les yeux. Ils étaient gênés pour moi. Alors j'ai cessé de le dire, puis j'ai cessé de le croire."
+  },
+  {
+   "type": "text",
+   "value": "Depuis, je regarde des bagages. Avec une valise, quand on a un doute, on peut toujours arrêter le tapis."
+  },
+  {
+   "type": "text",
+   "value": "Sauf ce soir."
+  },
+  {
+   "type": "text",
+   "value": "Un coup de tonnerre fait vibrer la porte vitrée. Je me redresse. Une flaque brille sur le sol propre, l'homme de ménage avance d'un mètre. Je n'ai pas le temps de m'asseoir encore une fois sous cet extincteur. Judith est en haut, Livia est dans son avion, et je suis debout. C'est déjà mieux qu'il y a quatre ans."
+  },
+  {
+   "type": "text",
+   "value": "Pour rejoindre l'escalier, je dois longer le bout du couloir, tout près de la porte vitrée. Je prépare mon passage. Une caméra du hall voit peut-être à travers la vitre."
+  },
+  {
+   "type": "text",
+   "value": "À 22 h 49, une lumière s'allume au-dessus des portes de l'ascenseur."
+  },
+  {
+   "type": "text",
+   "value": "Quelqu'un descend."
+  },
+  {
+   "type": "text",
+   "value": "Je me plaque dans l'encadrement d'une salle de réunion. La poignée me rentre dans les côtes. La femme était dans cette tour à 22 h 18. Si c'est elle, dans quelques secondes, je verrai son visage en entier. Je ne sais même pas si j'en ai envie."
+  },
+  {
+   "type": "text",
+   "value": "Les quatre notes résonnent dans le hall."
+  },
+  {
+   "type": "text",
+   "value": "Une. Deux. Trois. Et la dernière, fausse, si familière que j'en ai presque les larmes aux yeux."
+  },
+  {
+   "type": "text",
+   "value": "Les portes s'ouvrent. Ce n'est pas elle."
+  },
+  {
+   "type": "text",
+   "value": "C'est un homme mince, dans un gilet gris ouvert sur une chemise bleue. Ses cheveux bruns partent dans tous les sens. Il s'arrête à la sortie de la cabine, regarde à droite, puis à gauche. Ensuite, il traverse le hall à grands pas et pousse la porte vitrée. Il se retourne deux fois en moins de cinq mètres. Je sais reconnaître quelqu'un qui a peur. Ce soir, je pourrais donner des cours."
+  },
+  {
+   "type": "text",
+   "value": "Je recule encore, mais mon épaule heurte la porte. L'homme sursaute et se tourne vers moi."
+  },
+  {
+   "type": "text",
+   "value": "Nous restons face à face, aussi surpris l'un que l'autre. Derrière des lunettes rectangulaires, ses yeux passent de ma chemise à mon visage. Il devient blême. Il s'appuie au mur d'une main."
+  },
+  {
+   "type": "text",
+   "value": "— Vous êtes… Vous êtes Sami Belkacem."
+  },
+  {
+   "type": "text",
+   "value": "— Ça dépend. Vous allez crier ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non. Surtout pas."
+  },
+  {
+   "type": "text",
+   "value": "Son ton me surprend. Je m'attendais à de la peur ou de la colère. Cet homme me regarde comme s'il me devait de l'argent depuis des années."
+  },
+  {
+   "type": "text",
+   "value": "— Vous m'avez vu dans l'avis de recherche, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— L'alerte est arrivée sur mon écran, tout à l'heure. J'ai lu votre nom et j'ai compris. J'ai essayé de me persuader que c'était un hasard. Je suis resté assis devant ma console, comme d'habitude. Je suis très doué pour rester assis."
+  },
+  {
+   "type": "text",
+   "value": "Il essaie de sourire, sans y arriver. Il parle vite, en surveillant le hall par-dessus mon épaule."
+  },
+  {
+   "type": "text",
+   "value": "— Et puis je n'ai plus pu. Je suis descendu. Je voulais trouver quelqu'un à qui parler, la sécurité, n'importe qui. Et c'est vous que je trouve."
+  },
+  {
+   "type": "text",
+   "value": "— Qui êtes-vous ?"
+  },
+  {
+   "type": "text",
+   "value": "— Maxime Thorel. Je suis ingénieur."
+  },
+  {
+   "type": "text",
+   "value": "Ce nom ne me dit rien. Son visage non plus. Pourtant, il connaît le mien d'avant l'alerte, j'en suis certain. Je garde mon dos contre la porte. Je ne sais pas si c'est un allié ou un autre piège, plus maladroit que les précédents."
+  },
+  {
+   "type": "text",
+   "value": "— Il faut que je voie Judith Mbala, dis-je. Tout de suite."
+  },
+  {
+   "type": "text",
+   "value": "— N'y allez pas maintenant. Elle ne sait rien de tout cela, et vous ne l'atteindriez pas. Il y a des caméras dans le hall et à tous les étages. Celle qui vous cherche les regarde toutes. Mais elle ne voit pas ce couloir : il n'a jamais eu de caméra."
+  },
+  {
+   "type": "text",
+   "value": "Donc il la connaît. Je me rapproche d'un pas et il ne recule pas."
+  },
+  {
+   "type": "text",
+   "value": "— Qui est-ce ? Qu'est-ce qu'elle veut ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je vais vous le dire. Je vais tout vous dire. Mais il y a une chose que je dois vous avouer d'abord. Sinon, je vais encore trouver une raison de me taire."
+  },
+  {
+   "type": "text",
+   "value": "Au bout du couloir, l'homme de ménage essore sa serpillière. Le tonnerre roule une nouvelle fois. La pendule au-dessus de l'extincteur indique 22 h 52."
+  },
+  {
+   "type": "text",
+   "value": "Maxime retire ses lunettes et essuie les verres avec le bas de son gilet. Ses doigts s'y reprennent à trois fois. Quand il les remet, il me regarde enfin dans les yeux."
+  },
+  {
+   "type": "text",
+   "value": "— Il y a quatre ans. Les deux avions, dans l'orage. Les noms que vous avez vus à la mauvaise place."
+  },
+  {
+   "type": "text",
+   "value": "Mon dos se décolle de la porte. Les noms. Je n'en ai plus parlé à personne depuis cette réunion. Ni à Bastien, ni à mes parents, ni même à Livia."
+  },
+  {
+   "type": "text",
+   "value": "— Comment vous savez ça ?"
+  },
+  {
+   "type": "text",
+   "value": "Il avale sa salive."
+  },
+  {
+   "type": "text",
+   "value": "— Vous n'avez jamais fait d'erreur, Sami."
+  }
+ ]
+}

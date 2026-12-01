@@ -1,0 +1,326 @@
+{
+ "number": 10,
+ "title": "Sous les tapis",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "La femme veut que je coure, alors je marche. C'est une révolte minuscule, mais à 22 h, traqué par tous mes collègues de la sécurité, j'en suis à ce genre de victoires."
+  },
+  {
+   "type": "text",
+   "value": "Elle a déjà raccroché. Je range le téléphone noir dans ma poche et quitte le comptoir fermé. Les deux agents cherchent encore un visage parmi les voyageurs. Un chariot chargé de valises passe devant eux. Je traverse avec un groupe qui vient du parking et pousse enfin la porte grise."
+  },
+  {
+   "type": "text",
+   "value": "L'escalier de service sent la poussière et le béton humide. Le bruit du hall s'éteint derrière moi. Je lève la tête par habitude. Ici, je ne vois aucune caméra, seulement une ampoule qui grésille et un vieux panneau : « Tenez la rampe ». Je la tiens. Ce n'est pas le moment de tomber bêtement."
+  },
+  {
+   "type": "text",
+   "value": "Je pourrais sortir de l'aéroport. Courir sur la route, comme elle l'attend sans doute. Chacun de mes pas fabriquerait une preuve de plus contre moi. Et plus les gens me poursuivront, moins ils regarderont la valise."
+  },
+  {
+   "type": "text",
+   "value": "Alors, je descends. En bas, si je peux prévenir Rosa, quelqu'un la tiendra à distance des gens. Je ne veux pas la récupérer. Je ne veux surtout pas m'en approcher. Je veux réparer le premier mensonge, au moins un peu."
+  },
+  {
+   "type": "text",
+   "value": "Je compte quarante-deux marches. D'habitude, dès la dixième, on entend le tri : les tapis qui ronflent, les bacs qui claquent, les équipes qui se lancent des blagues. Ce soir, rien. Je n'aurais jamais pensé qu'un silence puisse me donner envie de remonter."
+  },
+  {
+   "type": "text",
+   "value": "À la dernière marche, je pousse la porte battante."
+  },
+  {
+   "type": "text",
+   "value": "Le couloir est vide. Au bout, derrière une large ouverture, je distingue le hall du tri. Les grands tapis sont arrêtés, couverts de bagages immobiles. Des lampes orange tournent sans bruit. Une chaîne jaune barre le passage."
+  },
+  {
+   "type": "text",
+   "value": "— Pas un pas de plus, Sami."
+  },
+  {
+   "type": "text",
+   "value": "Je m'arrête net, une main encore sur la porte."
+  },
+  {
+   "type": "text",
+   "value": "Rosa Teixeira sort d'un petit local vitré, sur ma droite. Elle m'arrive à l'épaule et réussit pourtant à boucher tout le couloir. Sa queue-de-cheval a glissé sur sa combinaison orange. Elle tient un trousseau de clés dans une main et lève l'autre, paume ouverte."
+  },
+  {
+   "type": "text",
+   "value": "— Rosa, une valise grise…"
+  },
+  {
+   "type": "text",
+   "value": "— Avec une pastille bleue sous la poignée. Je sais."
+  },
+  {
+   "type": "text",
+   "value": "Mes jambes me portent soudain beaucoup mieux."
+  },
+  {
+   "type": "text",
+   "value": "— Tu l'as trouvée ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je l'ai vue passer à 21 h 55. Les pastilles bleues, c'est pour les bacs propres. En onze ans, je n'en ai jamais vu une sur une valise. J'ai voulu savoir quel petit malin jouait avec mes tapis. J'ai regardé l'image du scanner automatique, et j'ai tout arrêté. Personne ne l'a touchée. J'ai fait sortir mon équipe et j'ai prévenu la sécurité. Les grands accès sont gardés, et les experts sont appelés. J'allais faire fermer cet escalier."
+  },
+  {
+   "type": "text",
+   "value": "— Elle est où ?"
+  },
+  {
+   "type": "text",
+   "value": "— Très loin derrière cette chaîne, de l'autre côté du mur épais. Là où elle s'est arrêtée. Elle y reste. D'ici, je garde la console pour renseigner les experts. Et toi, tu restes loin d'elle."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne veux pas m'en approcher."
+  },
+  {
+   "type": "text",
+   "value": "— Tant mieux, parce que je ne te laisserais pas faire."
+  },
+  {
+   "type": "text",
+   "value": "Son regard passe sur ma cravate tordue, mes mains vides, puis remonte à mon visage. Elle sort de sa poche une feuille pliée. Ma photo est dessus. Mon beau sourire de badge, encore lui. Si je survis à cette nuit, je la fais changer."
+  },
+  {
+   "type": "text",
+   "value": "— On vient de l'apporter à mon équipe, au point de rassemblement, reprend Rosa. Ils me disent que tu es dangereux. Moi, je connais un garçon qui boit son café avec trois sucres et qui prévient avant de prendre le dernier biscuit. Alors, qui dois-je croire ?"
+  },
+  {
+   "type": "text",
+   "value": "— Le garçon aux trois sucres a bien laissé passer la valise."
+  },
+  {
+   "type": "text",
+   "value": "Elle encaisse. Son visage se ferme d'un coup."
+  },
+  {
+   "type": "text",
+   "value": "— Pourquoi ?"
+  },
+  {
+   "type": "text",
+   "value": "— Parce que quelqu'un veut tuer Livia."
+  },
+  {
+   "type": "text",
+   "value": "Rosa regarde l'horloge du couloir. 22 h 04."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as deux minutes. Si je trouve ton histoire louche, j'appelle les agents et tu les attends ici, assis par terre. Compris ?"
+  },
+  {
+   "type": "text",
+   "value": "— Compris."
+  },
+  {
+   "type": "text",
+   "value": "Elle m'ouvre la porte de son local et reste sur le seuil, entre le couloir et moi. Il y a là une console épaisse, un bureau, deux tabourets, et les tasses dépareillées où nous prenons parfois le café à la pause. La mienne, ébréchée, est restée sur l'étagère. La voir si tranquille me serre la gorge."
+  },
+  {
+   "type": "text",
+   "value": "Je commence par la boîte de gants. Je raconte le téléphone, la photo de Livia et l'ordre de 21 h 40. Le papier déchiré, mon badge qui ouvre une réserve alors qu'il est dans ma poche, les questions de Delmas. Je raconte Bastien derrière le pilier, son message effacé, la montre dans sa veste. Puis Paul Mérioux, la valise prêtée, l'employée au chignon brun, l'enveloppe dans mon casier. J'essaie d'être précis. Quand je mélange deux heures, je me reprends."
+  },
+  {
+   "type": "text",
+   "value": "Rosa ne m'interrompt qu'une fois."
+  },
+  {
+   "type": "text",
+   "value": "— Dis-moi ce que tu as vu sur ton écran à 21 h 40. Pas ce que tu as ressenti. Ce que tu as vu."
+  },
+  {
+   "type": "text",
+   "value": "— Une forme qui aurait dû tout arrêter. Je le savais. J'ai touché le bouton et j'ai retiré ma main."
+  },
+  {
+   "type": "text",
+   "value": "— Et tu as mis la pastille."
+  },
+  {
+   "type": "text",
+   "value": "— Pour qu'on puisse la retrouver. Je voulais parler dès que Livia serait à l'abri."
+  },
+  {
+   "type": "text",
+   "value": "— Et si c'était allé trop vite pour ta pastille ?"
+  },
+  {
+   "type": "text",
+   "value": "Je n'ai aucune bonne réponse."
+  },
+  {
+   "type": "text",
+   "value": "— Alors, des gens auraient pu payer à cause de moi."
+  },
+  {
+   "type": "text",
+   "value": "Le visage de Rosa reste dur, mais elle baisse la feuille avec ma photo."
+  },
+  {
+   "type": "text",
+   "value": "— Tu as eu tort, Sami. Très tort. Quelqu'un te tenait par la peur, et tu as laissé cette personne choisir pour tout le monde. Tu devras le dire toi-même. À Delmas, à la police, à tous ceux qui te le demanderont."
+  },
+  {
+   "type": "text",
+   "value": "— Je le ferai."
+  },
+  {
+   "type": "text",
+   "value": "— Bien. Parce que je te crois."
+  },
+  {
+   "type": "text",
+   "value": "Je m'assois sur un tabouret. Pour Bastien, être de mon côté a mal fini. J'ai presque envie de dire à Rosa de me dénoncer."
+  },
+  {
+   "type": "text",
+   "value": "— La femme voit peut-être tout, dis-je. Tu risques d'être accusée aussi."
+  },
+  {
+   "type": "text",
+   "value": "— Qu'elle essaie. Les caméras du tri sont plus vieilles que ton diplôme. Les techniciens du nouveau système ont renoncé à les relier au reste. Ils ont dit que ça coûtait trop cher. Pour une fois que notre matériel pourri rend service…"
+  },
+  {
+   "type": "text",
+   "value": "— Elle ne nous voit pas ?"
+  },
+  {
+   "type": "text",
+   "value": "— Pas ici. Et il faudrait qu'elle soit dans cette pièce pour nous entendre."
+  },
+  {
+   "type": "text",
+   "value": "Son regard va vers le téléphone fixe posé sur le bureau. Il est raccroché. Je pense à l'appel de Livia sur la ligne 4. Je ne sais pas jusqu'où va la femme, mais je préfère rester loin de cet appareil."
+  },
+  {
+   "type": "text",
+   "value": "— Les lignes fixes, je ne leur fais pas confiance, dis-je. Elle a forcément entendu Livia quand elle m'a appelé."
+  },
+  {
+   "type": "text",
+   "value": "— Alors, on ne téléphone pas sans réfléchir."
+  },
+  {
+   "type": "text",
+   "value": "Elle tire un tabouret devant sa console. L'écran bombé doit avoir vingt ans. Elle met ses lunettes."
+  },
+  {
+   "type": "text",
+   "value": "— Maintenant, tu vas faire ton métier. Je n'arrive pas à comprendre cette image. J'ai fait évacuer parce que, dans le doute, on s'éloigne. C'est tout. Mais quelque chose me gêne depuis tout à l'heure."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne suis plus vraiment employé, je crois."
+  },
+  {
+   "type": "text",
+   "value": "— Il te reste des yeux. Sers-t'en."
+  },
+  {
+   "type": "text",
+   "value": "Elle fait apparaître la valise. Je me penche malgré moi, comme si l'image pouvait sortir de l'écran."
+  },
+  {
+   "type": "text",
+   "value": "À la ligne 4, je voyais la forme de face. C'était celle d'un cauchemar, massive et compacte. Le scanner du tri l'a prise par le côté. Sous cet angle, l'ensemble change. Je reconnais la masse, mais elle n'est plus compacte. J'ai l'impression d'être passé derrière une grande façade et d'y trouver trois planches."
+  },
+  {
+   "type": "text",
+   "value": "Je ne veux pas aller trop vite. Aller trop vite, c'est ma spécialité les jours de catastrophe. J'étudie l'image morceau par morceau, comme je l'aurais fait à mon poste si j'avais été libre."
+  },
+  {
+   "type": "text",
+   "value": "— Agrandis à gauche, s'il te plaît."
+  },
+  {
+   "type": "text",
+   "value": "Rosa agrandit. Plusieurs fils se croisent d'une façon impressionnante. Je suis le premier du bout du doigt, sans toucher l'écran. Il s'arrête dans le vide. Le deuxième fait une boucle et revient vers le premier. Le troisième ne va nulle part non plus."
+  },
+  {
+   "type": "text",
+   "value": "— Ils ne sont reliés à rien, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— C'est ce que je croyais voir. Regarde les plaques."
+  },
+  {
+   "type": "text",
+   "value": "De face, elles paraissaient pleines et lourdes. De côté, on voit leurs bords, et du vide au milieu. De simples coques creuses. Elles sont disposées pour remplir l'image. Quelqu'un a soigné ce que je verrais, et presque rien de ce que je ne verrais pas."
+  },
+  {
+   "type": "text",
+   "value": "La pendule du local passe à 22 h 11. Je me recule, incapable d'être soulagé."
+  },
+  {
+   "type": "text",
+   "value": "— On ne peut pas en être certains avec une image, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Non. Et personne ne va vérifier avec ses mains. Le périmètre reste en place jusqu'à l'avis des experts. Même si cette valise se met à chanter et à danser, personne ne passe cette chaîne."
+  },
+  {
+   "type": "text",
+   "value": "Je hoche la tête. C'est exactement ce que j'aurais dû dire à 21 h 40."
+  },
+  {
+   "type": "text",
+   "value": "Rosa tapote le bord de sa console."
+  },
+  {
+   "type": "text",
+   "value": "— Victor Delmas doit voir ça. Cette vieille machine envoie ses images directement à son écran de sécurité. Elle n'est pas reliée à la messagerie ni au nouveau système. Je ne parle pas de toi, j'envoie seulement ce que je sais."
+  },
+  {
+   "type": "text",
+   "value": "— Fais-le."
+  },
+  {
+   "type": "text",
+   "value": "Elle appuie deux fois. Une longue barre avance à l'écran, si lentement que je me retiens de la pousser. Je pense au message de Bastien, à ses lignes disparues sous nos yeux. La barre s'arrête presque au bout. Rosa donne une petite tape sur le côté de l'appareil. Elle repart."
+  },
+  {
+   "type": "text",
+   "value": "Un mot s'affiche : « Reçu »."
+  },
+  {
+   "type": "text",
+   "value": "Cette fois, personne ne l'efface. Je reste devant ces quatre lettres comme devant un cadeau. Enfin quelque chose que la femme n'a pas pu arrêter."
+  },
+  {
+   "type": "text",
+   "value": "Mais une autre question prend déjà la place. Elle a volé mon identité, sacrifié Bastien, trompé Paul et placé quelqu'un près de Livia. On ne se donne pas autant de mal pour un sac rempli de vide."
+  },
+  {
+   "type": "text",
+   "value": "— Si personne ne devait être blessé, pourquoi voulait-elle tellement que je la laisse passer ?"
+  },
+  {
+   "type": "text",
+   "value": "Rosa enlève ses lunettes. À 22 h 15, dans le tri silencieux, sa voix paraît soudain très forte."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne suis pas experte, et on ne touche toujours à rien, d'accord ?"
+  },
+  {
+   "type": "text",
+   "value": "— D'accord."
+  },
+  {
+   "type": "text",
+   "value": "Elle tourne l'écran vers moi. Les fils sans départ ni arrivée, les plaques vides, la belle façade faite pour moi."
+  },
+  {
+   "type": "text",
+   "value": "— Ça ne ressemble pas à une menace, dit Rosa. Ça ressemble à un décor."
+  }
+ ]
+}

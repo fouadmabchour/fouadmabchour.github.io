@@ -20,6 +20,10 @@
   {
    "id": "science-fiction",
    "name": "Science-fiction"
+  },
+  {
+   "id": "thriller",
+   "name": "Thriller"
   }
  ],
  "books": [
@@ -412,7 +416,25 @@
    "chapterCount": 30,
    "coverVersion": "807c4b1ad9",
    "featured": false
+  },
+  {
+   "id": "no-fly",
+   "publishedAt": "2026-12-01T02:19:15Z",
+   "order": 21,
+   "title": "No-Fly",
+   "author": "FouLaude",
+   "cover": "books/no-fly/cover.webp",
+   "summary": "Sami, 29 ans, contrôle les bagages à l'aéroport de Port-Sérac. Autrefois, il voulait guider les avions. Une erreur a tout arrêté. Le soir du plus grand départ de l'été, il trouve un téléphone caché à son poste. Au bout du fil, une femme connaît tout de lui. À 21 h 40, une valise grise passera sur son écran, et il ne devra rien dire. Sinon, sa sœur Livia, hôtesse sur le vol de minuit, mourra. La femme voit chacun de ses gestes, et son complice est déjà dans l'équipage de Livia. Mais la valise n'est que le début. Traqué par toute la sécurité, Sami a jusqu'à minuit pour comprendre ce qui se prépare. Dehors, l'orage approche et onze avions attendent d'atterrir. Pour les sauver, il va devoir retourner là où il s'était juré de ne plus jamais entrer.",
+   "categories": [
+    "thriller"
+   ],
+   "tags": [],
+   "status": "completed",
+   "updatedAt": "2026-12-01T02:19:15Z",
+   "chapterCount": 30,
+   "coverVersion": "74100d492b",
+   "featured": false
   }
  ],
- "updatedAt": "2026-11-30T22:22:16Z"
+ "updatedAt": "2026-12-01T02:19:15Z"
 }

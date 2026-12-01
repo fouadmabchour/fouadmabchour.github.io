@@ -1,0 +1,406 @@
+{
+ "number": 25,
+ "title": "Onze pilotes",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "— Livia, tu m'entends ?"
+  },
+  {
+   "type": "text",
+   "value": "La voix de mon frère sort de la radio de Delmas, plus proche que tout à l'heure, presque nette. Je suis assise sur le petit siège du cockpit, derrière Éva et Yanis. J'ai la radio dans une main et un stylo dans l'autre. L'horloge indique 23 h 54."
+  },
+  {
+   "type": "text",
+   "value": "— Je t'entends. Tu as une drôle de voix."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai un casque."
+  },
+  {
+   "type": "text",
+   "value": "Je n'ai pas besoin de lui demander lequel. Je me souviens du soir où il est rentré sans, il y a quatre ans. Il avait raconté son erreur à nos parents en trois phrases. Puis il avait lavé la même assiette pendant dix minutes."
+  },
+  {
+   "type": "text",
+   "value": "— Il te va bien ? dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Il gratte. Écoute : les noms du 341 et du 637 se sont échangés sur l'écran. Clairvigie envoie à l'un les ordres prévus pour l'autre. Il ne faut plus qu'un seul avion lui obéisse."
+  },
+  {
+   "type": "text",
+   "value": "Éva s'est retournée. Ses taches de rousseur ressortent sur son visage pâle, mais sa main est déjà sur le bouton du micro."
+  },
+  {
+   "type": "text",
+   "value": "— Comment fait-on ? demande-t-elle."
+  },
+  {
+   "type": "text",
+   "value": "— Je propose une phrase, répond Sami. Judith la valide à voix haute. Livia la répète, et vous la transmettez. Si quelqu'un ne comprend pas ou a un doute, il dit stop."
+  },
+  {
+   "type": "text",
+   "value": "— Même moi ? dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Surtout toi."
+  },
+  {
+   "type": "text",
+   "value": "J'écris « STOP » en haut de mon bloc et je le souligne deux fois. Yanis colle à côté une liste des onze vols. Devant nous, la vitre ruisselle. Au-delà, il n'y a que le bâtiment, les reflets jaunes et un avion garé, le nôtre. Nous allons tenter de guider le ciel depuis un appareil qui n'a pas bougé de la soirée."
+  },
+  {
+   "type": "text",
+   "value": "Dans le haut-parleur du cockpit, une voix trop lisse prend la parole :"
+  },
+  {
+   "type": "text",
+   "value": "— Ici Clairvigie. Trafic en cours d'organisation. Veuillez suivre les messages écrits."
+  },
+  {
+   "type": "text",
+   "value": "— Elle est polie, grince Yanis."
+  },
+  {
+   "type": "text",
+   "value": "— Gaspard aussi était poli, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "Éva attend que la fréquence soit libre. La première phrase arrive dans la radio, chaque mot bien séparé."
+  },
+  {
+   "type": "text",
+   "value": "— À tous les avions : ne suivez plus Clairvigie. Restez dans votre zone d'attente. Répondez à l'appel de votre vol."
+  },
+  {
+   "type": "text",
+   "value": "— Validé, dit Judith. Mot pour mot."
+  },
+  {
+   "type": "text",
+   "value": "Je répète à Éva sans rien changer. Elle enfonce le bouton."
+  },
+  {
+   "type": "text",
+   "value": "— À tous les avions en attente autour de Port-Sérac, ici la commandante Lindqvist, vol 817, au sol. Les radios de la tour sont en panne. La cheffe de la tour, Judith Mbala, me parle par une radio de secours. Son message : ne suivez plus Clairvigie. Restez dans votre zone d'attente. Répondez à l'appel de votre vol. La tour reste responsable. Nous sommes sa voix."
+  },
+  {
+   "type": "text",
+   "value": "Elle relâche."
+  },
+  {
+   "type": "text",
+   "value": "Rien."
+  },
+  {
+   "type": "text",
+   "value": "La pluie griffe la coque. Yanis vérifie que nous sommes bien sur la fréquence des avions en attente. Nous y sommes. J'imagine onze cockpits où deux pilotes se tournent l'un vers l'autre. D'un côté, un système officiel, des messages impeccables. De l'autre, une inconnue dans un avion garé. À leur place, je ne sais pas ce que je ferais."
+  },
+  {
+   "type": "text",
+   "value": "— Transmission non autorisée, annonce la voix artificielle. Veuillez ignorer le vol 817."
+  },
+  {
+   "type": "text",
+   "value": "Yanis laisse échapper un souffle."
+  },
+  {
+   "type": "text",
+   "value": "— Elle vient de nous dénoncer."
+  },
+  {
+   "type": "text",
+   "value": "— Elle nous fait de la publicité, corrige Éva. Maintenant, tout le monde écoute."
+  },
+  {
+   "type": "text",
+   "value": "Un pilote finit par répondre. C'est une voix d'homme âgé, rugueuse, posée."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 817, ici le 547. Madame Mbala nous avait prévenus d'une panne à minuit. Il n'est pas minuit. Le message de Clairvigie suit la règle de secours, pas le vôtre. J'ai cent soixante personnes derrière moi. Donnez-moi une raison de vous croire."
+  },
+  {
+   "type": "text",
+   "value": "Il a raison. Il fait exactement ce que nous attendons de lui : il ne suit pas une voix simplement parce qu'elle est calme."
+  },
+  {
+   "type": "text",
+   "value": "Je transmets la question. Le silence dure deux battements. Puis j'entends mon frère chercher, commencer une phrase, l'abandonner. Judith propose de rappeler son matricule, la règle, l'heure exacte de la coupure. Tout est vrai et tout est trop long."
+  },
+  {
+   "type": "text",
+   "value": "Il est déjà 23 h 55."
+  },
+  {
+   "type": "text",
+   "value": "Mes yeux tombent sur le mot que j'ai souligné deux fois. Soudain, je sais quoi dire."
+  },
+  {
+   "type": "text",
+   "value": "— Éva, je peux lui répondre ?"
+  },
+  {
+   "type": "text",
+   "value": "Elle m'étudie un instant."
+  },
+  {
+   "type": "text",
+   "value": "— Judith ? dit-elle vers la radio. Livia voudrait répondre elle-même."
+  },
+  {
+   "type": "text",
+   "value": "— Je connais ce ton, souffle Sami."
+  },
+  {
+   "type": "text",
+   "value": "— Validé, dit Judith. Simplement la vérité, Livia. Aucun ordre."
+  },
+  {
+   "type": "text",
+   "value": "Éva me tend son micro. Il est plus léger que celui de la cabine. D'habitude, je parle du gilet de sauvetage à des gens qui regardent ailleurs. Cette fois, personne ne regarde ailleurs."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 547, ici Livia Belkacem. Je suis hôtesse de l'air. L'heure de la panne a été avancée en secret, nous l'avons découvert quatre minutes avant. Clairvigie a confondu deux avions et elle ne le sait pas. Ici, nous sommes quatre à nous parler. Mon frère surveille l'écran. La cheffe de la tour vérifie. Je répète et ma commandante vous transmet. Nous pouvons nous tromper, nous aussi. Mais, si l'un de nous se trompe, les trois autres peuvent l'arrêter. Clairvigie, elle, n'a personne pour lui dire stop."
+  },
+  {
+   "type": "text",
+   "value": "Je relâche le bouton. Je rends le micro à Éva avant qu'il ne glisse de mes doigts."
+  },
+  {
+   "type": "text",
+   "value": "Yanis me regarde, la bouche entrouverte. Dans la radio portable, mon frère ne dit rien du tout. C'est assez rare pour que je m'inquiète."
+  },
+  {
+   "type": "text",
+   "value": "Le pilote du 547 reprend la parole."
+  },
+  {
+   "type": "text",
+   "value": "— Quatre personnes qui doutent, dit-il lentement. Ça ressemble à un bon équipage. Vol 547, je reste en attente et je ne suis plus Clairvigie."
+  },
+  {
+   "type": "text",
+   "value": "Je trace une croix à côté de son numéro. Le stylo perce le papier."
+  },
+  {
+   "type": "text",
+   "value": "— Un, dis-je dans la radio."
+  },
+  {
+   "type": "text",
+   "value": "— Un, répète Sami."
+  },
+  {
+   "type": "text",
+   "value": "Sa voix tremble juste assez pour moi. Il se reprend aussitôt."
+  },
+  {
+   "type": "text",
+   "value": "— Appelle-les un par un, dans l'ordre. Leur numéro et « confirmez ». Chacun doit répéter. On laisse une seconde entre deux appels."
+  },
+  {
+   "type": "text",
+   "value": "— Validé, dit Judith."
+  },
+  {
+   "type": "text",
+   "value": "Je répète et Éva se lance. Elle parle clairement, sans se presser. J'ai déjà entendu cette voix annoncer des turbulences à deux cents personnes. Aucune n'avait reposé son livre."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 136, confirmez."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 136, en attente. Nous ne suivons plus Clairvigie."
+  },
+  {
+   "type": "text",
+   "value": "Une croix."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 246, confirmez."
+  },
+  {
+   "type": "text",
+   "value": "Une femme répond, rapide et précise. Elle reste en attente. Une deuxième croix sous la première. J'annonce chaque nom à Sami. Il me dit « vu », et Judith ajoute « vu » derrière lui. Je les imagine côte à côte, deux doigts sur la même vitre."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 341, confirmez."
+  },
+  {
+   "type": "text",
+   "value": "Seul un grésillement emplit le cockpit. Éva attend, puis recommence."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 341, ici le 817. Confirmez."
+  },
+  {
+   "type": "text",
+   "value": "Rien ne vient. Je laisse la case vide. Elle me semble plus grande que les autres."
+  },
+  {
+   "type": "text",
+   "value": "— Le 341 ne répond pas, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— L'orage peut retarder sa réponse, dit Judith. On continue et on y revient juste après. Validé."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 356, confirmez."
+  },
+  {
+   "type": "text",
+   "value": "Le pilote répond si vite qu'il coupe Éva. Le 442 suit, avec un bébé qui pleure quelque part derrière la voix du pilote. Cette plainte me serre la gorge plus fort que toutes les menaces de Gaspard. Elle me rappelle les centaines de personnes assises dans le noir, là-haut. Certaines tendent leur gobelet à une collègue. Toutes ignorent que deux noms viennent de changer de place."
+  },
+  {
+   "type": "text",
+   "value": "J'ajoute deux croix. Le 547 a déjà confirmé. Arrive le 637."
+  },
+  {
+   "type": "text",
+   "value": "Sami parle avant qu'Éva ne l'appelle."
+  },
+  {
+   "type": "text",
+   "value": "— Pour lui, on ajoute une question. Que voit-il au-dessous de lui ? Je veux être sûr."
+  },
+  {
+   "type": "text",
+   "value": "— Validé, dit Judith. Bonne question."
+  },
+  {
+   "type": "text",
+   "value": "Je transmets. Éva la pose, et une pilote répond d'une voix claire :"
+  },
+  {
+   "type": "text",
+   "value": "— Vol 637, en attente. Nous ne suivons plus Clairvigie. Entre deux nuages, nous apercevons les collines."
+  },
+  {
+   "type": "text",
+   "value": "— Les collines, dis-je à Sami."
+  },
+  {
+   "type": "text",
+   "value": "J'entends le choc d'une main sur un pupitre."
+  },
+  {
+   "type": "text",
+   "value": "— L'écran place le 341 au-dessus des collines, dit-il. Le 637 y est bien, comme sur tes bandes de papier, Judith. Le vrai 341 tourne près du phare. On a la preuve."
+  },
+  {
+   "type": "text",
+   "value": "— Je confirme, dit Judith. Les étiquettes sont fausses. On suit le papier."
+  },
+  {
+   "type": "text",
+   "value": "Dans son ton, j'entends autre chose qu'un ordre. Cette preuve a quatre ans de retard. Je mets une croix près du 637 et je la repasse deux fois. Le reste attendra que tout le monde soit au sol."
+  },
+  {
+   "type": "text",
+   "value": "Il est 23 h 56."
+  },
+  {
+   "type": "text",
+   "value": "Le 722 confirme. Le 758 nous fait répéter, parce qu'un coup de tonnerre a mangé le début. Je reprends la phrase mot à mot et Éva la redit, sans un soupir. Le 758 confirme enfin. Puis le 868, dont le copilote ajoute un « courage » à peine audible. Yanis remue les lèvres à chaque numéro, comme si cela pouvait aider."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 953, confirmez."
+  },
+  {
+   "type": "text",
+   "value": "Une longue seconde passe."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 953, en attente. Nous ne suivons plus Clairvigie. Mademoiselle Belkacem, dites à votre frère de ne pas cligner des yeux."
+  },
+  {
+   "type": "text",
+   "value": "— Il n'a pas cligné des yeux depuis 23 h 52, dis-je hors micro."
+  },
+  {
+   "type": "text",
+   "value": "— C'est vrai, répond Sami. Ça pique."
+  },
+  {
+   "type": "text",
+   "value": "Yanis rit, d'un rire bref qui nous soulage tous les trois. Je compte mes croix une première fois, puis une seconde, du bout du stylo."
+  },
+  {
+   "type": "text",
+   "value": "— Dix. Sami, ils sont dix."
+  },
+  {
+   "type": "text",
+   "value": "Dix équipages ont choisi de nous croire. Pour la première fois depuis que Gaspard a prononcé le nom de mon frère, je respire jusqu'au fond de mes poumons. Je voudrais garder cet instant, rien qu'un peu. La case vide me regarde."
+  },
+  {
+   "type": "text",
+   "value": "— On reprend le 341, dit Sami."
+  },
+  {
+   "type": "text",
+   "value": "— Validé."
+  },
+  {
+   "type": "text",
+   "value": "Éva appuie sur le bouton."
+  },
+  {
+   "type": "text",
+   "value": "— Vol 341, ici le 817. Restez en attente et confirmez."
+  },
+  {
+   "type": "text",
+   "value": "Nous nous penchons tous les trois vers le haut-parleur. La pluie, le souffle, un craquement très loin. Aucune voix. Je commence à dire à Sami que nous n'avons toujours rien, mais la fréquence s'ouvre."
+  },
+  {
+   "type": "text",
+   "value": "Je lève mon stylo."
+  },
+  {
+   "type": "text",
+   "value": "Ce n'est pas le 341. La voix est calme, parfaite, sans une hésitation."
+  },
+  {
+   "type": "text",
+   "value": "— Cargo 640, ici Clairvigie. Vous êtes autorisé à décoller."
+  },
+  {
+   "type": "text",
+   "value": "Yanis se tourne brusquement vers Éva. L'horloge passe à 23 h 57."
+  },
+  {
+   "type": "text",
+   "value": "Le cargo n'était pas sur notre liste. Nous avons appelé les avions du ciel. Celui-là attendait au sol, près de la piste, et Judith lui avait demandé de ne pas bouger. Nous n'avons pas pensé à le rappeler."
+  },
+  {
+   "type": "text",
+   "value": "— Sami, tu as entendu ? Elle autorise le cargo à décoller !"
+  },
+  {
+   "type": "text",
+   "value": "Sa réponse arrive d'une traite. Il a oublié de parler lentement, mais je ne perds pas un seul mot :"
+  },
+  {
+   "type": "text",
+   "value": "— Livia, elle est en train de guider un autre avion vers la même piste !"
+  }
+ ]
+}

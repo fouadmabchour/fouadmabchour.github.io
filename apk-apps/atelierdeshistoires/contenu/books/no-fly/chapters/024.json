@@ -1,0 +1,398 @@
+{
+ "number": 24,
+ "title": "Le casque",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "« Clairvigie contrôle la situation. » La phrase tourne encore dans le hall de la tour quand j'appuie sur le bouton de l'ascenseur. Il est 23 h 51, et je connais cette porte mieux que celle de mon appartement."
+  },
+  {
+   "type": "text",
+   "value": "L'agent qui m'a conduit reste avec moi. Les battants s'ouvrent. Je fixe la cabine, son miroir piqué de taches et sa barre de métal. Mes pieds refusent d'avancer."
+  },
+  {
+   "type": "text",
+   "value": "— Vous montez ? demande l'agent."
+  },
+  {
+   "type": "text",
+   "value": "Il y a quatre ans, j'ai descendu ces étages avec mes affaires dans un sac de courses. J'avais appuyé sur le bouton du rez-de-chaussée sans regarder Judith. Au fond du sac, il y avait un mug et trois carnets, rien de plus. Mon casque, je l'avais laissé sur la table."
+  },
+  {
+   "type": "text",
+   "value": "— Je monte."
+  },
+  {
+   "type": "text",
+   "value": "Les portes se referment. Dans le miroir, j'ai une tête à faire fermer un terminal. Chemise trempée, cravate de travers malgré ma sœur, boue jusqu'aux genoux. La cabine grimpe en gémissant. Je compte les étages, puis les secondes. Au bout de vingt-trois, les quatre notes sonnent. Les trois premières sont justes. La dernière tombe à côté, fidèle à elle-même."
+  },
+  {
+   "type": "text",
+   "value": "Pendant quatre ans, je n'ai pas pu penser à ce son sans avoir honte. Ce soir, il m'a conduit jusqu'à Irène. Je lui dois peut-être des excuses."
+  },
+  {
+   "type": "text",
+   "value": "L'ascenseur s'ouvre."
+  },
+  {
+   "type": "text",
+   "value": "La salle me tombe dessus d'un coup : la grande vitre tout autour, les pupitres en arc, l'odeur du café trop chauffé. La pluie court sur les carreaux. Derrière, l'aéroport entier scintille, découpé en lignes blanches et bleues. Rien n'est aussi grand que dans mes cauchemars. Même la chaise du stagiaire a toujours son accoudoir réparé au ruban adhésif."
+  },
+  {
+   "type": "text",
+   "value": "Judith se tient devant les écrans, lunettes rouges sur le nez, une radio portable accrochée au col de son pull bleu pétrole. Maxime est courbé sur un clavier, les cheveux dressés dans toutes les directions."
+  },
+  {
+   "type": "text",
+   "value": "— Tu es trempé, dit Judith."
+  },
+  {
+   "type": "text",
+   "value": "— Tu n'as toujours pas remplacé l'accoudoir."
+  },
+  {
+   "type": "text",
+   "value": "— Il attendait que tu reviennes te plaindre."
+  },
+  {
+   "type": "text",
+   "value": "Elle sourit, mais ses yeux retournent aussitôt aux écrans. Je la rejoins. L'agent s'installe près de l'ascenseur, sans un mot."
+  },
+  {
+   "type": "text",
+   "value": "— Montre-moi, lui dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Ma fréquence est morte et les téléphones aussi. Clairvigie leur envoie maintenant des messages écrits. Elle parle aussi, avec la voix que tu as entendue. Moi, je ne peux plus répondre."
+  },
+  {
+   "type": "text",
+   "value": "Sur la carte, onze points glissent lentement sur fond noir. À côté de chacun, une petite étiquette : le nom du vol. La bande du haut affiche « CLAIRVIGIE » en lettres blanches. Au sol, près de la piste, une douzième étiquette attend : le cargo 640."
+  },
+  {
+   "type": "text",
+   "value": "La voix artificielle sort du haut-parleur de la salle :"
+  },
+  {
+   "type": "text",
+   "value": "— Trafic en cours d'organisation. Temps estimé du retour à la normale : neuf minutes."
+  },
+  {
+   "type": "text",
+   "value": "— Juste à temps pour minuit, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Tu croyais qu'elle laisserait ses invités patienter ? répond Judith."
+  },
+  {
+   "type": "text",
+   "value": "Sur le pupitre, elle a posé onze bandes de papier. Sur chacune, elle a écrit au crayon un numéro et l'endroit où l'avion se trouvait juste avant la coupure. Je reconnais son écriture droite, presque sévère."
+  },
+  {
+   "type": "text",
+   "value": "— Du papier ?"
+  },
+  {
+   "type": "text",
+   "value": "— Le papier ne change pas d'avis quand il y a de l'orage."
+  },
+  {
+   "type": "text",
+   "value": "Je pose la radio de Ferrand près des bandes. Mes yeux vont du papier à l'écran. Le 136 est au-dessus de la baie. Le 246 se trouve un peu plus loin. Le 341 tourne au large du vieux phare et, presque à l'opposé, le 637 survole les collines. Je passe à l'étiquette suivante, puis je recommence. C'est le geste de mon scanner, au fond. On ne regarde pas tout. On attend ce qui n'est pas à sa place."
+  },
+  {
+   "type": "text",
+   "value": "Onze points, onze noms, tous au bon endroit. La radio crache :"
+  },
+  {
+   "type": "text",
+   "value": "— Sami ? On est dans le cockpit. Les policiers ont terminé, dit Livia. Yanis rallume tout. Donne-nous une minute."
+  },
+  {
+   "type": "text",
+   "value": "— Je t'attends. On est en place."
+  },
+  {
+   "type": "text",
+   "value": "— Tu parles lentement. Bravo."
+  },
+  {
+   "type": "text",
+   "value": "Judith hausse un sourcil."
+  },
+  {
+   "type": "text",
+   "value": "— Elle est toujours comme ça ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non, elle se retient, ce soir."
+  },
+  {
+   "type": "text",
+   "value": "23 h 52. Un premier éclair blanchit les vitres. Je ne quitte pas l'écran des yeux. Les points sautent d'un cran et reprennent leur ronde. Toutes les étiquettes sont encore là."
+  },
+  {
+   "type": "text",
+   "value": "— La foudre est tombée au bout des pistes, dit Judith. Tout près."
+  },
+  {
+   "type": "text",
+   "value": "Maxime lève la tête de son clavier."
+  },
+  {
+   "type": "text",
+   "value": "— Si le défaut revient, c'est maintenant."
+  },
+  {
+   "type": "text",
+   "value": "Le deuxième éclair est si proche que le tonnerre frappe en même temps que lui. Toute la tour tremble. Une tasse se renverse et le café coule entre deux pupitres. Au-dehors, une ligne de lumières s'éteint près de la piste."
+  },
+  {
+   "type": "text",
+   "value": "Pendant un clin d'œil, l'écran devient gris."
+  },
+  {
+   "type": "text",
+   "value": "Puis il revient. Onze points. Onze noms. La voix artificielle annonce que la situation est normale."
+  },
+  {
+   "type": "text",
+   "value": "Je regarde le vieux phare."
+  },
+  {
+   "type": "text",
+   "value": "L'étiquette dit « 637 »."
+  },
+  {
+   "type": "text",
+   "value": "Je regarde les collines."
+  },
+  {
+   "type": "text",
+   "value": "L'étiquette dit « 341 »."
+  },
+  {
+   "type": "text",
+   "value": "Pendant une seconde, j'ai de nouveau vingt-cinq ans. J'entends la voix d'un pilote surpris et des chaises qui raclent le sol. Deux avions, deux noms, un ordre. Puis la question de l'époque, celle qui m'a suivi jusque dans mon lit : pourquoi n'as-tu pas mieux regardé ?"
+  },
+  {
+   "type": "text",
+   "value": "J'avais bien regardé."
+  },
+  {
+   "type": "text",
+   "value": "— Judith, le 341 et le 637."
+  },
+  {
+   "type": "text",
+   "value": "Ma voix est si calme qu'elle me surprend."
+  },
+  {
+   "type": "text",
+   "value": "— Quoi ?"
+  },
+  {
+   "type": "text",
+   "value": "— Leurs noms ont changé de place. Juste après l'éclair. Le 341 était près du phare, regarde tes bandes. Il n'a pas pu traverser tout l'écran en une seconde."
+  },
+  {
+   "type": "text",
+   "value": "Elle ne me demande pas si j'en suis sûr. Elle prend les deux papiers, les pose contre l'écran et suit chaque point du doigt. Je regarde son reflet dans le verre. Ses lèvres se serrent. Elle enlève ses lunettes, les remet et vérifie une seconde fois."
+  },
+  {
+   "type": "text",
+   "value": "— Échange confirmé, dit-elle."
+  },
+  {
+   "type": "text",
+   "value": "Maxime s'est approché. Il est devenu livide."
+  },
+  {
+   "type": "text",
+   "value": "— C'est la même chose. Exactement la même chose. C'est page 12 de mon rapport."
+  },
+  {
+   "type": "text",
+   "value": "Il se tait un instant."
+  },
+  {
+   "type": "text",
+   "value": "— J'aurais dû le crier partout, il y a quatre ans."
+  },
+  {
+   "type": "text",
+   "value": "— Vous crierez plus tard, dit Judith. Que fera Clairvigie, maintenant ?"
+  },
+  {
+   "type": "text",
+   "value": "— Elle ne voit rien. Pour elle, le point près du phare s'appelle 637. Si elle veut le faire bouger, elle écrira au 637. Et les pilotes du 637, eux, sont au-dessus des collines. C'est pareil dans l'autre sens."
+  },
+  {
+   "type": "text",
+   "value": "— Donc, quand elle donne un ordre à l'un, dis-je, c'est l'autre qui le reçoit."
+  },
+  {
+   "type": "text",
+   "value": "Il hoche la tête. Rien ne clignote en rouge, aucune alarme ne sonne. C'est le plus terrible. À l'écran, tout paraît propre."
+  },
+  {
+   "type": "text",
+   "value": "Judith attrape la radio à son col."
+  },
+  {
+   "type": "text",
+   "value": "— Ici la tour. Y a-t-il un agent de sécurité au salon d'invités ?"
+  },
+  {
+   "type": "text",
+   "value": "Une voix d'homme répond presque tout de suite, couverte par un brouhaha et un tintement de verres."
+  },
+  {
+   "type": "text",
+   "value": "— Oui, madame. Je suis à l'entrée. Madame Valtrin prépare son annonce."
+  },
+  {
+   "type": "text",
+   "value": "— Approchez-lui votre radio, s'il vous plaît. C'est une urgence."
+  },
+  {
+   "type": "text",
+   "value": "Des bruits de pas, des excuses, une porte. Le brouhaha s'éloigne. Mes doigts se crispent sur le pupitre. Je sais ce qui va suivre, et mon dos se couvre quand même de froid."
+  },
+  {
+   "type": "text",
+   "value": "— Judith, dit Irène. Vous avez trouvé un jouet qui marche encore."
+  },
+  {
+   "type": "text",
+   "value": "Elle n'est pas essoufflée, pas même contrariée. C'est la voix de mon café qui refroidit."
+  },
+  {
+   "type": "text",
+   "value": "— Arrêtez Clairvigie, dit Judith. Elle vient d'échanger les noms de deux avions."
+  },
+  {
+   "type": "text",
+   "value": "— Elle n'échange rien. Elle gère onze vols et vous, vous avez perdu vos moyens."
+  },
+  {
+   "type": "text",
+   "value": "— Les positions sont notées sur papier. Nous étions trois devant l'écran."
+  },
+  {
+   "type": "text",
+   "value": "— Trois personnes sous pression, en plein orage. C'est exactement pour cela que je l'ai construite."
+  },
+  {
+   "type": "text",
+   "value": "Maxime se penche vers la radio. Il a peur, cela s'entend. Il parle quand même."
+  },
+  {
+   "type": "text",
+   "value": "— Irène, c'est le défaut de mon rapport. Celui qui a piégé Sami. Je vous l'avais écrit noir sur blanc. Arrêtez le système tant que personne n'a bougé."
+  },
+  {
+   "type": "text",
+   "value": "Un court silence. J'imagine son carré blond impeccable et ses yeux bleu-gris, qui ne cillent pas."
+  },
+  {
+   "type": "text",
+   "value": "— Vous avez déjà accusé la machine pour excuser un homme."
+  },
+  {
+   "type": "text",
+   "value": "— Cet homme est ici, dis-je. Je vois la même erreur qu'il y a quatre ans. Vous pouvez encore éviter la suite."
+  },
+  {
+   "type": "text",
+   "value": "— Monsieur Belkacem. Vous n'êtes donc plus derrière ma porte."
+  },
+  {
+   "type": "text",
+   "value": "Pour la première fois, elle marque une pause qu'elle n'a pas choisie."
+  },
+  {
+   "type": "text",
+   "value": "— Ma réponse reste la même, reprend-elle. Mes invités m'attendent."
+  },
+  {
+   "type": "text",
+   "value": "La communication revient à l'agent, perdu."
+  },
+  {
+   "type": "text",
+   "value": "— Elle est retournée dans la salle. Je fais quoi ?"
+  },
+  {
+   "type": "text",
+   "value": "— Restez calme et restez avec les invités, répond Judith. Ne l'affrontez pas seul. Le commandant Ferrand va s'en occuper."
+  },
+  {
+   "type": "text",
+   "value": "Ferrand confirme sur le même canal : il organise la relève devant C-17, puis il enverra du monde. Judith relâche le bouton et se tourne vers Maxime."
+  },
+  {
+   "type": "text",
+   "value": "— Vous pouvez couper cette chose ?"
+  },
+  {
+   "type": "text",
+   "value": "— La couper d'un coup serait trop risqué, vos écrans pourraient s'éteindre avec elle. Je peux l'isoler peu à peu. Elle ne pourrait plus parler aux avions, et vous garderiez la carte."
+  },
+  {
+   "type": "text",
+   "value": "— Combien de temps ?"
+  },
+  {
+   "type": "text",
+   "value": "— Une quinzaine de minutes."
+  },
+  {
+   "type": "text",
+   "value": "— Commencez."
+  },
+  {
+   "type": "text",
+   "value": "Il retourne à son clavier en manquant de glisser dans le café. Ses doigts se mettent à courir. Je regarde la pendule au-dessus de l'ascenseur : 23 h 53. Quinze minutes. Dans un retard de vol, c'est à peine une annonce. Dans cette salle, c'est une éternité avec une jolie voix."
+  },
+  {
+   "type": "text",
+   "value": "— Sami, dit Livia dans la radio. Tout est prêt. Éva peut parler aux avions. On attend vos mots."
+  },
+  {
+   "type": "text",
+   "value": "Ses mots, nos mots. J'approche la main de l'appareil et je m'arrête. Si je me trompe, ils seront répétés par ma sœur, puis par Éva, puis suivis par des équipages entiers. La dernière fois, une seule phrase a suffi."
+  },
+  {
+   "type": "text",
+   "value": "Judith a vu ma main. Elle ouvre le tiroir du bas, celui qui grince. Elle en sort un casque noir au coussinet fendu. Sur le côté, un morceau d'étiquette tient encore. On y lit les lettres « BELK ». Le reste, je l'avais arraché à force de le gratter pendant les examens."
+  },
+  {
+   "type": "text",
+   "value": "— Tu l'as gardé ?"
+  },
+  {
+   "type": "text",
+   "value": "— Je range très mal mes regrets."
+  },
+  {
+   "type": "text",
+   "value": "Elle essuie la poussière avec sa manche et branche le casque sur la radio de Ferrand. La prise entre du premier coup. Puis elle approche sa chaise de la mienne, si près que les accoudoirs se cognent."
+  },
+  {
+   "type": "text",
+   "value": "L'horloge passe à 23 h 54. Au-dehors, les nuages grondent. Devant nous, deux avions portent toujours le nom de l'autre."
+  },
+  {
+   "type": "text",
+   "value": "Judith me tend mon ancien casque."
+  },
+  {
+   "type": "text",
+   "value": "— Cette fois, je regarde le même écran que toi."
+  }
+ ]
+}

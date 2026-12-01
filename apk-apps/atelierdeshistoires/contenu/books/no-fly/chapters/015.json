@@ -1,0 +1,338 @@
+{
+ "number": 15,
+ "title": "Clairvigie",
+ "blocks": [
+  {
+   "type": "text",
+   "value": "Maxime me pousse dans la salle de réunion avant que je retrouve la parole. Il jette un coup d'œil derrière nous. Au fond du couloir, l'homme de ménage nous a suivis des yeux, sa serpillière à la main. Il reprend son travail, et la porte se referme."
+  },
+  {
+   "type": "text",
+   "value": "C'est une petite salle sans fenêtre sur l'extérieur : une table ovale, six chaises, un tableau blanc. Un haut-parleur est fixé au-dessus du tableau. La porte a une large vitre qui donne sur le couloir. Au mur, une horloge indique 22 h 53."
+  },
+  {
+   "type": "text",
+   "value": "— Répétez, dis-je."
+  },
+  {
+   "type": "text",
+   "value": "— Vous n'avez jamais fait d'erreur. Les noms ont vraiment changé de place sur votre écran. Pendant onze secondes."
+  },
+  {
+   "type": "text",
+   "value": "Je m'assieds. Je n'ai pas choisi de le faire, une chaise se trouvait là."
+  },
+  {
+   "type": "text",
+   "value": "Onze secondes. Voilà ce qui a décidé de quatre ans de ma vie. J'ai mis plus de temps que ça, ce matin, à choisir une paire de chaussettes."
+  },
+  {
+   "type": "text",
+   "value": "— J'ai vu l'enregistrement, dis-je. Tout était normal."
+  },
+  {
+   "type": "text",
+   "value": "— L'enregistrement venait du système officiel. Lui affichait les bons noms. Mais ce jour-là, votre écran recevait en plus les images d'un prototype. Un programme qu'on testait en secret, sans le dire aux contrôleurs. Il s'appelait déjà Clairvigie."
+  },
+  {
+   "type": "text",
+   "value": "« Elle veille, vous voyagez. » L'affiche est dans ma salle de pause. J'ai mangé dessous tout l'été."
+  },
+  {
+   "type": "text",
+   "value": "Il reste debout, accroché au dossier d'une chaise."
+  },
+  {
+   "type": "text",
+   "value": "— Et l'écran de Judith ? Elle était juste derrière moi."
+  },
+  {
+   "type": "text",
+   "value": "— Le sien affichait les images normales. Elle ne pouvait pas voir ce que vous voyiez. Personne d'autre ne le pouvait."
+  },
+  {
+   "type": "text",
+   "value": "Je pense à Judith, à son silence pendant la réunion, à ses lunettes rouges posées sur la table. J'ai cru pendant quatre ans qu'elle avait honte de moi. Elle regardait simplement un autre écran."
+  },
+  {
+   "type": "text",
+   "value": "— Vous le saviez, dis-je. Depuis quand ?"
+  },
+  {
+   "type": "text",
+   "value": "— Deux jours après. J'ai retrouvé les données du prototype. Dans un très gros orage, il reçoit trop d'informations contradictoires sur les avions. Il essaie de les remettre en ordre, et il peut échanger deux noms. Ensuite, il se corrige tout seul, et on ne voit plus rien. J'ai tout écrit dans un rapport. Je l'ai remis à ma directrice. Elle m'a remercié. Et le rapport a disparu."
+  },
+  {
+   "type": "text",
+   "value": "— Et moi avec."
+  },
+  {
+   "type": "text",
+   "value": "Maxime ferme les yeux."
+  },
+  {
+   "type": "text",
+   "value": "— Elle m'a expliqué que le défaut était réglé. Que vous étiez jeune, que vous retrouveriez vite un travail. Elle parlait très doucement, et à la fin, on avait l'impression que c'était raisonnable. J'avais peur de perdre ma place. Alors je n'ai rien dit. J'ai gardé une copie du rapport, en lieu sûr. Je me répétais que je la sortirais un jour. Quatre ans, ça fait beaucoup de jours."
+  },
+  {
+   "type": "text",
+   "value": "Je me lève si vite que ma chaise heurte le mur."
+  },
+  {
+   "type": "text",
+   "value": "J'ai envie de lui dire tout ce que ces mots ont coûté. Les nuits à revoir les deux points blancs. Mon père, qui ne parle plus d'avions à table, pour ne pas me blesser. Livia, qui à vingt ans venait dormir sur mon canapé parce qu'elle avait peur de me laisser seul."
+  },
+  {
+   "type": "text",
+   "value": "Maxime attend, les épaules basses. Je crois même qu'il espère que je crie. Je n'ai pas le temps."
+  },
+  {
+   "type": "text",
+   "value": "— Plus tard, dis-je. On reparlera de tout ça plus tard, devant des gens qui prendront des notes. Maintenant, dites-moi ce qui se passe ce soir. Ma sœur est menacée, et une femme m'appelle depuis cette tour."
+  },
+  {
+   "type": "text",
+   "value": "Il pâlit."
+  },
+  {
+   "type": "text",
+   "value": "— Votre sœur ?"
+  },
+  {
+   "type": "text",
+   "value": "— Livia. Elle travaille sur le vol 817. Un complice est dans son équipage. Si je désobéis, il s'en prend à elle. Vous ne le saviez pas ?"
+  },
+  {
+   "type": "text",
+   "value": "— Non. Je vous le jure. Non !"
+  },
+  {
+   "type": "text",
+   "value": "Il se laisse tomber sur une chaise. Je l'observe comme une image douteuse. Je cherche la ligne qui ne suit pas les autres, et je n'en trouve pas. Il est lâche, mais il n'est pas en train de mentir."
+  },
+  {
+   "type": "text",
+   "value": "— Comment est-elle, cette femme ? demande-t-il. Sa voix, je veux dire."
+  },
+  {
+   "type": "text",
+   "value": "— Très calme. Très polie. Elle ne crie jamais. Quand elle menace quelqu'un, on dirait qu'elle lit une notice."
+  },
+  {
+   "type": "text",
+   "value": "— C'est Irène Valtrin. Ma directrice. Elle dirige Clairvigie."
+  },
+  {
+   "type": "text",
+   "value": "Un nom. Depuis 19 h 45, elle n'était qu'une voix au creux de ma main."
+  },
+  {
+   "type": "text",
+   "value": "— Expliquez-moi Clairvigie. Vite, et avec des mots simples."
+  },
+  {
+   "type": "text",
+   "value": "Maxime hoche la tête. Parler de son travail semble l'aider à respirer."
+  },
+  {
+   "type": "text",
+   "value": "— C'est un système qui doit un jour remplacer les contrôleurs. Pour l'instant, l'aéroport le teste dans d'autres domaines. Il a accès aux caméras, aux badges, à la messagerie interne et aux téléphones fixes. Mais pas encore aux avions. Le contrat doit être signé lundi."
+  },
+  {
+   "type": "text",
+   "value": "— Et il le sera ?"
+  },
+  {
+   "type": "text",
+   "value": "— Officiellement, oui. En réalité, il va être refusé. Elle l'a appris il y a quelques semaines. Elle a consacré dix ans de sa vie à Clairvigie. Elle pense que les contrôleurs sont le vrai danger, parce qu'ils se fatiguent, qu'ils ont peur, qu'ils se trompent. Elle veut que tout le monde le voie."
+  },
+  {
+   "type": "text",
+   "value": "— En faisant quoi ?"
+  },
+  {
+   "type": "text",
+   "value": "Il regarde l'horloge : 22 h 56."
+  },
+  {
+   "type": "text",
+   "value": "— Une panne. À minuit, les radios et les lignes de la tour vont être coupées. Quand la tour ne peut plus parler aux avions, la règle de secours prévoit de confier le trafic à Clairvigie. Cette règle existe sur le papier, mais elle n'a jamais servi."
+  },
+  {
+   "type": "text",
+   "value": "Je comprends la suite avant qu'il la dise. Un vendredi de grand départ. Un ciel plein. Des contrôleurs muets. Et une machine qui prend le relais au bon moment, devant tout le monde."
+  },
+  {
+   "type": "text",
+   "value": "— Elle casse la tour, puis elle la sauve."
+  },
+  {
+   "type": "text",
+   "value": "— Oui. Moi, je croyais à une démonstration autorisée. Une minute de coupure, avec l'accord de l'aéroport, et des contrôleurs prévenus. C'est ce que disaient ses documents. J'ai préparé un petit boîtier gris. Il est sans danger pour les gens, il ne touche que les communications. Je l'ai moi-même posé dans la galerie, sous la tour."
+  },
+  {
+   "type": "text",
+   "value": "La galerie sous la tour. La deuxième porte de Delmas. À 20 h 27, mon badge l'a ouverte, alors que j'étais à l'autre bout de l'aéroport."
+  },
+  {
+   "type": "text",
+   "value": "— Vous l'avez posé avec quel badge ?"
+  },
+  {
+   "type": "text",
+   "value": "— Le mien, bien sûr. Hier soir."
+  },
+  {
+   "type": "text",
+   "value": "Ce n'était donc pas lui. Quelqu'un d'autre est entré dans cette galerie à 20 h 27, avec la copie de mon badge. Pourquoi ? Pour y ajouter mon nom, sûrement. Peut-être pour autre chose. Je garde la question dans un coin de ma tête, car une autre pièce vient de tomber à sa place."
+  },
+  {
+   "type": "text",
+   "value": "— La valise, la panne, dis-je. Il lui fallait quelqu'un pour les deux. Un ancien élève contrôleur, renvoyé après une faute. Un homme qui déteste la tour."
+  },
+  {
+   "type": "text",
+   "value": "— Avec un mobile parfait, murmure Maxime. Quand j'ai vu votre nom dans l'alerte, j'ai compris que ce n'était ni un test ni une démonstration. Votre faute, c'était nous. Et elle s'en sert une deuxième fois contre vous."
+  },
+  {
+   "type": "text",
+   "value": "Je pose les deux mains à plat sur la table. Elle ne m'a pas choisi parce que j'étais faible. Elle m'a choisi parce qu'elle m'avait déjà fabriqué un passé. Elle n'avait plus qu'à le ressortir du tiroir."
+  },
+  {
+   "type": "text",
+   "value": "Dehors, l'orage éclate pour de bon. La lumière baisse un instant, puis revient."
+  },
+  {
+   "type": "text",
+   "value": "Maxime lève la tête. Moi aussi. Je crois que nous pensons à la même chose."
+  },
+  {
+   "type": "text",
+   "value": "— Ce défaut, dis-je lentement. Celui des gros orages. Elle vous a dit qu'il était réglé."
+  },
+  {
+   "type": "text",
+   "value": "— Elle me l'a dit."
+  },
+  {
+   "type": "text",
+   "value": "— Et vous, qu'est-ce que vous en dites ?"
+  },
+  {
+   "type": "text",
+   "value": "Il met du temps à répondre. Beaucoup trop de temps."
+  },
+  {
+   "type": "text",
+   "value": "— On a refait des essais, mais jamais avec un orage aussi fort. J'en ai demandé. Elle a refusé, elle disait que c'était inutile. Je n'ai aucune preuve que le défaut ait disparu. Il peut revenir."
+  },
+  {
+   "type": "text",
+   "value": "— Ce soir."
+  },
+  {
+   "type": "text",
+   "value": "— Ce soir, oui."
+  },
+  {
+   "type": "text",
+   "value": "— Avec de vrais avions dans le ciel, et personne pour prendre le micro."
+  },
+  {
+   "type": "text",
+   "value": "Il ne dit rien. Je revois le point blanc qui descend vers l'autre. Cette fois-là, il a suffi de la voix de Judith pour tout arrêter. Si la tour est muette à minuit, qui dira au mauvais avion de remonter ?"
+  },
+  {
+   "type": "text",
+   "value": "Le plus effrayant, c'est qu'Irène Valtrin ne veut sans doute pas d'accident. Elle est sûre d'elle. Elle va mettre des centaines de gens dans les mains de sa machine avec la conscience tranquille."
+  },
+  {
+   "type": "text",
+   "value": "Je regarde l'heure. 22 h 58. Il nous reste une heure et deux minutes."
+  },
+  {
+   "type": "text",
+   "value": "— Le boîtier, on peut l'arrêter ?"
+  },
+  {
+   "type": "text",
+   "value": "— Moi, oui, si j'y arrive avant la coupure. Et seulement moi, avec l'accord de la tour. Personne d'autre ne doit y toucher."
+  },
+  {
+   "type": "text",
+   "value": "— Alors il nous faut Delmas. C'est le chef de la sécurité. Il a une preuve que mon badge a été copié, et Rosa Teixeira est en train de tout lui raconter. On lui apporte le reste. Ensuite, on met Livia à l'abri et on prévient Judith. Vous répéterez devant eux ce que vous venez de me dire ?"
+  },
+  {
+   "type": "text",
+   "value": "— Tout ?"
+  },
+  {
+   "type": "text",
+   "value": "— Tout. Le rapport aussi."
+  },
+  {
+   "type": "text",
+   "value": "Il touche la monture de ses lunettes, regarde la porte, puis moi. Enfin, il se lève."
+  },
+  {
+   "type": "text",
+   "value": "— Oui. Même si je dois en répondre. J'aurais dû le faire quand vous étiez assis dans cette réunion."
+  },
+  {
+   "type": "text",
+   "value": "— C'est vrai, dis-je. Mais il vous reste ce soir. À moi aussi."
+  },
+  {
+   "type": "text",
+   "value": "Je ne lui pardonne pas. Je ne sais pas si je le ferai un jour. Pourtant, quelque chose s'est desserré dans ma poitrine, un nœud si ancien que je le prenais pour une partie de moi. Je n'ai pas lu un nom pour un autre. J'ai regardé, j'ai vérifié, et j'avais raison."
+  },
+  {
+   "type": "text",
+   "value": "Je pense à Livia. Je veux qu'elle soit la première à l'apprendre."
+  },
+  {
+   "type": "text",
+   "value": "— On repart par les couloirs du tri, dis-je. Vous marchez à côté de moi, tranquillement, comme si on discutait de la cantine."
+  },
+  {
+   "type": "text",
+   "value": "— Elle est très mauvaise, la cantine."
+  },
+  {
+   "type": "text",
+   "value": "— Parfait. Vous serez naturel."
+  },
+  {
+   "type": "text",
+   "value": "Il a un petit rire étranglé. Je fais le tour de la table. Derrière la vitre, le couloir est vide. L'homme de ménage est parti avec son chariot, et il ne reste de lui qu'un sol brillant. Sur l'horloge, l'aiguille arrive sur le douze. Il est 23 heures pile."
+  },
+  {
+   "type": "text",
+   "value": "Je tends la main vers la poignée."
+  },
+  {
+   "type": "text",
+   "value": "Avant que je la touche, la serrure claque."
+  },
+  {
+   "type": "text",
+   "value": "J'appuie, je tire, je pousse. La porte ne bouge pas. Maxime essaie à son tour, puis lâche la poignée comme si elle l'avait brûlé."
+  },
+  {
+   "type": "text",
+   "value": "— Je ne l'ai pas verrouillée, souffle-t-il. Sami, ce n'est pas moi."
+  },
+  {
+   "type": "text",
+   "value": "— Je sais."
+  },
+  {
+   "type": "text",
+   "value": "Au-dessus du tableau, une lumière verte s'allume. J'entends un léger grésillement, puis une respiration tranquille. Je la reconnais avant le premier mot."
+  },
+  {
+   "type": "text",
+   "value": "— Merci de vous être trouvés."
+  }
+ ]
+}
