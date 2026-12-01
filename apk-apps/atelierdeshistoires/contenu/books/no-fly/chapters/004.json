@@ -19,6 +19,11 @@
    "value": "Delmas reste debout. Il est grand et large. Avec sa moustache grise, ses cheveux en brosse et son costume bleu foncé, il a l'air d'une armoire qu'on aurait nommée chef. Une radio portable pend à sa ceinture. Elle est si vieille que son antenne tient avec du ruban adhésif."
   },
   {
+   "type": "image",
+   "src": "images/ch04-1.webp",
+   "caption": "Une armoire qu'on aurait nommée chef"
+  },
+  {
    "type": "text",
    "value": "— Vous aimez le gâteau, Belkacem ?"
   },
@@ -207,6 +212,11 @@
    "value": "Entre nous, il y a le carnet ouvert, et le crayon qu'il vient de lâcher. Il roule vers moi et s'arrête contre mon doigt."
   },
   {
+   "type": "image",
+   "src": "images/ch04-2.webp",
+   "caption": "Un crayon, une seule chance"
+  },
+  {
    "type": "text",
    "value": "Il me suffirait d'un mot. « Chantage. » Huit lettres. Delmas comprendrait, je crois. Je peux l'écrire sur ma paume, sous la table, et la lui montrer en reprenant mon badge. Il sait tenir sa langue. Il irait chercher Livia lui-même."
   },
@@ -381,6 +391,11 @@
   {
    "type": "text",
    "value": "Elle savait. Elle lisait dans ma main pendant que Delmas lisait sur mon visage. La girafe me heurte l'épaule. Son propriétaire s'excuse, mais je ne trouve rien à lui répondre. Je viens d'ouvrir le second message."
+  },
+  {
+   "type": "image",
+   "src": "images/ch04-3.webp",
+   "caption": "Une girafe en plein suspense"
   },
   {
    "type": "text",

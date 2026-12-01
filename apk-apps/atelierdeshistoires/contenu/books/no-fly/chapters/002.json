@@ -87,6 +87,11 @@
    "value": "C'est une femme. Sa voix est basse, posée, presque douce. Elle pourrait annoncer un changement de porte d'embarquement."
   },
   {
+   "type": "image",
+   "src": "images/ch02-1.webp",
+   "caption": "Une voix presque douce"
+  },
+  {
    "type": "text",
    "value": "— Vous avez laissé votre poste à quelqu'un d'autre, poursuit-elle. C'est bien. Vous êtes un homme consciencieux."
   },
@@ -209,6 +214,11 @@
   {
    "type": "text",
    "value": "La photo n'a pas été prise du plafond. Elle a été prise à hauteur d'homme, de l'autre côté d'une vitre. Quelqu'un se tenait à trois ou quatre mètres d'elle. Elle ne l'a même pas vu."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-2.webp",
+   "caption": "Quelqu'un était tout près"
   },
   {
    "type": "text",
@@ -353,6 +363,11 @@
   {
    "type": "text",
    "value": "Je m'avance sous la caméra. Je lève la tête jusqu'à voir mon reflet dans la petite bille noire : un visage minuscule, une cravate, et un téléphone qui n'aurait jamais dû exister. Sur la table haute, derrière mon reflet, le gobelet ne fume presque plus."
+  },
+  {
+   "type": "image",
+   "src": "images/ch02-3.webp",
+   "caption": "La petite bille noire"
   },
   {
    "type": "text",

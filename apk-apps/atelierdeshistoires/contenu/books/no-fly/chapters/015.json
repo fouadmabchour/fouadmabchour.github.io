@@ -43,6 +43,11 @@
    "value": "Il reste debout, accroché au dossier d'une chaise."
   },
   {
+   "type": "image",
+   "src": "images/ch15-1.webp",
+   "caption": "Quatre ans de silence"
+  },
+  {
    "type": "text",
    "value": "— Et l'écran de Judith ? Elle était juste derrière moi."
   },
@@ -169,6 +174,11 @@
   {
    "type": "text",
    "value": "— Oui. Moi, je croyais à une démonstration autorisée. Une minute de coupure, avec l'accord de l'aéroport, et des contrôleurs prévenus. C'est ce que disaient ses documents. J'ai préparé un petit boîtier gris. Il est sans danger pour les gens, il ne touche que les communications. Je l'ai moi-même posé dans la galerie, sous la tour."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-2.webp",
+   "caption": "Sous la tour, un boîtier gris"
   },
   {
    "type": "text",
@@ -317,6 +327,11 @@
   {
    "type": "text",
    "value": "J'appuie, je tire, je pousse. La porte ne bouge pas. Maxime essaie à son tour, puis lâche la poignée comme si elle l'avait brûlé."
+  },
+  {
+   "type": "image",
+   "src": "images/ch15-3.webp",
+   "caption": "La porte ne bouge plus"
   },
   {
    "type": "text",

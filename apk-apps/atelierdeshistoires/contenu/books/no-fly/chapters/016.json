@@ -79,6 +79,11 @@
    "value": "Je pose ma main à plat sur la vitre. Elle ne recule pas. Trente centimètres nous séparent, peut-être moins. Elle a les deux mains visibles, vides. Pas de téléphone, pas de sac. Juste une chemise en carton coincée sous le bras et une montre fine au poignet gauche."
   },
   {
+   "type": "image",
+   "src": "images/ch16-1.webp",
+   "caption": "De l'autre côté de la vitre"
+  },
+  {
    "type": "text",
    "value": "Maxime s'approche à son tour. Il a remis ses lunettes de travers."
   },
@@ -153,6 +158,11 @@
   {
    "type": "text",
    "value": "Elle ouvre la chemise en carton et en sort une feuille. Elle s'accroupit avec soin, en tenant les pans de son manteau pour qu'ils ne touchent pas le sol. La feuille glisse sous la porte et s'arrête contre ma chaussure."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-2.webp",
+   "caption": "Une page sous la porte"
   },
   {
    "type": "text",
@@ -261,6 +271,11 @@
   {
    "type": "text",
    "value": "Elle sort de la poche de son manteau un petit appareil plat, l'effleure du pouce, puis le range. Contre ma jambe, le téléphone noir émet une longue vibration. Je le prends. L'écran s'allume une dernière fois, sans message. Il devient noir pour de bon. J'appuie sur le bouton, deux fois, cinq fois. Rien."
+  },
+  {
+   "type": "image",
+   "src": "images/ch16-3.webp",
+   "caption": "Plus aucun ordre"
   },
   {
    "type": "text",

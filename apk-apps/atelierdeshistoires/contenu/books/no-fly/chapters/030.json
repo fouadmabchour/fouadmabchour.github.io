@@ -87,6 +87,11 @@
    "value": "— Paie d'abord, écris ensuite, dit Rosa."
   },
   {
+   "type": "image",
+   "src": "images/ch30-1.webp",
+   "caption": "Une dette de cafés"
+  },
+  {
    "type": "text",
    "value": "Il sort son portefeuille en soupirant. Depuis l'an dernier, il paie tous les cafés de Rosa. Dès qu'il proteste, elle lui rappelle qui avait reconnu un décor avant les experts. Il pourrait refuser. Je ne l'ai jamais vu essayer vraiment."
   },
@@ -203,6 +208,11 @@
    "value": "C'est Livia. Elle m'envoie une photo prise à bord du 817. Son chignon est impeccable, son foulard crème aussi. Sur sa veste bordeaux, un insigne tout neuf indique « cheffe de cabine ». Carole, qui forme maintenant les équipages, l'a aidée à préparer cette promotion. À côté d'elle, Éva lève un pouce, sa tresse rousse posée sur l'épaule. Yanis montre fièrement une liste. Au fond, Maëva et Solène font semblant de travailler."
   },
   {
+   "type": "image",
+   "src": "images/ch30-2.webp",
+   "caption": "Un équipage au complet"
+  },
+  {
    "type": "text",
    "value": "Son message suit."
   },
@@ -257,6 +267,11 @@
   {
    "type": "text",
    "value": "— Vol 817, autorisé au décollage."
+  },
+  {
+   "type": "image",
+   "src": "images/ch30-3.webp",
+   "caption": "Le nom est juste"
   }
  ]
 }

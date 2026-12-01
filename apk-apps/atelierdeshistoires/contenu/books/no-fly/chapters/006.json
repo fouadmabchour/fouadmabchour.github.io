@@ -51,6 +51,11 @@
    "value": "Il me faut une deuxième preuve. À 21 h 04, je me lève pour prendre une pile de bacs. Derrière le pilier, je dénoue complètement ma cravate et la laisse pendre. Je compte jusqu'à huit. C'est ridicule, visible, et interdit pendant le service. Je refais le nœud avant de ressortir."
   },
   {
+   "type": "image",
+   "src": "images/ch06-1.webp",
+   "caption": "Huit secondes sans cravate"
+  },
+  {
    "type": "text",
    "value": "Le téléphone reste muet. La caméra est fixée sur l'avant du pilier. Elle ne voit pas son propre dos."
   },
@@ -97,6 +102,11 @@
   {
    "type": "text",
    "value": "Son sourire reste accroché un instant, puis il tombe."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-2.webp",
+   "caption": "Trois secondes derrière le pilier"
   },
   {
    "type": "text",
@@ -325,6 +335,11 @@
   {
    "type": "text",
    "value": "Au bout de la ligne, Bastien se retourne. Il essaie de sourire et échoue."
+  },
+  {
+   "type": "image",
+   "src": "images/ch06-3.webp",
+   "caption": "Un sourire qui échoue"
   },
   {
    "type": "text",

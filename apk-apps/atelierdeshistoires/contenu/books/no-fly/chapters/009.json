@@ -71,6 +71,11 @@
    "value": "Je ris. Cela sort tout seul et tout le monde me fixe. Ils croient que je craque. J'ai peut-être seulement plus d'informations qu'eux."
   },
   {
+   "type": "image",
+   "src": "images/ch09-1.webp",
+   "caption": "Impossible. Pas Sami."
+  },
+  {
    "type": "text",
    "value": "— De l'argent ? Sami répare son grille-pain avec un ressort de stylo. S'il avait de l'argent, il aurait au moins un grille-pain."
   },
@@ -219,6 +224,11 @@
    "value": "Elle va bien. Je pose mon front contre le mur pendant une seconde. J'avais peur d'entendre une autre voix à sa place."
   },
   {
+   "type": "image",
+   "src": "images/ch09-2.webp",
+   "caption": "Une voix endormie, enfin"
+  },
+  {
    "type": "text",
    "value": "— Pourquoi n'es-tu pas au vol 817 ? Tu es malade ?"
   },
@@ -313,6 +323,11 @@
   {
    "type": "text",
    "value": "Il reprend le combiné entre mes doigts, le raccroche avec soin, puis me tend sa paume ouverte. Son sourire est revenu. Son regard, lui, n'a jamais changé."
+  },
+  {
+   "type": "image",
+   "src": "images/ch09-3.webp",
+   "caption": "Une main tendue"
   },
   {
    "type": "text",

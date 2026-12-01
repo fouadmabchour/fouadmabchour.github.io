@@ -51,6 +51,11 @@
    "value": "Il me salue et s'éloigne. La petite pastille bleue tourne au coin du couloir et je ne la vois plus."
   },
   {
+   "type": "image",
+   "src": "images/ch08-1.webp",
+   "caption": "Un point bleu dans la foule"
+  },
+  {
    "type": "text",
    "value": "Je reste assis une minute. Puis deux. À l'écran, un parapluie avance et mon cerveau refuse de lui donner un nom. J'ai promis de ne pas perdre cette valise. J'ai tenu à peine plus longtemps que le tapis."
   },
@@ -139,6 +144,11 @@
    "value": "Il contemple les billets sans satisfaction. Puis il sort son carnet vert et son crayon. Même avec des preuves plein les mains, il note."
   },
   {
+   "type": "image",
+   "src": "images/ch08-2.webp",
+   "caption": "Trop de preuves dans un casier"
+  },
+  {
    "type": "text",
    "value": "— La vidéo est bien arrivée à 21 h 50 ? reprend l'agent."
   },
@@ -213,6 +223,11 @@
   {
    "type": "text",
    "value": "Un œil clair, fixe, posé sur moi."
+  },
+  {
+   "type": "image",
+   "src": "images/ch08-3.webp",
+   "caption": "Un œil dans la foule"
   },
   {
    "type": "text",

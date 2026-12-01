@@ -51,6 +51,11 @@
    "value": "Je lisse mon foulard crème. J'ai servi des passagers furieux, des malades, un homme qui exigeait qu'on fasse taire les nuages. Je sais gagner cinq minutes avec un sourire."
   },
   {
+   "type": "image",
+   "src": "images/ch21-1.webp",
+   "caption": "Gagner cinq minutes"
+  },
+  {
    "type": "text",
    "value": "— Je sors, dis-je tout bas. Je l'emmène dans l'office du fond, celui qui a une porte coulissante. Il n'a jamais travaillé sur cet appareil. Il ne sait pas qu'elle coince."
   },
@@ -197,6 +202,11 @@
   {
    "type": "text",
    "value": "À la rangée 31, un grondement secoue les vitres. Gaspard lève les yeux vers les coffres. Pour la première fois, il me semble un peu perdu, comme un acteur dont on a changé le décor. Je pourrais avoir pitié de lui s'il n'avait pas passé la soirée à calculer la valeur de ma vie."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-2.webp",
+   "caption": "La longue allée"
   },
   {
    "type": "text",
@@ -365,6 +375,11 @@
   {
    "type": "text",
    "value": "Gaspard regarde sa montre. Son sourire ne revient pas."
+  },
+  {
+   "type": "image",
+   "src": "images/ch21-3.webp",
+   "caption": "Le sourire a disparu"
   },
   {
    "type": "text",

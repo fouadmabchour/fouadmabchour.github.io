@@ -75,6 +75,11 @@
    "value": "Je prends les jumelles. Au début de la piste, les phares du cargo brillent à travers l'eau. Il est arrêté exactement là où le 341 va arriver."
   },
   {
+   "type": "image",
+   "src": "images/ch27-1.webp",
+   "caption": "Chercher dans la pluie"
+  },
+  {
    "type": "text",
    "value": "— Maxime, pouvez-vous corriger le message ?"
   },
@@ -239,6 +244,11 @@
    "value": "Elle appuie. Le rayon rouge traverse la vitre et file vers la mer. Elle le garde bien droit. Je fixe les deux points blancs, sans cligner des yeux."
   },
   {
+   "type": "image",
+   "src": "images/ch27-2.webp",
+   "caption": "La vieille lampe"
+  },
+  {
    "type": "text",
    "value": "Rien."
   },
@@ -365,6 +375,11 @@
   {
    "type": "text",
    "value": "Les lumières du vol 341 se redressent et remontent dans la nuit."
+  },
+  {
+   "type": "image",
+   "src": "images/ch27-3.webp",
+   "caption": "Plus haut dans la nuit"
   }
  ]
 }

@@ -27,6 +27,11 @@
    "value": "Les portes se referment. Dans le miroir, j'ai une tête à faire fermer un terminal. Chemise trempée, cravate de travers malgré ma sœur, boue jusqu'aux genoux. La cabine grimpe en gémissant. Je compte les étages, puis les secondes. Au bout de vingt-trois, les quatre notes sonnent. Les trois premières sont justes. La dernière tombe à côté, fidèle à elle-même."
   },
   {
+   "type": "image",
+   "src": "images/ch24-1.webp",
+   "caption": "Vingt-trois secondes"
+  },
+  {
    "type": "text",
    "value": "Pendant quatre ans, je n'ai pas pu penser à ce son sans avoir honte. Ce soir, il m'a conduit jusqu'à Irène. Je lui dois peut-être des excuses."
   },
@@ -201,6 +206,11 @@
   {
    "type": "text",
    "value": "Elle ne me demande pas si j'en suis sûr. Elle prend les deux papiers, les pose contre l'écran et suit chaque point du doigt. Je regarde son reflet dans le verre. Ses lèvres se serrent. Elle enlève ses lunettes, les remet et vérifie une seconde fois."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-2.webp",
+   "caption": "Le papier contre l'écran"
   },
   {
    "type": "text",
@@ -389,6 +399,11 @@
   {
    "type": "text",
    "value": "Judith me tend mon ancien casque."
+  },
+  {
+   "type": "image",
+   "src": "images/ch24-3.webp",
+   "caption": "Gardé pendant quatre ans"
   },
   {
    "type": "text",

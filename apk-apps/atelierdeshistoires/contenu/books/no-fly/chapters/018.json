@@ -95,6 +95,11 @@
    "value": "Je retire ma main du stylo. Puis je le pousse à l'autre bout de la table, assez loin pour devoir me lever si je change d'avis."
   },
   {
+   "type": "image",
+   "src": "images/ch18-1.webp",
+   "caption": "Assez loin pour réfléchir"
+  },
+  {
    "type": "text",
    "value": "Un bruit me fait tourner la tête. Dans le couloir, quelque chose couine. Ce n'est pas le pas d'Irène. C'est le grincement d'une roue mal graissée, et il s'arrête souvent, comme si quelqu'un hésitait."
   },
@@ -145,6 +150,11 @@
   {
    "type": "text",
    "value": "Il fait glisser une petite plaque sous la poignée. La clé entre, tourne à moitié et se bloque. Il marmonne quelque chose sur les progrès de la technique. Rosa lui tend une goutte d'huile sur le bout du doigt, comme si elle en avait toujours sur elle. C'est peut-être le cas. La serrure claque."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-2.webp",
+   "caption": "La clé soi-disant perdue"
   },
   {
    "type": "text",
@@ -209,6 +219,11 @@
   {
    "type": "text",
    "value": "Le crayon gratte le papier. Delmas ne commente pas."
+  },
+  {
+   "type": "image",
+   "src": "images/ch18-3.webp",
+   "caption": "Toute la vérité"
   },
   {
    "type": "text",

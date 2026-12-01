@@ -63,6 +63,11 @@
    "value": "L'homme qui entre pourrait poser pour une affiche. La quarantaine pas tout à fait atteinte, cheveux châtain clair peignés en arrière, joues rasées de près, yeux verts. Son costume bordeaux tombe parfaitement. Sa cravate crème aussi. Il tient la porte avec deux doigts pour qu'elle se referme sans bruit."
   },
   {
+   "type": "image",
+   "src": "images/ch05-1.webp",
+   "caption": "Un sourire impeccable"
+  },
+  {
    "type": "text",
    "value": "— Commandante, mesdames, monsieur, toutes mes excuses. On m'a prévenu très tard. Gaspard Rey. Je vais essayer de mériter la place de Carole."
   },
@@ -113,6 +118,11 @@
   {
    "type": "text",
    "value": "Une bande verte traverse le bas de la carte, sous la photo."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-2.webp",
+   "caption": "Une couleur jamais vue"
   },
   {
    "type": "text",
@@ -309,6 +319,11 @@
   {
    "type": "text",
    "value": "Gaspard attend dans le couloir, adossé au mur d'en face. Les autres sont partis. Il tient ma petite valise de cabine, que j'avais laissée dans la salle de briefing. Le loquet, celui qui ferme mal, est parfaitement enclenché."
+  },
+  {
+   "type": "image",
+   "src": "images/ch05-3.webp",
+   "caption": "Entre collègues"
   },
   {
    "type": "text",

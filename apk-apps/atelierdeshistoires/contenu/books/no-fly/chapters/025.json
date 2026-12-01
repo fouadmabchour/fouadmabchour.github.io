@@ -35,6 +35,11 @@
    "value": "Éva s'est retournée. Ses taches de rousseur ressortent sur son visage pâle, mais sa main est déjà sur le bouton du micro."
   },
   {
+   "type": "image",
+   "src": "images/ch25-1.webp",
+   "caption": "Trois dans le cockpit"
+  },
+  {
    "type": "text",
    "value": "— Comment fait-on ? demande-t-elle."
   },
@@ -169,6 +174,11 @@
   {
    "type": "text",
    "value": "— Vol 547, ici Livia Belkacem. Je suis hôtesse de l'air. L'heure de la panne a été avancée en secret, nous l'avons découvert quatre minutes avant. Clairvigie a confondu deux avions et elle ne le sait pas. Ici, nous sommes quatre à nous parler. Mon frère surveille l'écran. La cheffe de la tour vérifie. Je répète et ma commandante vous transmet. Nous pouvons nous tromper, nous aussi. Mais, si l'un de nous se trompe, les trois autres peuvent l'arrêter. Clairvigie, elle, n'a personne pour lui dire stop."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-2.webp",
+   "caption": "Simplement la vérité"
   },
   {
    "type": "text",
@@ -349,6 +359,11 @@
   {
    "type": "text",
    "value": "Dix équipages ont choisi de nous croire. Pour la première fois depuis que Gaspard a prononcé le nom de mon frère, je respire jusqu'au fond de mes poumons. Je voudrais garder cet instant, rien qu'un peu. La case vide me regarde."
+  },
+  {
+   "type": "image",
+   "src": "images/ch25-3.webp",
+   "caption": "En attente, loin de l'orage"
   },
   {
    "type": "text",

@@ -35,6 +35,11 @@
    "value": "Quatre mètres. J'ai déjà traversé des cabines entières, secouée par les turbulences, avec une cafetière brûlante à la main. Pourtant, ces quatre mètres-là me semblent impossibles. Gaspard se tient exactement au milieu."
   },
   {
+   "type": "image",
+   "src": "images/ch17-1.webp",
+   "caption": "Quatre mètres infranchissables"
+  },
+  {
    "type": "text",
    "value": "— Vous regardez souvent cette porte, dit-il."
   },
@@ -137,6 +142,11 @@
   {
    "type": "text",
    "value": "Il place le combiné près de mon visage et incline l'écouteur entre nous. Nous sommes si proches que je sens sa lessive et l'odeur de laine mouillée. Il entendra chaque mot d'Éva. Elle entendra chacun des miens. Il n'y a aucune place pour un message."
+  },
+  {
+   "type": "image",
+   "src": "images/ch17-2.webp",
+   "caption": "Un ton parfaitement normal"
   },
   {
    "type": "text",
@@ -273,6 +283,11 @@
   {
    "type": "text",
    "value": "Sans un bruit, il passe au rouge."
+  },
+  {
+   "type": "image",
+   "src": "images/ch17-3.webp",
+   "caption": "Un simple voyant"
   },
   {
    "type": "text",

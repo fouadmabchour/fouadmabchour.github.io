@@ -35,6 +35,11 @@
    "value": "Bastien examine la couture défaite, sort la fourchette et la pose dans un bac avec un grand sérieux."
   },
   {
+   "type": "image",
+   "src": "images/ch01-1.webp",
+   "caption": "Un lapin sous haute surveillance"
+  },
+  {
    "type": "text",
    "value": "— Je comprends. Moi, à sa place, j'aurais aussi caché une part de tarte."
   },
@@ -271,6 +276,11 @@
    "value": "Elle me regarde longtemps, puis redresse ma cravate noire."
   },
   {
+   "type": "image",
+   "src": "images/ch01-2.webp",
+   "caption": "Je prends « j'essaie »"
+  },
+  {
    "type": "text",
    "value": "— Je prends « j'essaie ». Pour ce soir. Et quand je rentre, on se parle pour de bon. Toi aussi, tu as le droit d'avoir une vie, tu sais."
   },
@@ -325,6 +335,11 @@
   {
    "type": "text",
    "value": "J'écarte les gants du bout des doigts. Sous la dernière couche, quelque chose de lisse et de froid touche ma peau. Un téléphone. Noir, simple, sans coque ni marque."
+  },
+  {
+   "type": "image",
+   "src": "images/ch01-3.webp",
+   "caption": "Sous la dernière couche de gants"
   },
   {
    "type": "text",

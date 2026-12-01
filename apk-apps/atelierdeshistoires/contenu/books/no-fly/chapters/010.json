@@ -35,6 +35,11 @@
    "value": "Le couloir est vide. Au bout, derrière une large ouverture, je distingue le hall du tri. Les grands tapis sont arrêtés, couverts de bagages immobiles. Des lampes orange tournent sans bruit. Une chaîne jaune barre le passage."
   },
   {
+   "type": "image",
+   "src": "images/ch10-1.webp",
+   "caption": "Le tri s'est tu"
+  },
+  {
    "type": "text",
    "value": "— Pas un pas de plus, Sami."
   },
@@ -161,6 +166,11 @@
   {
    "type": "text",
    "value": "Le visage de Rosa reste dur, mais elle baisse la feuille avec ma photo."
+  },
+  {
+   "type": "image",
+   "src": "images/ch10-2.webp",
+   "caption": "La vérité en face"
   },
   {
    "type": "text",
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Cette fois, personne ne l'efface. Je reste devant ces quatre lettres comme devant un cadeau. Enfin quelque chose que la femme n'a pas pu arrêter."
+  },
+  {
+   "type": "image",
+   "src": "images/ch10-3.webp",
+   "caption": "Enfin une bonne nouvelle"
   },
   {
    "type": "text",

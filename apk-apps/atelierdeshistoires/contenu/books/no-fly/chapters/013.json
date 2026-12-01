@@ -27,6 +27,11 @@
    "value": "Je remonte jusqu'à la rangée douze. La pluie continue de rayer les hublots. Je tire sur une ceinture déjà bien croisée. Quand je me retourne, il est là, trois rangées plus loin. Il ne fait même pas semblant de travailler."
   },
   {
+   "type": "image",
+   "src": "images/ch13-1.webp",
+   "caption": "Trois rangées derrière moi"
+  },
+  {
    "type": "text",
    "value": "Je fais l'inventaire de ce que je sais. C'est ma méthode avec les passagers difficiles : des faits d'abord, les émotions plus tard, si possible à la maison, avec du chocolat."
   },
@@ -105,6 +110,11 @@
   {
    "type": "text",
    "value": "Pour la première fois de la soirée, le sourire disparaît. Dessous, il n'y a même pas de colère. Il n'y a rien du tout, seulement deux yeux verts qui calculent. C'est bien pire."
+  },
+  {
+   "type": "image",
+   "src": "images/ch13-2.webp",
+   "caption": "Sous le sourire, rien"
   },
   {
    "type": "text",
@@ -281,6 +291,11 @@
   {
    "type": "text",
    "value": "Ma montre indique 22 h 45. L'eau froide traverse mes collants. Je frotte le sol d'une main. De l'autre, je serre mon foulard."
+  },
+  {
+   "type": "image",
+   "src": "images/ch13-3.webp",
+   "caption": "Autre chose que de la peur"
   },
   {
    "type": "text",

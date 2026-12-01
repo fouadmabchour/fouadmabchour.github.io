@@ -87,6 +87,11 @@
    "value": "Elle me tend une paire de bottes du tri, deux tailles trop grandes. Je les enfile sans discuter. Puis elle repart vérifier le périmètre du tri. M. Delmas me regarde sous ses sourcils gris. Je me prépare à entendre que c'est dangereux, que je suis jeune, que je ferais mieux d'attendre."
   },
   {
+   "type": "image",
+   "src": "images/ch28-1.webp",
+   "caption": "Deux tailles trop grandes"
+  },
+  {
    "type": "text",
    "value": "— Ferrand arrive avec son équipe, dit-il. Mme Valtrin va lui parler de panne, de machine et de millions. Vous pouvez lui rappeler ce qu'elle vous a fait. Mais vous n'êtes pas obligée de venir. C'est à vous de choisir."
   },
@@ -169,6 +174,11 @@
   {
    "type": "text",
    "value": "Elle nous voit arriver dans le reflet et se retourne."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-2.webp",
+   "caption": "La passagère au manteau noir"
   },
   {
    "type": "text",
@@ -313,6 +323,11 @@
   {
    "type": "text",
    "value": "Le silence dure longtemps. Dehors, une rafale couche la pluie sur le verre. La tablette reste noire. Irène ferme un bouton de son manteau, se redresse, et la directrice polie reprend sa place."
+  },
+  {
+   "type": "image",
+   "src": "images/ch28-3.webp",
+   "caption": "Un long silence"
   },
   {
    "type": "text",

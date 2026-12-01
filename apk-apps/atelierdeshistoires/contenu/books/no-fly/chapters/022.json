@@ -131,6 +131,11 @@
    "value": "Je prends l'appareil. Il est lourd, et les bords sont usés par des années de paume. Delmas garde la main dessus une seconde de plus."
   },
   {
+   "type": "image",
+   "src": "images/ch22-1.webp",
+   "caption": "Pas d'exploit, Belkacem"
+  },
+  {
    "type": "text",
    "value": "— Vous restez avec mes agents. Vous n'entrez pas dans le local, quoi que vous voyiez. Pas d'exploit, Belkacem. J'ai horreur des exploits. Ils font des rapports interminables."
   },
@@ -173,6 +178,11 @@
   {
    "type": "text",
    "value": "Nous nous regardons une seconde. Puis elle me serre si fort que la radio s'enfonce dans mes côtes. Je pose le menton sur ses cheveux. Elle sent le café et la laine humide."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-2.webp",
+   "caption": "Enfin réunis"
   },
   {
    "type": "text",
@@ -377,6 +387,11 @@
   {
    "type": "text",
    "value": "Nous nous arrêtons sur le seuil. Au milieu du local, posé sur une étagère, se trouve un boîtier gris, guère plus grand qu'une boîte à chaussures. Rien n'y clignote. Il n'y a qu'un écran allumé."
+  },
+  {
+   "type": "image",
+   "src": "images/ch22-3.webp",
+   "caption": "Un coin gris dans l'ombre"
   },
   {
    "type": "text",

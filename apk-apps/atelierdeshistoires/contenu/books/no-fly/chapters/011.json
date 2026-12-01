@@ -63,6 +63,11 @@
    "value": "Je me mets à marcher. Trois pas jusqu'à l'armoire, trois pas pour revenir."
   },
   {
+   "type": "image",
+   "src": "images/ch11-1.webp",
+   "caption": "Comprendre vite, à voix haute"
+  },
+  {
    "type": "text",
    "value": "— Elle menace ma sœur. Elle copie mon badge. Elle fait accuser Bastien et remplit mon casier de billets. Elle y a passé des semaines, peut-être plus. Tout ça pour faire passer une valise qui ne fait rien ?"
   },
@@ -247,6 +252,11 @@
    "value": "Mes doigts se referment sur la rampe."
   },
   {
+   "type": "image",
+   "src": "images/ch11-2.webp",
+   "caption": "Je connais ce son"
+  },
+  {
    "type": "text",
    "value": "Je connais ce son. Je l'ai entendu six jours sur sept pendant huit mois. Le matin, avec un café brûlant et mes fiches sous le bras. Le soir, avec la tête pleine d'avions. Judith disait que la quatrième note était la plus honnête du bâtiment, parce qu'elle au moins ne faisait pas semblant d'être juste."
   },
@@ -365,6 +375,11 @@
   {
    "type": "text",
    "value": "— Elle est dans la tour."
+  },
+  {
+   "type": "image",
+   "src": "images/ch11-3.webp",
+   "caption": "L'endroit que j'évite"
   }
  ]
 }

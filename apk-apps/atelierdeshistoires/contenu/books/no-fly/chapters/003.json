@@ -47,6 +47,11 @@
    "value": "La femme me voyait dans le couloir. Me voit-elle ici ? Pour le savoir, je penche la tête comme si j'avais mal au cou. Une caméra au-dessus du portique. Une deuxième derrière moi, tournée vers la sortie des bagages. Une troisième sur le pilier. Une quatrième au bout de la file. Je travaille sous leurs yeux depuis trois ans. Elles ont toujours fait partie du plafond."
   },
   {
+   "type": "image",
+   "src": "images/ch03-1.webp",
+   "caption": "Des yeux au plafond"
+  },
+  {
    "type": "text",
    "value": "Elle peut aussi être une passagère. Dans la file, j'en compte douze qui tiennent un téléphone. Une femme aux lunettes de soleil lève le sien dans ma direction. Je me redresse. Elle recule d'un pas, vise encore, puis embrasse le petit garçon qui vient de courir dans ses bras. Elle photographiait son fils, devant le portique."
   },
@@ -175,6 +180,11 @@
    "value": "J'ai presque crié. Bastien se fige, la main ouverte au-dessus du bac. Plusieurs voyageurs tournent la tête."
   },
   {
+   "type": "image",
+   "src": "images/ch03-2.webp",
+   "caption": "À cinq centimètres du rebord"
+  },
+  {
    "type": "text",
    "value": "— Quoi ? Il mord ?"
   },
@@ -285,6 +295,11 @@
   {
    "type": "text",
    "value": "Je lâche les confettis. Ils tombent sur une peau de banane et un vieux journal. J'attends un message. Rien. J'attends encore, les yeux sur le voyant orange. Je reste peut-être une minute, peut-être deux. Aucun pas. Aucune porte. Je fais demi-tour avec l'impression d'avoir signé un document sans l'avoir lu."
+  },
+  {
+   "type": "image",
+   "src": "images/ch03-3.webp",
+   "caption": "Seul au bout du couloir"
   },
   {
    "type": "text",

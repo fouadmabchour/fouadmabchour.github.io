@@ -87,6 +87,11 @@
    "value": "Delmas le fait marcher juste derrière lui. Maxime a ouvert son gilet gris et respire par la bouche. Plus nous avançons, plus il ralentit."
   },
   {
+   "type": "image",
+   "src": "images/ch19-1.webp",
+   "caption": "Sous la tour"
+  },
+  {
    "type": "text",
    "value": "— Vous l'avez posé quand ? demande Delmas."
   },
@@ -133,6 +138,11 @@
   {
    "type": "text",
    "value": "La lumière rase le métal. Une couche de poussière grise le recouvre d'un bord à l'autre. Elle est épaisse, régulière, sauf au milieu. Là, il y a un carré propre, aux bords bien nets. On dirait qu'on vient de retirer un cadre d'un mur."
+  },
+  {
+   "type": "image",
+   "src": "images/ch19-2.webp",
+   "caption": "Un carré trop propre"
   },
   {
    "type": "text",
@@ -293,6 +303,11 @@
   {
    "type": "text",
    "value": "Il tourne le bouton de sa radio. Trois crans, puis un quatrième. Un souffle sort du haut-parleur. Il regarde l'heure, moi aussi. 23 h 27."
+  },
+  {
+   "type": "image",
+   "src": "images/ch19-3.webp",
+   "caption": "L'ancien canal"
   },
   {
    "type": "text",

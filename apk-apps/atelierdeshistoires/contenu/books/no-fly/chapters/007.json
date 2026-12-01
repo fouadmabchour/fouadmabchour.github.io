@@ -35,6 +35,11 @@
    "value": "Elle n'insiste pas. Le tapis avance."
   },
   {
+   "type": "image",
+   "src": "images/ch07-1.webp",
+   "caption": "Tout ce qu'il reste de lui"
+  },
+  {
    "type": "text",
    "value": "Sac à dos. Sandales, lampe de poche, boîte de biscuits. Correct. Valise cabine. Robes, livre, chargeur. Correct. Chaque objet ordinaire me rapproche de celui qui ne le sera pas. Un adolescent a empilé tant de pièces au fond de sa poche que le portique sonne deux fois. Sa grand-mère le traite de tirelire. Autour d'eux, on rit. Je ris aussi, une seconde trop tard."
   },
@@ -119,6 +124,11 @@
    "value": "21 h 38. Il y a six personnes devant moi. Je les compte, puis je recompte. Une femme en robe jaune, deux amis avec le même chapeau, un couple qui se dispute à voix basse et, tout au bout, un homme d'une soixantaine d'années. Il porte un chapeau de paille et une chemise blanche fraîchement repassée. Il tient la poignée d'une valise grise."
   },
   {
+   "type": "image",
+   "src": "images/ch07-2.webp",
+   "caption": "Le dernier de la file"
+  },
+  {
    "type": "text",
    "value": "Elle est propre, presque neuve. Je la trouve trop ordinaire, puis je me reproche de chercher un monstre dans sa couleur."
   },
@@ -181,6 +191,11 @@
   {
    "type": "text",
    "value": "Mon doigt touche le plastique rouge, sans appuyer."
+  },
+  {
+   "type": "image",
+   "src": "images/ch07-3.webp",
+   "caption": "À vingt centimètres"
   },
   {
    "type": "text",

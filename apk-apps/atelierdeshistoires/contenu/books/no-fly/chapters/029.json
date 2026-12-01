@@ -127,6 +127,11 @@
    "value": "Elle hoche la tête. Pour cette nuit, nous n'avons pas besoin d'en dire plus."
   },
   {
+   "type": "image",
+   "src": "images/ch29-1.webp",
+   "caption": "On était deux"
+  },
+  {
    "type": "text",
    "value": "Sur le palier, un policier m'attend avec Maxime. L'ascenseur arrive avec ses quatre notes, la dernière toujours fausse. Il y a quelques heures, elle m'a mené jusqu'ici. À présent, elle me donne surtout envie d'appeler un réparateur."
   },
@@ -203,6 +208,11 @@
    "value": "Je le serre dans mes bras."
   },
   {
+   "type": "image",
+   "src": "images/ch29-2.webp",
+   "caption": "Une amitié intacte"
+  },
+  {
    "type": "text",
    "value": "— Pardon, Bastien. C'est à cause de moi."
   },
@@ -277,6 +287,11 @@
   {
    "type": "text",
    "value": "— Tu recommenceras. Mais je te le dirai, et tu m'écouteras. Ça marche plutôt bien quand on s'écoute. On a onze preuves."
+  },
+  {
+   "type": "image",
+   "src": "images/ch29-3.webp",
+   "caption": "La première lumière"
   },
   {
    "type": "text",

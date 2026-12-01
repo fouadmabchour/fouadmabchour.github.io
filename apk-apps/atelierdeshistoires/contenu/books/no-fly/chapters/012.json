@@ -103,6 +103,11 @@
    "value": "J'entends un froissement de papier. Puis plus rien. Quand il reprend la parole, il ne crie pas. C'est presque dommage."
   },
   {
+   "type": "image",
+   "src": "images/ch12-1.webp",
+   "caption": "Ne dis rien de la tour"
+  },
+  {
    "type": "text",
    "value": "— Où êtes-vous, Belkacem ?"
   },
@@ -259,6 +264,11 @@
    "value": "L'escalier m'accueille avec son odeur de béton humide. Je cale la porte avec le bout de ma chaussure. Il reste une fente large comme deux doigts. J'aperçois un bord du bureau de Rosa, un morceau de chariot et la pendule, au-dessus de la vitre."
   },
   {
+   "type": "image",
+   "src": "images/ch12-2.webp",
+   "caption": "Une fente large comme deux doigts"
+  },
+  {
    "type": "text",
    "value": "22 h 25. Une goutte tombe quelque part plus haut. 22 h 26. Je pense à Livia qui sert de l'eau et pose trop de questions. 22 h 28. Je compte les carreaux du mur pour m'occuper la tête. Il en manque trois."
   },
@@ -333,6 +343,11 @@
   {
    "type": "text",
    "value": "Delmas plonge la main dans sa veste et sort le carnet vert. Je vois la couverture usée, l'élastique détendu. Il mouille son pouce et tourne les pages."
+  },
+  {
+   "type": "image",
+   "src": "images/ch12-3.webp",
+   "caption": "Une vieille manie"
   },
   {
    "type": "text",

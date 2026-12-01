@@ -91,6 +91,11 @@
    "value": "Il se penche de nouveau sur son travail. Au début de la piste, les phares avancent encore d'un mètre ou deux. Puis le faisceau pique vers le sol et remonte, comme une tête qui salue. Il ne bouge plus."
   },
   {
+   "type": "image",
+   "src": "images/ch26-1.webp",
+   "caption": "Immobile sous la pluie"
+  },
+  {
    "type": "text",
    "value": "— Le 640 s'est arrêté ! dit Livia. Le pilote confirme. Il n'avait pas encore accéléré."
   },
@@ -207,6 +212,11 @@
    "value": "— Livia, pour tous les avions, au sol et en vol. Ordre de Judith Mbala, cheffe de la tour : no-fly. Plus personne ne décolle. Si Clairvigie vous dit de partir, ne partez pas."
   },
   {
+   "type": "image",
+   "src": "images/ch26-2.webp",
+   "caption": "L'ordre qui arrête tout"
+  },
+  {
    "type": "text",
    "value": "Un petit souffle passe dans la radio. Je connais ma sœur, elle vient de se redresser sur son siège."
   },
@@ -317,6 +327,11 @@
   {
    "type": "text",
    "value": "Tous attendent leur tour, avec une large réserve de carburant, et tous ignorent les messages de Clairvigie. Je compte les croix avec la pointe du crayon. Dix. Je recompte, parce que j'ai toujours eu ce défaut et qu'il m'a parfois rendu service."
+  },
+  {
+   "type": "image",
+   "src": "images/ch26-3.webp",
+   "caption": "Compter, puis recompter"
   },
   {
    "type": "text",

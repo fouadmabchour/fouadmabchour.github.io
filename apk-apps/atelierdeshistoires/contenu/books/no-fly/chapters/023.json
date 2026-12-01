@@ -63,6 +63,11 @@
    "value": "Ferrand fait reculer tout le monde, ferme la porte lui-même et place un policier à chaque bout du couloir."
   },
   {
+   "type": "image",
+   "src": "images/ch23-1.webp",
+   "caption": "Personne n'entre"
+  },
+  {
    "type": "text",
    "value": "— Personne n'entre, personne ne touche à rien, ordonne-t-il. Même si quelqu'un vous dit qu'il vient de ma part. Surtout si quelqu'un vous dit ça."
   },
@@ -247,6 +252,11 @@
    "value": "Livia commence à monter, puis redescend de deux marches. Elle remet ma cravate droite."
   },
   {
+   "type": "image",
+   "src": "images/ch23-2.webp",
+   "caption": "Parle lentement"
+  },
+  {
    "type": "text",
    "value": "— Tu parleras lentement, hein ? Quand tu as peur, tu avales les mots."
   },
@@ -309,6 +319,11 @@
   {
    "type": "text",
    "value": "La tour grandit derrière le pare-brise. La lumière verte brille au sommet, brouillée par la pluie. Je ne détourne pas les yeux."
+  },
+  {
+   "type": "image",
+   "src": "images/ch23-3.webp",
+   "caption": "La route de la tour"
   },
   {
    "type": "text",
